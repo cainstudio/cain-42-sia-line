@@ -1,0 +1,12 @@
+{
+ "files": {
+  "cain/dg7/run.py": "9fd5dcdfad03db3b5ee2baca1c1008db1fdb5d4eab0ad9a900d0430de0c20bf7",
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "frozen_at": "2026-11-30T15:39:44Z",
+ "prereg_sha256": "2f47a24a8dce785ab012f84f4fcc052531ec8856e3a536542fa11c1ee4b71048",
+ "salt_commitment": "612cb1353a0daa86264238f24f4e6430d4ee9db76d1d506b0cea1bda91b09add",
+ "schema": "cain42.dg7.engine_freeze.v1",
+ "study": "DG7"
+}

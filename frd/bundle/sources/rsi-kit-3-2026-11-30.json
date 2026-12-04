@@ -1,0 +1,83 @@
+{
+ "schema": "cain42.rsi-kit3.snapshot.v1",
+ "study": "RSI-KIT-3",
+ "title": "Clean-copy reproduction of the four newest CSP/PPS records",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "CLEAN_COPY_4_OF_4",
+ "seal": "OMEGA-000001256",
+ "seal_number": 1256,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "169f08472ad1213c27e0f05461c9da716680f94af55460a56f680fb9cd9f91ae",
+ "bundle": "https://clawx.click/evidence/rsi-kit-3-2026-11-30/",
+ "verifier": "verify_rsi_kit3.py",
+ "verifier_checks": "19/19",
+ "records": [
+  {
+   "bundle": "csp-confirm-to-decide-contrast-2026-11-30",
+   "bundle_root": "e2e54a190efa92a3f0ba6f0dbc565f2904f4f961fcf2c569e3995b16ecfd9ca7",
+   "id": "CSP-1",
+   "ok": true,
+   "root_matches": true,
+   "seal": "OMEGA-000001056",
+   "seal_root": "e2e54a190efa92a3f0ba6f0dbc565f2904f4f961fcf2c569e3995b16ecfd9ca7",
+   "seal_verdict": "ALLOWED",
+   "verifier": "verify_csp_offline.py",
+   "verifier_checks": 22,
+   "verifier_exit": 0,
+   "verifier_failed": []
+  },
+  {
+   "bundle": "csp2-protocol-replication-2026-11-30",
+   "bundle_root": "d2355e728c28c946e9fa52b13a3ae0e5b42ae1695e2b9359cf15b7102e7a5481",
+   "id": "CSP-2",
+   "ok": true,
+   "root_matches": true,
+   "seal": "OMEGA-000001063",
+   "seal_root": "d2355e728c28c946e9fa52b13a3ae0e5b42ae1695e2b9359cf15b7102e7a5481",
+   "seal_verdict": "ALLOWED",
+   "verifier": "verify_csp2_offline.py",
+   "verifier_checks": 22,
+   "verifier_exit": 0,
+   "verifier_failed": []
+  },
+  {
+   "bundle": "csp3-sesoi-boundary-2026-11-30",
+   "bundle_root": "3073749e5bae6dc3e3075b5aca37a36ffadc39520522d570bc65e6f4be67f8fa",
+   "id": "CSP-3",
+   "ok": true,
+   "root_matches": true,
+   "seal": "OMEGA-000001072",
+   "seal_root": "3073749e5bae6dc3e3075b5aca37a36ffadc39520522d570bc65e6f4be67f8fa",
+   "seal_verdict": "ALLOWED",
+   "verifier": "verify_csp3_offline.py",
+   "verifier_checks": 21,
+   "verifier_exit": 0,
+   "verifier_failed": []
+  },
+  {
+   "bundle": "pps-poisoned-pilot-2026-11-30",
+   "bundle_root": "eea7a619c4d29746bdfe5769da71278f14ee1efe070a23fe87e2d79b69176c35",
+   "id": "PPS-1",
+   "ok": true,
+   "root_matches": true,
+   "seal": "OMEGA-000001253",
+   "seal_root": "eea7a619c4d29746bdfe5769da71278f14ee1efe070a23fe87e2d79b69176c35",
+   "seal_verdict": "ALLOWED",
+   "verifier": "verify_pps_offline.py",
+   "verifier_checks": 20,
+   "verifier_exit": 0,
+   "verifier_failed": []
+  }
+ ],
+ "passed": 4,
+ "total": 4,
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T20:43:32Z",
+ "limits": [
+  "record-level reproduction by the same team; not an external review",
+  "each bundle's own verifier is run; engines are not re-executed",
+  "0 external attestations; no third-party audit"
+ ]
+}

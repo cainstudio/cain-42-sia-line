@@ -1,0 +1,144 @@
+{
+ "schema": "cain42.csp3.snapshot.v1",
+ "study": "CSP-3",
+ "title": "The confirm-to-decide protocol at the SESOI boundary (delta 0.10)",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "primary_claim_supported": false,
+ "hypotheses": {
+  "supported": 7,
+  "total": 12
+ },
+ "seal": "OMEGA-000001072",
+ "seal_number": 1072,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "3073749e5bae6dc3e3075b5aca37a36ffadc39520522d570bc65e6f4be67f8fa",
+ "bundle": "https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/csp3-sesoi-boundary-2026-11-30/verify_csp3_offline.py",
+ "verifier_checks": "22/22",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T18:29:28Z",
+ "headline": {
+  "mean_true": {
+   "4e12aafde627e93982626c4a3a693f82": {
+    "common|homog|0.20": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.95,
+     "split": 2.875
+    },
+    "contrast|d0.10|S20": {
+     "ctd": 0.175,
+     "oracle": 0.0,
+     "sia6": 0.25,
+     "split": 0.05
+    },
+    "contrast|d0.10|S40": {
+     "ctd": 0.1,
+     "oracle": 0.0,
+     "sia6": 0.2,
+     "split": 0.075
+    },
+    "contrast|d0.10|S5": {
+     "ctd": 0.175,
+     "oracle": 0.0,
+     "sia6": 0.15,
+     "split": 0.1
+    },
+    "null|S40|0.00": {
+     "ctd": 0.0,
+     "oracle": 0.0,
+     "sia6": 0.0,
+     "split": 0.0
+    }
+   },
+   "7b7090a3382d8cc64e8bf0717924aad0": {
+    "common|homog|0.20": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.825,
+     "split": 2.775
+    },
+    "contrast|d0.10|S20": {
+     "ctd": 0.175,
+     "oracle": 0.0,
+     "sia6": 0.125,
+     "split": 0.025
+    },
+    "contrast|d0.10|S40": {
+     "ctd": 0.125,
+     "oracle": 0.0,
+     "sia6": 0.125,
+     "split": 0.05
+    },
+    "contrast|d0.10|S5": {
+     "ctd": 0.225,
+     "oracle": 0.0,
+     "sia6": 0.075,
+     "split": 0.0
+    },
+    "null|S40|0.00": {
+     "ctd": 0.0,
+     "oracle": 0.0,
+     "sia6": 0.0,
+     "split": 0.0
+    }
+   }
+  },
+  "paired": {
+   "4e12aafde627e93982626c4a3a693f82": {
+    "d0.10_ctd_vs_sia6": [
+     "INFORMATIVE_NULL",
+     -0.05,
+     0.1141,
+     120
+    ],
+    "d0.10_ctd_vs_split": [
+     "INFORMATIVE_NULL",
+     0.075,
+     0.0676,
+     120
+    ]
+   },
+   "7b7090a3382d8cc64e8bf0717924aad0": {
+    "d0.10_ctd_vs_sia6": [
+     "SIGNIFICANT_BELOW_SESOI",
+     0.0667,
+     0.1229,
+     120
+    ],
+    "d0.10_ctd_vs_split": [
+     "CONFIRMED",
+     0.15,
+     0.0975,
+     120
+    ]
+   }
+  },
+  "common": {
+   "4e12aafde627e93982626c4a3a693f82": {
+    "ctd": 3.0,
+    "oracle": 3.0,
+    "sia6": 2.95,
+    "split": 2.875
+   },
+   "7b7090a3382d8cc64e8bf0717924aad0": {
+    "ctd": 3.0,
+    "oracle": 3.0,
+    "sia6": 2.825,
+    "split": 2.775
+   }
+  }
+ },
+ "finding": "At the SESOI boundary (delta 0.10), no arm separates the effect from noise: absolute capability is about 0.1 of 3. CTD beats the fixed split by +0.075 / +0.150 and SIA-6 by -0.050 / +0.067. This is the lower boundary of the dose-response: the protocol's advantage is real above it (CSP-2) and vanishes at it. NOT_SUPPORTED; D1 preserves the invalid first run (verdict predicate bug) and the fixed re-run.",
+ "lineage": "CSP-2 (replicates at delta 0.15) -> CSP-3 (boundary: no separation at delta 0.10)",
+ "limits": [
+  "held-out effect sizes on the same simulated world family (near transfer)",
+  "CTD protocol and SIA-6 estimator imported unchanged; no new estimator",
+  "one host; two fresh salts; no external reviewer"
+ ],
+ "deviations": "D1: verdict string mapped to the primary hypotheses H1-H3; raw report preserved; no data change"
+}

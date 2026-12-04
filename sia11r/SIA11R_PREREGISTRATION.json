@@ -1,0 +1,45 @@
+{
+ "created_at": "2026-11-30T18:26:15Z",
+ "decidability": {
+  "draws": 500,
+  "note": "SE is the across-draw sd of the estimate",
+  "paired_unit": "one 100-question subsample"
+ },
+ "design": {
+  "arms": 8,
+  "dev_family": "combo_a",
+  "draws": 500,
+  "factor_cap": 4,
+  "gap": 4.0,
+  "heldout_family": "unseen_b",
+  "n_draw": 100,
+  "salts": "one per split",
+  "source": "artifacts/acx/ACX_ROWS.json (read-only)"
+ },
+ "disclosure": {
+  "estimator_history": [
+   "v1 estimated ABSOLUTE accuracy; the factor score's level is the other arms' accuracy, so the intercept was not an accuracy (FULL 0.10, BASE 0.38). Replaced by the paired improvement over BASE",
+   "v2 used an uncentred regressor whose mean is not zero (the average improvement is ~0.14), which biased every intercept down by ~0.14. Replaced by the standard control-variate estimator with the bank mean of the nuisance score (the question bank is fixed, so that mean is known)"
+  ],
+  "pilot": "unsealed pilot on two non-sealed salts (500 draws each) produced 4/6; the sealed run uses fresh salts",
+  "pilot_read": "the control variate cuts the SE of the estimate (ratio 0.61 primary) but does NOT improve selection (0.906 vs 0.958 plain), and with an uncapped factor count (4 on the replication salt) it over-corrects and selection collapses to 0.42. The negative is published."
+ },
+ "engine_files": {
+  "cain/sia11r/run.py": "4849873f183d996d0f33ee27476ed508a3b20dd1feb17ec72376b46e7db14955"
+ },
+ "hypotheses": {
+  "H1": "the real outcome matrix has at least one common factor (both salts)",
+  "H2": "primary: SE(factor)/SE(plain) <= 0.90 for FULL's improvement estimate",
+  "H3": "primary: the factor estimator selects FULL at least 0.03 more often than the plain mean, and >= 0.90",
+  "H4": "primary: held-out accuracy of the factor-selected arm >= plain - 0.01",
+  "H5": "H2-H4 repeat on the replication salt",
+  "H6": "every draw uses 100 distinct questions and the 8 arms"
+ },
+ "prereg_sha256": "b86971dd268b04ddf3fe2b7acb79fabdfe7575c0078f7a3d0de4c7ea75fb332b",
+ "question": "Every SIA study is a constructed microcosm. Does the factor control variate transfer to a REAL configuration-selection problem: 8 normaliser configurations of ACX measured per question on the official CLADDER v1 release? The estimand is each configuration's improvement over BASE; the decision is which configuration to pick from a 100-question subsample of the 2,040-question bank; the held-out family is unseen_b.",
+ "salt_commitment": "f5fcf7837d0ad930935c34cd5e61f346dc830e1a85191a40a6b13e55e10c34ee",
+ "schema": "cain42.sia11r.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-11R",
+ "title": "The contrast factor control variate on real CLADDER outcomes"
+}

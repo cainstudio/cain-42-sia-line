@@ -1,0 +1,25 @@
+{
+ "generated_at": "2026-11-30T10:12:47Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "cycle": "RSD-1 -> SIA-1 -> SIA-2",
+ "records": [
+  {
+   "id": "RSD-1",
+   "seal": "OMEGA-000000995",
+   "metric": "80.0% underpowered \u00b7 median MDE 16.4 pts",
+   "page": "/rsd.html"
+  },
+  {
+   "id": "SIA-1",
+   "seal": "OMEGA-000001001",
+   "metric": "80% frontier 0.194 -> 0.159",
+   "page": "/sia.html"
+  },
+  {
+   "id": "SIA-2",
+   "seal": "OMEGA-000001004",
+   "metric": "sparse: 1.71/3 vs fixed 1.05/3 at 0.20",
+   "page": "/sia2.html"
+  }
+ ]
+}

@@ -1,0 +1,1288 @@
+{
+ "schema": "cain42.sia8c.pilot_report.v1",
+ "study": "SIA-8C",
+ "sealed": false,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T16:57:34Z",
+ "title": "How sparse can a contrast shock be before the factor model stops seeing it?",
+ "engine_sha256": "4fbfde97e17e29a4b9d5d1a2b9840f62146dfb7e026a11d522c9b39b828e5b9b",
+ "prereg_sha256": null,
+ "design": {
+  "K": 40,
+  "sesoi": 0.1,
+  "noise_sd": 0.4,
+  "shared_sd": 0.8,
+  "delta": 0.2,
+  "budget": 4800,
+  "worlds_per_cell": 20,
+  "salts": [
+   "pilot8c-alpha",
+   "pilot8c-beta"
+  ],
+  "regimes": {
+   "sparse40|0.20|4800": [
+    40,
+    0.2,
+    3,
+    true,
+    0.8
+   ],
+   "sparse20|0.20|4800": [
+    20,
+    0.2,
+    3,
+    true,
+    0.8
+   ],
+   "sparse10|0.20|4800": [
+    10,
+    0.2,
+    3,
+    true,
+    0.8
+   ],
+   "sparse5|0.20|4800": [
+    5,
+    0.2,
+    3,
+    true,
+    0.8
+   ],
+   "sparse2|0.20|4800": [
+    2,
+    0.2,
+    2,
+    true,
+    0.8
+   ],
+   "null10|0.00|4800": [
+    10,
+    0.0,
+    0,
+    true,
+    0.8
+   ],
+   "null0|0.00|4800": [
+    0,
+    0.0,
+    0,
+    false,
+    0.8
+   ],
+   "common|0.20|4800": [
+    0,
+    0.2,
+    3,
+    true,
+    0.8
+   ],
+   "noshock|0.20|4800": [
+    0,
+    0.2,
+    3,
+    false,
+    0.0
+   ]
+  },
+  "arms": [
+   "pair",
+   "mf4",
+   "mf25",
+   "mf25v",
+   "halving",
+   "oracle"
+  ],
+  "factor_cap": 4,
+  "val_gain": 0.03
+ },
+ "verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+ "hypotheses": {
+  "H1_detection_boundary": {
+   "claim": "mf4: F_hat >= 1 in >=90% of worlds at S=40/20/10/5 and <=50% at S=2",
+   "values": {
+    "sparse40|0.20|4800": 1.0,
+    "sparse20|0.20|4800": 1.0,
+    "sparse10|0.20|4800": 1.0,
+    "sparse5|0.20|4800": 1.0,
+    "sparse2|0.20|4800": 0.0
+   },
+   "supported": true
+  },
+  "H2_conditional_gain_when_dense": {
+   "claim": "S=40/20/10: mean F1(mf4) - mean F1(pair) >= 0.20",
+   "values": [
+    0.8133333333333334,
+    0.29833333333333334
+   ],
+   "supported": true
+  },
+  "H3_survives_sparse5": {
+   "claim": "S=5: F1(mf4) - F1(pair) >= 0.15",
+   "values": [
+    0.785,
+    0.4
+   ],
+   "supported": true
+  },
+  "H4_safe_fallback_at_edge": {
+   "claim": "S=2: F1(mf4) >= F1(pair) - 0.05 (a missed contrast costs nothing)",
+   "values": [
+    0.51666685,
+    0.36666685
+   ],
+   "supported": true
+  },
+  "H5_aggressive_threshold_extends_to_edge": {
+   "claim": "S=2: detection(mf25) - detection(mf4) >= 0.20",
+   "values": [
+    0.85,
+    0.0
+   ],
+   "supported": true
+  },
+  "H6_aggressive_threshold_stays_safe": {
+   "claim": "mf25: mean false <= 0.10 on both null worlds",
+   "values": {
+    "null0|0.00|4800": 0.0,
+    "null10|0.00|4800": 0.0
+   },
+   "supported": true
+  },
+  "H7_replication": {
+   "claim": "H1, H2, H4 and H5 repeat on salt 2",
+   "salt2": {
+    "dense": [
+     0.8033333333333333,
+     0.41944445
+    ],
+    "edge": [
+     0.53333355,
+     0.48333355000000006
+    ]
+   },
+   "supported": true
+  },
+  "H8_budget_respected": {
+   "claim": "every fixed arm uses exactly B",
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 8,
+ "hypotheses_total": 8,
+ "cells": {
+  "pilot8c-alpha|sparse40|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.85,
+   "mean_false": 0.0,
+   "mean_f1": 0.385,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse40|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.5,
+   "mean_false": 0.0,
+   "mean_f1": 0.8949999999999999,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse40|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.5,
+   "mean_false": 0.0,
+   "mean_f1": 0.8949999999999999,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse40|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.35,
+   "mean_false": 0.05,
+   "mean_f1": 0.5650000000000001,
+   "precision": 0.9642857142857143,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse40|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse40|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse20|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.6,
+   "mean_false": 0.0,
+   "mean_f1": 0.27999999999999997,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse20|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.805,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse20|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.805,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse20|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.1,
+   "mean_false": 0.0,
+   "mean_f1": 0.45,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse20|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse20|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse10|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.5,
+   "mean_false": 0.0,
+   "mean_f1": 0.22999999999999998,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse10|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.74,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse10|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.74,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse10|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.95,
+   "mean_false": 0.05,
+   "mean_f1": 0.44000000000000006,
+   "precision": 0.95,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse10|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse10|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse5|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.9,
+   "mean_false": 0.0,
+   "mean_f1": 0.4,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse5|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.1,
+   "mean_false": 0.0,
+   "mean_f1": 0.785,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse5|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.1,
+   "mean_false": 0.0,
+   "mean_f1": 0.785,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse5|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.45,
+   "mean_false": 0.1,
+   "mean_f1": 0.6,
+   "precision": 0.9354838709677419,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|sparse5|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse5|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse2|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.55,
+   "mean_false": 0.0,
+   "mean_f1": 0.36666685,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse2|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 0.85,
+   "mean_false": 0.0,
+   "mean_f1": 0.51666685,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|sparse2|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 1.95,
+   "mean_false": 0.0,
+   "mean_f1": 0.98333335,
+   "precision": 1.0,
+   "detect": 0.85
+  },
+  "pilot8c-alpha|sparse2|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.45,
+   "mean_false": 0.05,
+   "mean_f1": 0.74000005,
+   "precision": 0.9666666666666667,
+   "detect": 0.75
+  },
+  "pilot8c-alpha|sparse2|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|sparse2|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 2.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|null10|0.00|4800|pair": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|null10|0.00|4800|mf4": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|null10|0.00|4800|mf25": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|null10|0.00|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.05,
+   "mean_f1": 0.0,
+   "precision": 0.0,
+   "detect": 1.0
+  },
+  "pilot8c-alpha|null10|0.00|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|null10|0.00|4800|oracle": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|null0|0.00|4800|pair": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|null0|0.00|4800|mf4": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|null0|0.00|4800|mf25": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|null0|0.00|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|null0|0.00|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|null0|0.00|4800|oracle": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|common|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 2.3,
+   "mean_false": 0.0,
+   "mean_f1": 0.8300000000000001,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|common|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.3,
+   "mean_false": 0.0,
+   "mean_f1": 0.8300000000000001,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|common|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.3,
+   "mean_false": 0.0,
+   "mean_f1": 0.8300000000000001,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|common|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.25,
+   "mean_false": 0.0,
+   "mean_f1": 0.5549999999999999,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|common|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|common|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|noshock|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 2.1,
+   "mean_false": 0.0,
+   "mean_f1": 0.805,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|noshock|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.78,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|noshock|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.78,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|noshock|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.9,
+   "mean_false": 0.0,
+   "mean_f1": 0.41,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-alpha|noshock|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-alpha|noshock|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse40|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.95,
+   "mean_false": 0.05,
+   "mean_f1": 0.42833335000000006,
+   "precision": 0.95,
+   "detect": null
+  },
+  "pilot8c-beta|sparse40|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.82,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse40|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.82,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse40|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.95,
+   "mean_false": 0.05,
+   "mean_f1": 0.44000000000000006,
+   "precision": 0.95,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse40|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse40|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse20|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.7,
+   "mean_false": 0.1,
+   "mean_f1": 0.32999999999999996,
+   "precision": 0.875,
+   "detect": null
+  },
+  "pilot8c-beta|sparse20|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.82,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse20|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.82,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse20|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.95,
+   "mean_false": 0.05,
+   "mean_f1": 0.43499999999999994,
+   "precision": 0.95,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse20|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse20|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse10|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 1.2,
+   "mean_false": 0.0,
+   "mean_f1": 0.5,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse10|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.05,
+   "mean_false": 0.0,
+   "mean_f1": 0.77,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse10|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.05,
+   "mean_false": 0.0,
+   "mean_f1": 0.77,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse10|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.3,
+   "mean_false": 0.05,
+   "mean_f1": 0.545,
+   "precision": 0.9629629629629629,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse10|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse10|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse5|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 1.05,
+   "mean_false": 0.0,
+   "mean_f1": 0.45999999999999996,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse5|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 1.75,
+   "mean_false": 0.0,
+   "mean_f1": 0.6900000000000001,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse5|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 1.75,
+   "mean_false": 0.0,
+   "mean_f1": 0.6900000000000001,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse5|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.15,
+   "mean_false": 0.1,
+   "mean_f1": 0.48,
+   "precision": 0.92,
+   "detect": 1.0
+  },
+  "pilot8c-beta|sparse5|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse5|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse2|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 0.75,
+   "mean_false": 0.0,
+   "mean_f1": 0.48333355000000006,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse2|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 0.85,
+   "mean_false": 0.0,
+   "mean_f1": 0.53333355,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|sparse2|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 1.9,
+   "mean_false": 0.0,
+   "mean_f1": 0.9666667,
+   "precision": 1.0,
+   "detect": 0.8
+  },
+  "pilot8c-beta|sparse2|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.25,
+   "mean_false": 0.0,
+   "mean_f1": 0.66666675,
+   "precision": 1.0,
+   "detect": 0.8
+  },
+  "pilot8c-beta|sparse2|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|sparse2|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 2.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|null10|0.00|4800|pair": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|null10|0.00|4800|mf4": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|null10|0.00|4800|mf25": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|null10|0.00|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 1.0
+  },
+  "pilot8c-beta|null10|0.00|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|null10|0.00|4800|oracle": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|null0|0.00|4800|pair": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|null0|0.00|4800|mf4": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|null0|0.00|4800|mf25": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|null0|0.00|4800|mf25v": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|null0|0.00|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|null0|0.00|4800|oracle": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|common|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 2.15,
+   "mean_false": 0.0,
+   "mean_f1": 0.8200000000000001,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|common|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.15,
+   "mean_false": 0.0,
+   "mean_f1": 0.8200000000000001,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|common|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.15,
+   "mean_false": 0.0,
+   "mean_f1": 0.8200000000000001,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|common|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.1,
+   "mean_false": 0.0,
+   "mean_f1": 0.485,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|common|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|common|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|noshock|0.20|4800|pair": {
+   "n": 20,
+   "mean_true": 2.4,
+   "mean_false": 0.0,
+   "mean_f1": 0.8699999999999999,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|noshock|0.20|4800|mf4": {
+   "n": 20,
+   "mean_true": 2.4,
+   "mean_false": 0.0,
+   "mean_f1": 0.8699999999999999,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|noshock|0.20|4800|mf25": {
+   "n": 20,
+   "mean_true": 2.4,
+   "mean_false": 0.0,
+   "mean_f1": 0.8699999999999999,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|noshock|0.20|4800|mf25v": {
+   "n": 20,
+   "mean_true": 1.25,
+   "mean_false": 0.0,
+   "mean_f1": 0.52,
+   "precision": 1.0,
+   "detect": 0.0
+  },
+  "pilot8c-beta|noshock|0.20|4800|halving": {
+   "n": 20,
+   "mean_true": 0.0,
+   "mean_false": 0.0,
+   "mean_f1": 0.0,
+   "precision": 1.0,
+   "detect": null
+  },
+  "pilot8c-beta|noshock|0.20|4800|oracle": {
+   "n": 20,
+   "mean_true": 3.0,
+   "mean_false": 0.0,
+   "mean_f1": 1.0,
+   "precision": 1.0,
+   "detect": null
+  }
+ },
+ "descriptive": {
+  "D1_validation_cost": {
+   "note": "held-out factor validation (three-way split) was the attempted improvement; it is reported, not gated",
+   "salt1": {
+    "sparse40|0.20|4800": [
+     0.8949999999999999,
+     0.5650000000000001
+    ],
+    "sparse20|0.20|4800": [
+     0.805,
+     0.45
+    ],
+    "sparse10|0.20|4800": [
+     0.74,
+     0.44000000000000006
+    ],
+    "sparse5|0.20|4800": [
+     0.785,
+     0.6
+    ],
+    "sparse2|0.20|4800": [
+     0.98333335,
+     0.74000005
+    ]
+   },
+   "salt2": {
+    "sparse40|0.20|4800": [
+     0.82,
+     0.44000000000000006
+    ],
+    "sparse20|0.20|4800": [
+     0.82,
+     0.43499999999999994
+    ],
+    "sparse10|0.20|4800": [
+     0.77,
+     0.545
+    ],
+    "sparse5|0.20|4800": [
+     0.6900000000000001,
+     0.48
+    ],
+    "sparse2|0.20|4800": [
+     0.9666667,
+     0.66666675
+    ]
+   },
+   "null_false_mf25v": {
+    "null0|0.00|4800": 0.0,
+    "null10|0.00|4800": 0.05
+   }
+  }
+ },
+ "decidability": {
+  "pilot8c-alpha|mf4_vs_pair_dense": {
+   "n": 60,
+   "mean": 0.515,
+   "sd": 0.41285488072974613,
+   "ci95": [
+    0.41053522038159823,
+    0.6194647796184017
+   ],
+   "mde80": 0.14932262001099006,
+   "sesoi": 0.15,
+   "n_for_80pct": 60,
+   "outcome": "CONFIRMED"
+  },
+  "pilot8c-alpha|mf4_vs_mf25_dense": {
+   "n": 60,
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "sesoi": 0.15,
+   "n_for_80pct": 1,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "pilot8c-alpha|mf4_vs_mf25v_dense": {
+   "n": 60,
+   "mean": 0.3283333333333333,
+   "sd": 0.34937797834353046,
+   "ci95": [
+    0.23993013110724418,
+    0.41673653555942247
+   ],
+   "mde80": 0.12636409919191266,
+   "sesoi": 0.15,
+   "n_for_80pct": 43,
+   "outcome": "CONFIRMED"
+  },
+  "pilot8c-alpha|mf4_vs_pair_sparse5": {
+   "n": 20,
+   "mean": 0.385,
+   "sd": 0.4171015274612721,
+   "ci95": [
+    0.2022005532937378,
+    0.5677994467062623
+   ],
+   "mde80": 0.26129469107624614,
+   "sesoi": 0.15,
+   "n_for_80pct": 61,
+   "outcome": "CONFIRMED"
+  },
+  "pilot8c-beta|mf4_vs_pair_dense": {
+   "n": 60,
+   "mean": 0.3838888833333333,
+   "sd": 0.387492381643518,
+   "ci95": [
+    0.2858415835638596,
+    0.48193618310280706
+   ],
+   "mde80": 0.14014943352258566,
+   "sesoi": 0.15,
+   "n_for_80pct": 53,
+   "outcome": "CONFIRMED"
+  },
+  "pilot8c-beta|mf4_vs_mf25_dense": {
+   "n": 60,
+   "mean": 0.0,
+   "sd": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "mde80": 0.0,
+   "sesoi": 0.15,
+   "n_for_80pct": 1,
+   "outcome": "INFORMATIVE_NULL"
+  },
+  "pilot8c-beta|mf4_vs_mf25v_dense": {
+   "n": 60,
+   "mean": 0.33,
+   "sd": 0.2763564389623158,
+   "ci95": [
+    0.2600734571884048,
+    0.39992654281159523
+   ],
+   "mde80": 0.09995344477899745,
+   "sesoi": 0.15,
+   "n_for_80pct": 27,
+   "outcome": "CONFIRMED"
+  },
+  "pilot8c-beta|mf4_vs_pair_sparse5": {
+   "n": 20,
+   "mean": 0.23000000000000004,
+   "sd": 0.4280924641882135,
+   "ci95": [
+    0.04238365136413513,
+    0.41761634863586494
+   ],
+   "mde80": 0.2681800013127841,
+   "sesoi": 0.15,
+   "n_for_80pct": 64,
+   "outcome": "CONFIRMED"
+  }
+ },
+ "headline": {
+  "f1": {
+   "sparse40|0.20|4800": {
+    "pair": 0.385,
+    "mf4": 0.895,
+    "mf25": 0.895,
+    "mf25v": 0.565,
+    "halving": 0.0
+   },
+   "sparse20|0.20|4800": {
+    "pair": 0.28,
+    "mf4": 0.805,
+    "mf25": 0.805,
+    "mf25v": 0.45,
+    "halving": 0.0
+   },
+   "sparse10|0.20|4800": {
+    "pair": 0.23,
+    "mf4": 0.74,
+    "mf25": 0.74,
+    "mf25v": 0.44,
+    "halving": 0.0
+   },
+   "sparse5|0.20|4800": {
+    "pair": 0.4,
+    "mf4": 0.785,
+    "mf25": 0.785,
+    "mf25v": 0.6,
+    "halving": 0.0
+   },
+   "sparse2|0.20|4800": {
+    "pair": 0.3667,
+    "mf4": 0.5167,
+    "mf25": 0.9833,
+    "mf25v": 0.74,
+    "halving": 0.0
+   },
+   "common|0.20|4800": {
+    "pair": 0.83,
+    "mf4": 0.83,
+    "mf25": 0.83,
+    "mf25v": 0.555,
+    "halving": 0.0
+   },
+   "noshock|0.20|4800": {
+    "pair": 0.805,
+    "mf4": 0.78,
+    "mf25": 0.78,
+    "mf25v": 0.41,
+    "halving": 0.0
+   }
+  },
+  "detect_mf4": {
+   "sparse40|0.20|4800": 1.0,
+   "sparse20|0.20|4800": 1.0,
+   "sparse10|0.20|4800": 1.0,
+   "sparse5|0.20|4800": 1.0,
+   "sparse2|0.20|4800": 0.0
+  },
+  "detect_mf25": {
+   "sparse40|0.20|4800": 1.0,
+   "sparse20|0.20|4800": 1.0,
+   "sparse10|0.20|4800": 1.0,
+   "sparse5|0.20|4800": 1.0,
+   "sparse2|0.20|4800": 0.85
+  },
+  "null_false": {
+   "null10|0.00|4800": {
+    "pair": 0.0,
+    "mf4": 0.0,
+    "mf25": 0.0,
+    "mf25v": 0.05
+   },
+   "null0|0.00|4800": {
+    "pair": 0.0,
+    "mf4": 0.0,
+    "mf25": 0.0,
+    "mf25v": 0.0
+   }
+  }
+ },
+ "limits": [
+  "simulated Gaussian factor model; the contrast is a +-1 sign pattern on a random subset",
+  "the three true effects are placed inside the affected subset (no placement dilution)",
+  "the factor-count rule is a fixed eigenvalue gap; other rank selectors are not tested",
+  "held-out validation costs sample (three-way split, T/3) and that cost is measured",
+  "one host; two salts; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 102.47
+}

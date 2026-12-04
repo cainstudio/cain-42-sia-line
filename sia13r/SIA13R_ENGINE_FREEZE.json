@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia13r/run.py": "6adbed2f88f3288bfe5eead5c30219bc01cdc13332a6d17deaf8f8825111c614"
+ },
+ "frozen_at": "2026-11-30T19:06:32Z",
+ "prereg_sha256": "550818bf2f34dab16f0301b2683084f760cf16f984a6869a3e7d2aed0bc3e450",
+ "schema": "cain42.sia13r.engine_freeze.v1",
+ "study": "SIA-13R"
+}

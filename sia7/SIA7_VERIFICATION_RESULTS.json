@@ -1,0 +1,6 @@
+{
+ "checks": 39,
+ "passed": 39,
+ "failed": [],
+ "verdict": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED"
+}

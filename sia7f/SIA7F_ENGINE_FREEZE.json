@@ -1,0 +1,11 @@
+{
+ "files": {
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87",
+  "cain/sia7f/run.py": "048d1f784a737216d48e61d55fd2dff5b835ba8b15c696392f3ad0c8e2153d1b"
+ },
+ "frozen_at": "2026-11-30T15:55:01Z",
+ "prereg_sha256": "de080e9b04b32542b0fbf845effed44113703aa0f2095353ebb2e34db4170e38",
+ "schema": "cain42.sia7f.engine_freeze.v1",
+ "study": "SIA-7F"
+}

@@ -1,0 +1,10 @@
+{
+ "files": {
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "frozen_at": "2026-11-30T14:59:35Z",
+ "prereg_sha256": "0b1f8d585517d39274acab24d9057b2760723cd40ed25b1117c85c5f14fbd8aa",
+ "schema": "cain42.sia6.engine_freeze.v1",
+ "study": "SIA-6"
+}

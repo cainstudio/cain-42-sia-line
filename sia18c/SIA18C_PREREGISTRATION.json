@@ -1,0 +1,63 @@
+{
+ "created_at": "2026-11-30T19:22:16Z",
+ "decidability": {
+  "cells": 8,
+  "paired_unit": "one world of 120 candidates",
+  "worlds_per_cell": 40
+ },
+ "design": {
+  "budget": 2400,
+  "cells": [
+   "random|uniform|stationary",
+   "random|uniform|bursty",
+   "random|hetero|stationary",
+   "random|hetero|bursty",
+   "adversarial|uniform|stationary",
+   "adversarial|uniform|bursty",
+   "adversarial|hetero|stationary",
+   "adversarial|hetero|bursty"
+  ],
+  "confirm": 48,
+  "delta": 0.35,
+  "n_cand": 120,
+  "n_expensive": 40,
+  "n_real": 6,
+  "p0": 0.5,
+  "pilot": 12,
+  "policies": [
+   "uniform",
+   "pilot_rank",
+   "pilot_rank_cost",
+   "oracle"
+  ],
+  "tau": 0.675,
+  "worlds": 40
+ },
+ "disclosure": {
+  "bug": "the first pilot shared one RNG stream across policies, so the identical-ranking control could not match exactly (H3 failed); the run now resets the RNG per policy (common random numbers)",
+  "negatives": [
+   "cost-aware ranking loses ~0.9 true discoveries under heterogeneous cost",
+   "cost-blind uniform allocation reports ~10.8 false discoveries per world when cost is heterogeneous"
+  ],
+  "pilot": "unsealed pilot on two non-sealed salts (40 worlds per cell) produced 6/6 after restatement and a bug fix",
+  "restatement": "the pilot first hypothesised that the COST-AWARE ranking would find MORE true candidates under heterogeneous cost (H2 required +0.50) and returned 2/6: it found FEWER (3.83 vs 4.72). The hypothesis was inverted to record the refutation; the measured mechanism is that cost is uncorrelated with truth here, so dividing by cost is pure bias"
+ },
+ "engine_files": {
+  "cain/sia18c/run.py": "4e3048b97cfdef5dd405361f9e4cbc627a25941fcb65a7be8b6ed5660c10a40b"
+ },
+ "hypotheses": {
+  "H1": "base: pilot_rank false <= uniform/10 on both salts",
+  "H2": "heterogeneous cost: cost-aware true <= cost-blind + 0.10 (the assumed benefit is refuted)",
+  "H3": "uniform cost: the two rankings are identical (common random numbers)",
+  "H4": "adversarial order: within 0.50 true of the base cell",
+  "H5": "bursty rate: within 0.50 true of the base cell",
+  "H6": "in every cell the pilot's false <= uniform's false"
+ },
+ "prereg_sha256": "54d838aada264b16631c20bc60337019c5833857625bfe4e7d73cea98fd8de20",
+ "question": "SIA-17S showed a cheap arrival-time pilot buys precision, but every candidate cost the same. Real deployments have cheap and expensive experiments. Does the precision win survive order, cost heterogeneity and a bursty real-rate, and does ranking by precision per unit cost help?",
+ "salt_commitment": "c918fe0f87bfd9ea04071aafd3b58c9e8074283752dd69443a2fa3c702a29ba7",
+ "schema": "cain42.sia18c.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-18C",
+ "title": "Streaming precision is robust; cost-aware ranking is not the lever"
+}

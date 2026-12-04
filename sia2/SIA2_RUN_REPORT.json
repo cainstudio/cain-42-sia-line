@@ -1,0 +1,341 @@
+{
+ "cells": {
+  "sia2-a|0.15|fixed": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.1,
+   "mean_selected": 0.6583333333333333,
+   "mean_true": 0.5583333333333333,
+   "n": 120,
+   "precision": 0.8481012658227848,
+   "recall": 0.18611111111111112
+  },
+  "sia2-a|0.15|halving": {
+   "mean_budget": 2396.0,
+   "mean_false": 0.016666666666666666,
+   "mean_selected": 0.625,
+   "mean_true": 0.6083333333333333,
+   "n": 120,
+   "precision": 0.9733333333333334,
+   "recall": 0.20277777777777778
+  },
+  "sia2-a|0.15|oracle": {
+   "mean_budget": 0.0,
+   "mean_false": 0.0,
+   "mean_selected": 3.0,
+   "mean_true": 3.0,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "sia2-a|0.15|screen": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.0,
+   "mean_selected": 0.4666666666666667,
+   "mean_true": 0.4666666666666667,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 0.15555555555555556
+  },
+  "sia2-a|0.20|fixed": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.06666666666666667,
+   "mean_selected": 1.1166666666666667,
+   "mean_true": 1.05,
+   "n": 120,
+   "precision": 0.9402985074626866,
+   "recall": 0.35
+  },
+  "sia2-a|0.20|halving": {
+   "mean_budget": 2396.0,
+   "mean_false": 0.008333333333333333,
+   "mean_selected": 1.7166666666666666,
+   "mean_true": 1.7083333333333333,
+   "n": 120,
+   "precision": 0.9951456310679612,
+   "recall": 0.5694444444444444
+  },
+  "sia2-a|0.20|oracle": {
+   "mean_budget": 0.0,
+   "mean_false": 0.0,
+   "mean_selected": 3.0,
+   "mean_true": 3.0,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "sia2-a|0.20|screen": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.0,
+   "mean_selected": 0.9583333333333334,
+   "mean_true": 0.9583333333333334,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 0.3194444444444444
+  },
+  "sia2-a|0.25|fixed": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.05,
+   "mean_selected": 1.8,
+   "mean_true": 1.75,
+   "n": 120,
+   "precision": 0.9722222222222222,
+   "recall": 0.5833333333333334
+  },
+  "sia2-a|0.25|halving": {
+   "mean_budget": 2396.0,
+   "mean_false": 0.008333333333333333,
+   "mean_selected": 2.566666666666667,
+   "mean_true": 2.558333333333333,
+   "n": 120,
+   "precision": 0.9967532467532467,
+   "recall": 0.8527777777777777
+  },
+  "sia2-a|0.25|oracle": {
+   "mean_budget": 0.0,
+   "mean_false": 0.0,
+   "mean_selected": 3.0,
+   "mean_true": 3.0,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "sia2-a|0.25|screen": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.0,
+   "mean_selected": 1.2416666666666667,
+   "mean_true": 1.2416666666666667,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 0.41388888888888886
+  },
+  "sia2-b|0.15|fixed": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.075,
+   "mean_selected": 0.4583333333333333,
+   "mean_true": 0.38333333333333336,
+   "n": 120,
+   "precision": 0.8363636363636363,
+   "recall": 0.12777777777777777
+  },
+  "sia2-b|0.15|halving": {
+   "mean_budget": 2396.0,
+   "mean_false": 0.008333333333333333,
+   "mean_selected": 0.625,
+   "mean_true": 0.6166666666666667,
+   "n": 120,
+   "precision": 0.9866666666666667,
+   "recall": 0.20555555555555555
+  },
+  "sia2-b|0.15|oracle": {
+   "mean_budget": 0.0,
+   "mean_false": 0.0,
+   "mean_selected": 3.0,
+   "mean_true": 3.0,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "sia2-b|0.15|screen": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.0,
+   "mean_selected": 0.4,
+   "mean_true": 0.4,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 0.13333333333333333
+  },
+  "sia2-b|0.20|fixed": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.075,
+   "mean_selected": 1.125,
+   "mean_true": 1.05,
+   "n": 120,
+   "precision": 0.9333333333333333,
+   "recall": 0.35
+  },
+  "sia2-b|0.20|halving": {
+   "mean_budget": 2396.0,
+   "mean_false": 0.058333333333333334,
+   "mean_selected": 1.6083333333333334,
+   "mean_true": 1.55,
+   "n": 120,
+   "precision": 0.9637305699481865,
+   "recall": 0.5166666666666667
+  },
+  "sia2-b|0.20|oracle": {
+   "mean_budget": 0.0,
+   "mean_false": 0.0,
+   "mean_selected": 3.0,
+   "mean_true": 3.0,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "sia2-b|0.20|screen": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.0,
+   "mean_selected": 0.9,
+   "mean_true": 0.9,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 0.3
+  },
+  "sia2-b|0.25|fixed": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.11666666666666667,
+   "mean_selected": 1.925,
+   "mean_true": 1.8083333333333333,
+   "n": 120,
+   "precision": 0.9393939393939394,
+   "recall": 0.6027777777777777
+  },
+  "sia2-b|0.25|halving": {
+   "mean_budget": 2396.0,
+   "mean_false": 0.008333333333333333,
+   "mean_selected": 2.45,
+   "mean_true": 2.441666666666667,
+   "n": 120,
+   "precision": 0.9965986394557823,
+   "recall": 0.8138888888888889
+  },
+  "sia2-b|0.25|oracle": {
+   "mean_budget": 0.0,
+   "mean_false": 0.0,
+   "mean_selected": 3.0,
+   "mean_true": 3.0,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 1.0
+  },
+  "sia2-b|0.25|screen": {
+   "mean_budget": 2400.0,
+   "mean_false": 0.0,
+   "mean_selected": 1.2333333333333334,
+   "mean_true": 1.2333333333333334,
+   "n": 120,
+   "precision": 1.0,
+   "recall": 0.4111111111111111
+  }
+ },
+ "design": {
+  "K": 40,
+  "alpha": 0.05,
+  "budget_B": 2400,
+  "common_random_numbers": true,
+  "deltas": [
+   0.15,
+   0.2,
+   0.25
+  ],
+  "noise_sd": 0.4,
+  "policies": {
+   "fixed": "60 per candidate, materiality gate",
+   "halving": "successive halving to 8, equal confirmation, gate",
+   "oracle": "true set",
+   "screen": "6 per candidate, drop UCB<=SESOI, confirm, gate"
+  },
+  "salts": [
+   "sia2-a",
+   "sia2-b"
+  ],
+  "sesoi": 0.1,
+  "shared_sd": 0.5,
+  "true_candidates": 3,
+  "worlds_per_cell": 120
+ },
+ "engine_sha256": {
+  "cain/sia2/run.py": "9b5b8b2551169cf9879e3a4dc619c39f883832082b3c8ac4a829b1577af7fbe2"
+ },
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-11-30T10:05:43Z",
+ "headline": {
+  "at_0.15_halving": 0.6083333333333333,
+  "at_0.20": {
+   "fixed": {
+    "false": 0.06666666666666667,
+    "precision": 0.9402985074626866,
+    "true": 1.05
+   },
+   "halving": {
+    "false": 0.008333333333333333,
+    "precision": 0.9951456310679612,
+    "true": 1.7083333333333333
+   },
+   "oracle": {
+    "false": 0.0,
+    "precision": 1.0,
+    "true": 3.0
+   },
+   "screen": {
+    "false": 0.0,
+    "precision": 1.0,
+    "true": 0.9583333333333334
+   }
+  },
+  "at_0.25_halving": 2.558333333333333,
+  "frontier_note": "the smallest effect tested where halving reaches 2/3 is 0.25; 0.15 remains below the frontier at B=2400"
+ },
+ "hypotheses": {
+  "H1_halving_beats_fixed_at_020": {
+   "claim": "at delta=0.20 and equal B, halving finds >=0.5 more true candidates than fixed",
+   "supported": true,
+   "values": [
+    1.7083333333333333,
+    1.05
+   ]
+  },
+  "H2_false_discoveries_bounded": {
+   "claim": "halving's mean false discoveries are <=0.25 at every delta",
+   "supported": true,
+   "values": {
+    "0.15": 0.016666666666666666,
+    "0.20": 0.008333333333333333,
+    "0.25": 0.008333333333333333
+   }
+  },
+  "H3_halving_beats_screen": {
+   "claim": "at delta=0.20, halving finds >=0.5 more true candidates than the screen policy",
+   "supported": true,
+   "values": [
+    1.7083333333333333,
+    0.9583333333333334
+   ]
+  },
+  "H4_sparse_frontier": {
+   "claim": "halving finds at least 2.0 of 3 true candidates at delta=0.25",
+   "supported": true,
+   "value": 2.558333333333333
+  },
+  "H5_replication": {
+   "claim": "the H1 direction repeats on the second salt",
+   "salt2": {
+    "fixed": 1.05,
+    "halving": 1.55
+   },
+   "supported": true
+  },
+  "H6_oracle_sanity": {
+   "claim": "the oracle finds all three true candidates",
+   "supported": true,
+   "value": 3.0
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "limits": [
+  "simulated candidate effects; not a model or a customer workload",
+  "K=40 with exactly three true candidates; other sparsity levels are not tested",
+  "common random numbers modelled as a shared world shock plus candidate noise",
+  "SESOI=0.10; a smaller gate needs more budget",
+  "two salts on one host; no external reviewer; no independent reproduction"
+ ],
+ "model_calls": 0,
+ "prereg_sha256": "f615d2d2a2e5241ec648051b6312172e9237fd05bdcbf9f1bac0a35512fab383",
+ "schema": "cain42.sia2.report.v1",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-2",
+ "title": "Sparse discovery frontier (K=40, three real changes)",
+ "verdict": "SPARSE_DISCOVERY_FRONTIER_SUPPORTED",
+ "wall_seconds": 22.329
+}

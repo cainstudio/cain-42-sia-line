@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia18c.designation.v1",
+ "study": "SIA-18C",
+ "reason": "Cost-aware streaming discovery: does the SIA-17S precision win survive order, cost heterogeneity and a bursty rate?",
+ "namespace": "cain/sia18c",
+ "artifacts": "artifacts/sia18c",
+ "bundle": "sia18c-cost-aware-streaming-2026-11-30",
+ "page": "/sia18c.html",
+ "claim": "C-SIA18C",
+ "recorded_at": "2026-11-30T19:22:52Z"
+}

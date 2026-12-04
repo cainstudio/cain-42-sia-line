@@ -1,0 +1,66 @@
+{
+ "excluded": [
+  {
+   "id": "ACE-2",
+   "reason": "published per-world `sealed` vector does not reproduce the report's `final` endpoint (salt 1 ADAPT 0.5721 vs 0.6519; FROZEN 0.6380 vs 0.4123); the claimed endpoint has one value per salt"
+  },
+  {
+   "id": "SYNTH-2",
+   "reason": "publishes 10 arm-budget aggregates, no per-world rows; no honest variance available"
+  },
+  {
+   "id": "SYNTH-1",
+   "reason": "publishes arm aggregates only"
+  },
+  {
+   "id": "COE-1",
+   "reason": "publishes per-lineage curves (4 points), not paired per-world rows"
+  },
+  {
+   "id": "IOP-2",
+   "reason": "publishes per-salt curves and a collective table, not paired per-world rows"
+  },
+  {
+   "id": "ORG-1",
+   "reason": "publishes stage aggregates and 12-world transfer vectors; no matched arm rows for the internal generations"
+  },
+  {
+   "id": "ORG-2",
+   "reason": "publishes generation aggregates and transfer vectors only"
+  },
+  {
+   "id": "CLW",
+   "reason": "publishes stage metrics and a research-call log, not paired arm rows"
+  },
+  {
+   "id": "CIC-6",
+   "reason": "publishes arm aggregates (accuracy, fits), no per-task rows"
+  }
+ ],
+ "in_scope": [
+  "PRS-1",
+  "META-1",
+  "CMP-1",
+  "XGR-1"
+ ],
+ "schema": "cain42.rsd.scope.v1",
+ "sources": {
+  "CMP-1": {
+   "path": "artifacts/cmp/CMP_RUN_REPORT.json",
+   "sha256": "b65a71ce42a55b8bcd77966f96fe272907339d74a49825b95e823d647c6a9578"
+  },
+  "META-1": {
+   "path": "artifacts/meta/META_RUN_REPORT.json",
+   "sha256": "6dce086aafd32851126cc10e0a1542e34dc7edb6deb273132072c099269cc4a4"
+  },
+  "PRS-1": {
+   "path": "artifacts/prs/PRS_RUN_REPORT.json",
+   "sha256": "75cdd980ef3c7b9e34468d6bee2fcdf2b997cba32ab8c555f8d755863e70d9e8"
+  },
+  "XGR-1": {
+   "path": "artifacts/xgr/XGR_RUN_REPORT.json",
+   "sha256": "f8a71efd7b95b63f6535036e57bfec47b2750f067f51c5e80f15ef77c027dac0"
+  }
+ },
+ "study": "RSD-1"
+}

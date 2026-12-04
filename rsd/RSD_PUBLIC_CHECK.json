@@ -1,0 +1,8 @@
+{
+ "schema": "cain42.rsd.public_check.v1",
+ "study": "RSD-1",
+ "checks": 13,
+ "passed": 13,
+ "failed": [],
+ "at": "2026-11-30T07:59:05Z"
+}

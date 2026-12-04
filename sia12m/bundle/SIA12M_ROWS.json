@@ -1,0 +1,393 @@
+{
+ "schema": "cain42.sia12m.rows.v1",
+ "study": "SIA-12M",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "engine_sha256": "84cc9fcded2b322285bf441026858d1fc9065a8669864d4fa32ce19bf0592946",
+ "prereg_sha256": "51cfbb8876962c194e943fe22e25675cbe15a2ae35afcc3b19802c1ce96c07bb",
+ "studies": [
+  {
+   "study": "SIA-7C",
+   "pilot_report": "artifacts/sia7c/SIA7C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia7c/SIA7C_RUN_REPORT.json",
+   "pilot_sha256": "8498e88805057ebc09e60f8e766e9fd527cc763868ee128612e1604073b3e212",
+   "sealed_sha256": "674521e05fe5e7cc33cb9963adc8e727a1e531e2efea20c1cc5ee1c226c62356",
+   "pilot_supported": 9,
+   "pilot_total": 9,
+   "sealed_supported": 9,
+   "sealed_total": 9,
+   "common": 9,
+   "flips": 0,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+   "sealed_verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "SUPPORTED",
+   "flip_names": []
+  },
+  {
+   "study": "SIA-8C",
+   "pilot_report": "artifacts/sia8c/SIA8C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia8c/SIA8C_RUN_REPORT.json",
+   "pilot_sha256": "903ba142904aca10f7d63b1a9de4c2c3951629567d66661b2caa6aa032cc402c",
+   "sealed_sha256": "de57fd5f783ca1fcb3580961beb07deacdc43108fde280d55ccd07c29cb7302e",
+   "pilot_supported": 8,
+   "pilot_total": 8,
+   "sealed_supported": 8,
+   "sealed_total": 8,
+   "common": 8,
+   "flips": 0,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "sealed_verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "SUPPORTED",
+   "flip_names": []
+  },
+  {
+   "study": "SIA-9C",
+   "pilot_report": "artifacts/sia9c/SIA9C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia9c/SIA9C_RUN_REPORT.json",
+   "pilot_sha256": "74b49647b5bd20fdaf57528d972a607bf0d2af0a8050b9eb8723d54326093e59",
+   "sealed_sha256": "e59dd1306f033d8fa62905f5846090088658e707d7e51c68bf115c3a89f31d67",
+   "pilot_supported": 8,
+   "pilot_total": 8,
+   "sealed_supported": 4,
+   "sealed_total": 8,
+   "common": 8,
+   "flips": 4,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "ROTATING_CONTRAST_WINDOWED_RECOVERY_SUPPORTED",
+   "sealed_verdict": "NOT_SUPPORTED",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "NOT_SUPPORTED",
+   "flip_names": [
+    "H1_decorrelating_rotation_degrades_whole_trace",
+    "H2_windowed_recovers_detection",
+    "H6_stale_covariance_is_less_safe",
+    "H7_replication"
+   ]
+  },
+  {
+   "study": "SIA-10C",
+   "pilot_report": "artifacts/sia10c/SIA10C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia10c/SIA10C_RUN_REPORT.json",
+   "pilot_sha256": "0b749ef30bef648826dd703762004a70635f29f0c57ee19d53c59f38479817f2",
+   "sealed_sha256": "95a3e7a89cf5ef340bb62eac9ad17954f0df761a8697ba2c033c9b85e3d96573",
+   "pilot_supported": 7,
+   "pilot_total": 7,
+   "sealed_supported": 7,
+   "sealed_total": 7,
+   "common": 7,
+   "flips": 0,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "SEGMENTED_FACTOR_RECOVERY_SUPPORTED",
+   "sealed_verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "SUPPORTED",
+   "flip_names": []
+  },
+  {
+   "study": "SIA-11R",
+   "pilot_report": "artifacts/sia11r/SIA11R_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia11r/SIA11R_RUN_REPORT.json",
+   "pilot_sha256": "cefbf533c40bb9319d5af7bca7d73ed99392ca8f9767fd06332ee76e9b6ac4fe",
+   "sealed_sha256": "ae0d5bfb3afab454a8860bdb2cfefc9728ca408a156263cc2e7932d06253661b",
+   "pilot_supported": 4,
+   "pilot_total": 6,
+   "sealed_supported": 4,
+   "sealed_total": 6,
+   "common": 6,
+   "flips": 0,
+   "pilot_worlds": null,
+   "sealed_worlds": null,
+   "pilot_verdict": "NOT_SUPPORTED",
+   "sealed_verdict": "NOT_SUPPORTED",
+   "pilot_class": "NOT_SUPPORTED",
+   "sealed_class": "NOT_SUPPORTED",
+   "flip_names": []
+  }
+ ],
+ "rows": [
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H1_contrast_shock_beats_block_mean",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H2_no_harm_common_mode",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H3_beats_halving_every_sparse_regime",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H4_false_discoveries_bounded",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H5_precision",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H6_no_harm_without_shock",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H7_budget_respected",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H8_replication",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-7C",
+   "hypothesis": "H9_factor_count_recovered",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H1_detection_boundary",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H2_conditional_gain_when_dense",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H3_survives_sparse5",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H4_safe_fallback_at_edge",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H5_aggressive_threshold_extends_to_edge",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H6_aggressive_threshold_stays_safe",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H7_replication",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-8C",
+   "hypothesis": "H8_budget_respected",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H1_decorrelating_rotation_degrades_whole_trace",
+   "pilot": true,
+   "sealed": false,
+   "flipped": true
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H2_windowed_recovers_detection",
+   "pilot": true,
+   "sealed": false,
+   "flipped": true
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H3_no_harm_when_stationary",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H4_synchronised_rotation_is_gauge",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H5_windowed_null_safety",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H6_stale_covariance_is_less_safe",
+   "pilot": true,
+   "sealed": false,
+   "flipped": true
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H7_replication",
+   "pilot": true,
+   "sealed": false,
+   "flipped": true
+  },
+  {
+   "study": "SIA-9C",
+   "hypothesis": "H8_budget_respected",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H1_whole_trace_absorbs_a_shared_time_change",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H2_the_mechanism_is_a_higher_factor_count",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H3_segmentation_is_unnecessary",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H4_no_harm_when_stationary",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H5_null_safety",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H6_replication",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-10C",
+   "hypothesis": "H7_budget_respected",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-11R",
+   "hypothesis": "H1_real_outcome_matrix_has_a_common_factor",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-11R",
+   "hypothesis": "H2_factor_reduces_the_se_of_the_estimate",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-11R",
+   "hypothesis": "H3_factor_selects_the_best_configuration_more_often",
+   "pilot": false,
+   "sealed": false,
+   "flipped": false
+  },
+  {
+   "study": "SIA-11R",
+   "hypothesis": "H4_held_out_accuracy_is_not_worse",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  },
+  {
+   "study": "SIA-11R",
+   "hypothesis": "H5_replication",
+   "pilot": false,
+   "sealed": false,
+   "flipped": false
+  },
+  {
+   "study": "SIA-11R",
+   "hypothesis": "H6_draws_are_valid",
+   "pilot": true,
+   "sealed": true,
+   "flipped": false
+  }
+ ],
+ "design": {
+  "studies": [
+   "SIA-7C",
+   "SIA-8C",
+   "SIA-9C",
+   "SIA-10C",
+   "SIA-11R"
+  ],
+  "common_hypotheses": 38
+ }
+}

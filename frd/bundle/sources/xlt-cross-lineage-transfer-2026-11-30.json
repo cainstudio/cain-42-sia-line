@@ -1,0 +1,230 @@
+{
+ "schema": "cain42.xlt1.snapshot.v1",
+ "study": "XLT-1",
+ "title": "Cross-lineage transfer: the OEL joint-search macro applied to the SIA method design",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "seal": "OMEGA-000001031",
+ "seal_number": 1031,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "4964448c3eaa3d68e222eff5b1b793a4eae078d70eb17819601e66e6610323b4",
+ "bundle": "https://clawx.click/evidence/xlt-cross-lineage-transfer-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/xlt-cross-lineage-transfer-2026-11-30/verify_xlt_offline.py",
+ "verifier_checks": "25/25",
+ "tamper": "9/9 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T16:17:01Z",
+ "hypotheses": {
+  "supported": 15,
+  "total": 18
+ },
+ "hypotheses_table": {
+  "H1_apparent_headroom_exists": false,
+  "H1_apparent_headroom_exists (salt 2)": true,
+  "H2_headroom_not_transferable": true,
+  "H2_headroom_not_transferable (salt 2)": false,
+  "H3_config_ranking_unreliable": true,
+  "H3_config_ranking_unreliable (salt 2)": true,
+  "H4_gated_transfer_not_confirmed": true,
+  "H4_gated_transfer_not_confirmed (salt 2)": true,
+  "H5_gate_does_not_hurt": true,
+  "H5_gate_does_not_hurt (salt 2)": true,
+  "H6_verified_beats_random": true,
+  "H6_verified_beats_random (salt 2)": true,
+  "H7_source_regimes_no_harm": true,
+  "H7_source_regimes_no_harm (salt 2)": false,
+  "H8_false_discoveries_and_budget": true,
+  "H8_false_discoveries_and_budget (salt 2)": true,
+  "H9_no_shock_no_harm": true,
+  "H9_no_shock_no_harm (salt 2)": true
+ },
+ "decidability": {
+  "H4_gated_transfer_not_confirmed": [
+   "INFORMATIVE_NULL",
+   -0.0729,
+   0.1117,
+   96
+  ],
+  "H4_gated_transfer_not_confirmed (salt 2)": [
+   "UNDERPOWERED",
+   0.0938,
+   0.1179,
+   96
+  ],
+  "H5_gate_does_not_hurt": [
+   "INFORMATIVE_NULL",
+   0.0,
+   0.0,
+   96
+  ],
+  "H5_gate_does_not_hurt (salt 2)": [
+   "INFORMATIVE_NULL",
+   -0.0208,
+   0.0411,
+   96
+  ],
+  "H6_verified_beats_random": [
+   "INFORMATIVE_NULL",
+   -0.0104,
+   0.1057,
+   96
+  ],
+  "H6_verified_beats_random (salt 2)": [
+   "UNDERPOWERED",
+   0.0208,
+   0.1375,
+   96
+  ]
+ },
+ "headline": {
+  "apparent_headroom": [
+   0.1146,
+   0.2812
+  ],
+  "transferable_gain": [
+   -0.0516,
+   0.0944
+  ],
+  "transferable_ci95": [
+   [
+    -0.0576,
+    -0.0456
+   ],
+   [
+    0.0879,
+    0.1009
+   ]
+  ],
+  "rank_spearman": [
+   0.1628,
+   0.4005
+  ],
+  "heldout_fixed": [
+   2.6042,
+   2.3958
+  ],
+  "heldout_verified": [
+   2.5312,
+   2.4896
+  ],
+  "heldout_random": [
+   2.5417,
+   2.4688
+  ],
+  "heldout_oracle": [
+   2.7188,
+   2.6771
+  ],
+  "regimes": {
+   "ho|bimodal|0.20|4800": {
+    "salt1": {
+     "fixed": 2.8333,
+     "oracle": 2.9167,
+     "random": 2.4583,
+     "tuned": 2.5833,
+     "verified": 2.5833
+    },
+    "salt2": {
+     "fixed": 2.3333,
+     "oracle": 2.7917,
+     "random": 2.4583,
+     "tuned": 2.5417,
+     "verified": 2.4583
+    }
+   },
+   "ho|negative|0.20|4800": {
+    "salt1": {
+     "fixed": 2.625,
+     "oracle": 2.9583,
+     "random": 2.75,
+     "tuned": 2.5833,
+     "verified": 2.5833
+    },
+    "salt2": {
+     "fixed": 2.3333,
+     "oracle": 2.8333,
+     "random": 2.4583,
+     "tuned": 2.5417,
+     "verified": 2.5417
+    }
+   },
+   "ho|heavytail|mix|4800": {
+    "salt1": {
+     "fixed": 2.0,
+     "oracle": 2.0,
+     "random": 1.9583,
+     "tuned": 2.0,
+     "verified": 2.0
+    },
+    "salt2": {
+     "fixed": 1.9583,
+     "oracle": 2.0833,
+     "random": 2.0,
+     "tuned": 2.0,
+     "verified": 2.0
+    }
+   },
+   "ho|noshock|0.20|4800": {
+    "salt1": {
+     "fixed": 2.9583,
+     "oracle": 3.0,
+     "random": 3.0,
+     "tuned": 2.9583,
+     "verified": 2.9583
+    },
+    "salt2": {
+     "fixed": 2.9583,
+     "oracle": 3.0,
+     "random": 2.9583,
+     "tuned": 2.9583,
+     "verified": 2.9583
+    }
+   }
+  }
+ },
+ "selection": {
+  "2ecf9b5754f3160a93035cf7afc64214": {
+   "best": [
+    2,
+    1.5,
+    0.5
+   ],
+   "adopted": [
+    2,
+    1.8,
+    0.5
+   ],
+   "verify_fixed": 2.3,
+   "verify_adopted": 2.3667
+  },
+  "604263ae706df1ea4656fcb827e72da9": {
+   "best": [
+    2,
+    1.15,
+    0.5
+   ],
+   "adopted": [
+    2,
+    1.15,
+    0.5
+   ],
+   "verify_fixed": 2.25,
+   "verify_adopted": 2.35
+  }
+ },
+ "replication": {
+  "H10_supported": false,
+  "note": "H1, H2 and H7 disagree across salts; the gated held-out effect and the split-half transferable gain both change sign."
+ },
+ "finding": "The OEL joint-search + held-out-verification macro was ported to the SIA-6 method design (24 configurations of reference panel, pairing threshold and block fraction). Salt 1 / salt 2: apparent per-world headroom 0.115 / 0.281 of 3 true discoveries; split-half transferable gain -0.052 [-0.058, -0.046] / +0.094 [+0.088, +0.101]; ranking rho 0.163 / 0.400; held-out gated effect -0.073 / +0.094. The signs disagree across salts and no stable cross-lineage transfer is established. This is a sealed negative with a measured diagnosis, not a capability gain.",
+ "lineage": "SIA-6 (regression control variate) -> XLT-1 (OEL-3 joint-search macro ported to the SIA design space; no stable transfer)",
+ "limits": [
+  "constructed sparse-discovery microcosm with a linear shock-loading model; not a customer workload",
+  "the joint-search macro is operator-declared (24 configurations), not invented by the organism",
+  "the held-out regimes share the generator family (near transfer), not a different domain",
+  "configurations are tuned on 5 regimes and verified on the same 5 with fresh worlds; held-out regimes are touched only by evaluation",
+  "record-level verifier (no engine re-execution); one host; no external reviewer"
+ ]
+}

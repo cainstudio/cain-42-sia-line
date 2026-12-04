@@ -1,0 +1,63 @@
+{
+ "created_at": "2026-11-30T08:46:20Z",
+ "design": {
+  "K_candidates": 8,
+  "alpha": 0.05,
+  "budget_B": 960,
+  "candidate_noise_sd": 0.4,
+  "common_random_numbers": true,
+  "deltas": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2
+  ],
+  "frontier": "smallest delta whose power reaches 0.80, linear interpolation between measured deltas",
+  "heldout": "200 fresh paired evaluations of the selected candidate; confirmed iff the mean is positive",
+  "heldout_evaluations": 200,
+  "policies": {
+   "fixed": "60 evaluations per candidate, argmax, select only if one-sided 95% LCB > SESOI",
+   "halving": "successive halving to one survivor, then the same materiality gate",
+   "sia": "LUCB identification of the leader, then spend the remainder confirming the leader; select only if LCB > SESOI"
+  },
+  "power_target": 0.8,
+  "salts": [
+   "sia-salt-a",
+   "sia-salt-b"
+  ],
+  "sesoi": 0.05,
+  "shared_world_sd": 0.5,
+  "true_candidates": 1,
+  "worlds_per_delta_per_salt": 240
+ },
+ "disclosure": {
+  "D1": "the first analysis computed the held-out rate over all worlds, including abstentions; the hypothesis says 'of SIA selections'. Corrected to the selected-only denominator before the freeze; no arm, budget, delta, policy, world or threshold changed.",
+  "pilot": "parameter choice (K, B, noise, deltas) was fixed after a small non-sealed pilot used only to check the simulation ran and to avoid a degenerate design"
+ },
+ "engine_files": {
+  "cain/sia/policies.py": "3ca468945973aa4b02ff14bde6d0755e75e105c9da1cb027a30ec71875670cc2",
+  "cain/sia/run.py": "76dcdce0f2a8b1aaf018d1a9f723bd9b494a3676cbee1e0aeea50686bf7c0a8a"
+ },
+ "hypotheses": {
+  "H1_sia_beats_fixed_at_010": "at delta=0.10 and equal B, SIA power exceeds fixed-with-materiality by >=0.10",
+  "H2_calibrated_false_promotion": "SIA and fixed-with-materiality promote a null in <=5% of all-null worlds",
+  "H3_frontier_shift": "SIA's 80%-power frontier is at least 0.03 below fixed-with-materiality's",
+  "H4_no_single_dominator": "SIA leads at delta=0.10 while halving leads at delta=0.20",
+  "H5_replication": "the H1 direction (SIA - fixed >= 0.10 at delta=0.10) repeats on the second salt",
+  "H6_heldout_confirms": "at delta=0.10, >=90% of SIA selections replicate a positive effect on 200 fresh evaluations (denominator: selections, not worlds)"
+ },
+ "limits": [
+  "simulated candidate effects; not a model or a customer workload",
+  "one true candidate among eight; a sparse many-candidate regime is the next experiment",
+  "common random numbers are modelled as a shared world shock plus candidate noise",
+  "SESOI=0.05; a smaller materiality gate needs more budget",
+  "two salts on one host; no external reviewer; no independent reproduction"
+ ],
+ "prereg_sha256": "346e56a8c5ddb6c4d0e876e2f9c28c62c68ddddb647eae4449cc74068b6bfcb0",
+ "question": "At an equal total evaluation budget and a calibrated false-promotion rate, does an information-directed allocation of experiments detect smaller true improvements than fixed allocation or sequential halving?",
+ "schema": "cain42.sia.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-1",
+ "title": "Sequential Information Allocation for RSI decisions"
+}

@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.csp1.tamper.v1",
+ "study": "CSP-1",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes",
+    "decidability recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "every hypothesis recomputes",
+   "failed": [
+    "every hypothesis recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "primary",
+   "expected": "primary claim",
+   "failed": [
+    "primary claim"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 8,
+ "total": 8,
+ "all_rejected": true
+}

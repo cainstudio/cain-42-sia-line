@@ -1,0 +1,339 @@
+{
+ "generated_at": "2026-12-04T17:47:17Z",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "cycle": "RSD-1 -> SIA-1 -> RSI-B1 -> SIA-2 -> SIA-3 -> OEL-1 -> SIA-4 -> SIA-5 -> SIA-6 -> OEL-1R -> B1-R -> B1-R2 -> CLADDER-FULL-1 -> LEV-2 -> REVIEW-PACKET -> SIA-8C -> RSI-NINTH -> RSI-TWELFTH -> RSI-SIXTH -> RSI-ALPHABET -> RSI-ASCENT -> SIA-21A -> SIA-20M -> SIA-19V -> SIA-18C -> SIA-17S -> SIA-13R -> SIA-12M -> SIA-11R -> SIA-10C -> RSI-KIT-2 -> SIA-9C -> SIA-7C -> SIA-7 -> RTR-1 -> HPX-1 -> BLC-1 -> BLV-1 -> PWR-1 -> BID-1 -> RBL-1",
+ "records": [
+  {
+   "id": "RSD-1",
+   "seal": "OMEGA-000000995",
+   "verdict": "RSI_DECIDABILITY_AUDITED",
+   "metric": "80.0% underpowered \u00b7 median MDE 16.4 pts",
+   "evidence": "https://clawx.click/evidence/rsd-rsi-decidability-2026-11-30/",
+   "page": "/rsd.html"
+  },
+  {
+   "id": "SIA-1",
+   "seal": "OMEGA-000001001",
+   "verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+   "metric": "80% frontier 0.194 -> 0.159 at equal budget",
+   "evidence": "https://clawx.click/evidence/sia-1-adaptive-allocation-2026-11-30/",
+   "page": "/sia.html"
+  },
+  {
+   "id": "RSI-B1",
+   "seal": "OMEGA-000001008",
+   "verdict": "INFORMATIVE_NULL",
+   "metric": "meta-policy +0.0066 vs base (MDE 0.0172); fresh-seed replication same class, sign flips (-0.0069, MDE 0.0207); no advantage over 2x budget",
+   "evidence": "https://clawx.click/evidence/rsib-powered-meta-2026-11-30/",
+   "page": "/rl2.html"
+  },
+  {
+   "id": "SIA-2",
+   "seal": "OMEGA-000001004",
+   "verdict": "SPARSE_DISCOVERY_FRONTIER_SUPPORTED",
+   "metric": "sparse: 1.71/3 vs fixed 1.05/3 at 0.20",
+   "evidence": "https://clawx.click/evidence/sia2-sparse-discovery-2026-11-30/",
+   "page": "/sia2.html"
+  },
+  {
+   "id": "SIA-3",
+   "seal": "OMEGA-000001009",
+   "verdict": "DISCOVERY_COST_CURVE_MEASURED",
+   "metric": "2/3 true first at 4,800; halving 1.10 -> 2.96/3",
+   "evidence": "https://clawx.click/evidence/sia3-discovery-cost-2026-11-30/",
+   "page": "/sia3.html"
+  },
+  {
+   "id": "OEL-1",
+   "seal": "OMEGA-000001007",
+   "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+   "metric": "foreign hard family 0.69 -> 1.00 through verified exchange",
+   "evidence": "https://clawx.click/evidence/e481-oel-open-ended-lineage-2026-11-30/",
+   "page": "/oel.html"
+  },
+  {
+   "id": "SIA-4",
+   "seal": "OMEGA-000001016",
+   "verdict": "REGIME_TRANSFER_PARTIAL",
+   "metric": "cross-regime transfer PARTIAL; halving best in all four regimes",
+   "evidence": "https://clawx.click/evidence/sia4-cross-regime-2026-11-30/",
+   "page": "/sia4.html"
+  },
+  {
+   "id": "SIA-5",
+   "seal": "OMEGA-000001025",
+   "verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED",
+   "metric": "method lowers the cost: 2/3 at 2,400 (halving 4,800); 0.15 reaches 2.06/3 at 9,600",
+   "evidence": "https://clawx.click/evidence/sia5-adaptive-discovery-2026-11-30/",
+   "page": "/sia5.html"
+  },
+  {
+   "id": "SIA-6",
+   "seal": "OMEGA-000001026",
+   "verdict": "HETEROGENEITY_ROBUST_METHOD_SUPPORTED",
+   "metric": "unequal loadings break SIA-5 (1.79 -> 1.06); regression repairs it (1.78)",
+   "evidence": "https://clawx.click/evidence/sia6-heterogeneous-loading-2026-11-30/",
+   "page": "/sia6.html"
+  },
+  {
+   "id": "OEL-1R",
+   "seal": "OMEGA-000001014",
+   "verdict": "OPEN_ENDED_LINEAGE_SUPPORTED",
+   "metric": "fresh-salt replication 0.97 / 1.00 vs 0.70",
+   "evidence": "https://clawx.click/evidence/e482-oel-fresh-salt-2026-11-30/",
+   "page": "/oel2.html"
+  },
+  {
+   "id": "B1-R",
+   "seal": "OMEGA-000001015",
+   "verdict": "INFORMATIVE_NULL",
+   "metric": "powered null replicates: +0.0016 at MDE 0.0167",
+   "evidence": "https://clawx.click/evidence/b1r-second-order-replication-2026-11-30/",
+   "page": "/b1r.html"
+  },
+  {
+   "id": "B1-R2",
+   "seal": "OMEGA-000001018",
+   "verdict": "INFORMATIVE_NULL",
+   "metric": "independent implementation: null at +0.0050, MDE 0.0144",
+   "evidence": "https://clawx.click/evidence/b1r2-independent-replication-2026-11-30/",
+   "page": "/b1r2.html"
+  },
+  {
+   "id": "CLADDER-FULL-1",
+   "seal": "OMEGA-000001000",
+   "verdict": "SURFACE_INVARIANCE_CONFIRMED_FULL_RELEASE",
+   "metric": "+0.289 / +0.299 at MDE 0.031; 8/9, 9/9, 12/12, 12/12 stories",
+   "evidence": "https://clawx.click/evidence/cladder-full-1-2026-11-30/",
+   "page": "/cladder-full.html"
+  },
+  {
+   "id": "LEV-2",
+   "seal": "OMEGA-000000993",
+   "verdict": "IMPROVER_NOT_IMPROVED",
+   "metric": "self-rewrite \u22120.0161 vs parent; \u22120.0203 vs random",
+   "evidence": "https://clawx.click/evidence/lev2-improver-improvement-2026-11-30/",
+   "page": "/lev2.html"
+  },
+  {
+   "id": "REVIEW-PACKET",
+   "seal": "OMEGA-000001005",
+   "verdict": "AWAITING_EXTERNAL_REVIEWER",
+   "metric": "external review AWAITING_EXTERNAL_REVIEWER",
+   "evidence": "https://clawx.click/evidence/review-packet-cladder-lev2-2026-11-30/",
+   "page": "/review-packet.html"
+  },
+  {
+   "id": "SIA-8C",
+   "seal": "OMEGA-000001037",
+   "verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "metric": "contrast detection boundary at S=2; gap 2.5 extends it with 0 false discoveries; validation costs sample",
+   "evidence": "https://clawx.click/evidence/sia8c-sparse-contrast-2026-11-30/",
+   "page": "/sia8c.html"
+  },
+  {
+   "id": "RSI-NINTH",
+   "seal": "OMEGA-000001320",
+   "verdict": "RSI_NINTH_RUNG_SUPPORTED",
+   "metric": "Representation expansion reaches the ninth rung: 0/20 -> 20/20 at rungs 4-9, 6 vs 8.57 packages",
+   "evidence": "https://clawx.click/evidence/rsi-ninth-rung-2026-11-30/",
+   "page": "/rsi-ninth.html"
+  },
+  {
+   "id": "RSI-TWELFTH",
+   "seal": "OMEGA-000001322",
+   "verdict": "RSI_TWELFTH_RUNG_SUPPORTED",
+   "metric": "Representation expansion reaches the twelfth rung: 0/20 -> 20/20 at rungs 4-12, 9 vs 11.69 packages",
+   "evidence": "https://clawx.click/evidence/rsi-twelfth-rung-2026-11-30/",
+   "page": "/rsi-twelfth.html"
+  },
+  {
+   "id": "RSI-SIXTH",
+   "seal": "OMEGA-000001316",
+   "verdict": "RSI_SIXTH_RUNG_SUPPORTED",
+   "metric": "Representation expansion reaches the sixth rung: 0/20 -> 20/20/20 at rungs 4-6, 3 vs 5.25 packages",
+   "evidence": "https://clawx.click/evidence/rsi-sixth-rung-2026-11-30/",
+   "page": "/rsi-sixth.html"
+  },
+  {
+   "id": "RSI-ALPHABET",
+   "seal": "OMEGA-000001315",
+   "verdict": "RSI_ALPHABET_EXPANSION_SUPPORTED",
+   "metric": "Representation expansion: base 0/20 at rungs 4-5, verified exchange 20/20; 2 vs 3.33 packages",
+   "evidence": "https://clawx.click/evidence/rsi-alphabet-expansion-2026-11-30/",
+   "page": "/rsi-alphabet.html"
+  },
+  {
+   "id": "RSI-ASCENT",
+   "seal": "OMEGA-000001313",
+   "verdict": "RSI_FIFTH_RUNG_SUPPORTED",
+   "metric": "Third-rung plateau is memorylessness; governed memory reaches RSI rung five (0.610 -> 0.636; +0.027 fresh)",
+   "evidence": "https://clawx.click/evidence/rsi-ascent-fifth-rung-2026-11-30/",
+   "page": "/rsi-ascent.html"
+  },
+  {
+   "id": "SIA-21A",
+   "seal": "OMEGA-000001312",
+   "verdict": "ALIAS_RESOLUTION_GATE_SUPPORTED",
+   "metric": "Fix-safety gate alias audit: 17 false-safes closed, benign 8/8, held-out corpora",
+   "evidence": "https://clawx.click/evidence/sia21a-alias-gate-2026-11-30/",
+   "page": "/sia21a.html"
+  },
+  {
+   "id": "SIA-20M",
+   "seal": "OMEGA-000001261",
+   "verdict": "GUARD_MUTATION_AUDITED_GAP_FIXED",
+   "metric": "Fix-safety gate certified pathlib writes; found and closed (mutation 0.49 -> 1.00)",
+   "evidence": "https://clawx.click/evidence/sia20m-guard-audit-2026-11-30/",
+   "page": "/sia20m.html"
+  },
+  {
+   "id": "SIA-19V",
+   "seal": "OMEGA-000001255",
+   "verdict": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN",
+   "metric": "Mutation audit: the statistical core killed 0.22 of mutants; the repair kills 99/99 harmful",
+   "evidence": "https://clawx.click/evidence/sia19v-mutation-audit-2026-11-30/",
+   "page": "/sia19v.html"
+  },
+  {
+   "id": "SIA-18C",
+   "seal": "OMEGA-000001250",
+   "verdict": "STREAMING_PRECISION_ROBUST",
+   "metric": "Streaming precision holds in 8/8 stress cells; cost-aware ranking loses recall",
+   "evidence": "https://clawx.click/evidence/sia18c-cost-aware-streaming-2026-11-30/",
+   "page": "/sia18c.html"
+  },
+  {
+   "id": "SIA-17S",
+   "seal": "OMEGA-000001249",
+   "verdict": "STREAMING_CONCENTRATION_SUPPORTED",
+   "metric": "Streaming sparse discovery: a cheap pilot cuts false discoveries ~63x at 96% recall",
+   "evidence": "https://clawx.click/evidence/sia17s-streaming-discovery-2026-11-30/",
+   "page": "/sia17s.html"
+  },
+  {
+   "id": "SIA-13R",
+   "seal": "OMEGA-000001248",
+   "verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED",
+   "metric": "CV shrinkage repairs the real-data collapse (0.53 -> 0.94) with no lift claimed",
+   "evidence": "https://clawx.click/evidence/sia13r-cv-shrinkage-2026-11-30/",
+   "page": "/sia13r.html"
+  },
+  {
+   "id": "SIA-12M",
+   "seal": "OMEGA-000001183",
+   "verdict": "PILOT_OPTIMISM_MEASURED",
+   "metric": "pilot audit: 4/38 hypotheses flip, all optimistic, one study; pilot MDE 1.73x sealed",
+   "evidence": "https://clawx.click/evidence/sia12m-pilot-audit-2026-11-30/",
+   "page": "/sia12m.html"
+  },
+  {
+   "id": "SIA-11R",
+   "seal": "OMEGA-000001077",
+   "verdict": "NOT_SUPPORTED",
+   "metric": "real CLADDER transfer: SE 0.58 but selection 0.954 -> 0.924; uncapped factors over-correct (NOT_SUPPORTED)",
+   "evidence": "https://clawx.click/evidence/sia11r-real-cladder-2026-11-30/",
+   "page": "/sia11r.html"
+  },
+  {
+   "id": "SIA-10C",
+   "seal": "OMEGA-000001070",
+   "verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS",
+   "metric": "a shared-time direction change is absorbed by a higher factor count; segmentation unnecessary",
+   "evidence": "https://clawx.click/evidence/sia10c-segmented-factor-2026-11-30/",
+   "page": "/sia10c.html"
+  },
+  {
+   "id": "RSI-KIT-2",
+   "seal": "OMEGA-000001067",
+   "verdict": "CLEAN_COPY_8_OF_8",
+   "metric": "eight sealed RSI bundles re-verified from clean copies (8/8)",
+   "evidence": "https://clawx.click/evidence/rsi-kit-2-2026-11-30/",
+   "page": "/rsi-kit2.html"
+  },
+  {
+   "id": "SIA-9C",
+   "seal": "OMEGA-000001059",
+   "verdict": "NOT_SUPPORTED",
+   "metric": "contrast detection boundary at S=2; gap 2.5 extends it with 0 false discoveries; validation costs sample",
+   "evidence": "https://clawx.click/evidence/sia9c-rotating-contrast-2026-11-30/",
+   "page": "/sia9c.html"
+  },
+  {
+   "id": "SIA-7C",
+   "seal": "OMEGA-000001032",
+   "verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+   "metric": "a mean-zero (contrast) shock blinds every mean-based control; differencing + a factor model recovers it (F1 0.39 -> 1.04)",
+   "evidence": "https://clawx.click/evidence/sia7c-contrast-shock-2026-11-30/",
+   "page": "/sia7c.html"
+  },
+  {
+   "id": "SIA-7",
+   "seal": "OMEGA-000001028",
+   "verdict": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED",
+   "metric": "free covariate: power 0.59 -> 0.85; real 3-point decision 3,053 -> 1,000 questions",
+   "evidence": "https://clawx.click/evidence/sia7-covariate-meta-2026-11-30/",
+   "page": "/sia7.html"
+  },
+  {
+   "id": "RTR-1",
+   "seal": {
+    "number": 1918,
+    "label": "OMEGA-000001918",
+    "verdict": "ALLOWED"
+   },
+   "verdict": "",
+   "metric": "truth-free routing: 16.9% fewer capability applications at identical accuracy; oracle gap not reachable",
+   "evidence": "https://clawx.click/evidence/rtr-waste-router-2026-11-30/",
+   "page": "/rtr.html"
+  },
+  {
+   "id": "HPX-1",
+   "seal": "OMEGA-000001036",
+   "verdict": "HEADROOM_MEASURED_POLICY_SELECTION_UNREACHABLE",
+   "metric": "8-operator headroom +0.0942 measured on real CLADDER; no deployable policy reaches it",
+   "evidence": "https://clawx.click/evidence/hpx-operator-headroom-2026-11-30/",
+   "page": "/hpx.html"
+  },
+  {
+   "id": "BLC-1",
+   "seal": "OMEGA-000001055",
+   "verdict": "BLOCKED_REDECISION_SUPPORTED",
+   "metric": "blocked re-decision: 10 -> 19 of 50 decidable, 9 verdicts resolved, 0 new positives, point estimates unchanged",
+   "evidence": "https://clawx.click/evidence/blc-blocked-redecision-2026-11-30/",
+   "page": "/blc.html"
+  },
+  {
+   "id": "BLV-1",
+   "seal": "OMEGA-000001064",
+   "verdict": "BLOCKED_VARIANCE_CORRECTED",
+   "metric": "correction: fixed-block variance under-covers (0.717); cluster-robust gives 10 -> 11 of 50 and 1 verdict change",
+   "evidence": "https://clawx.click/evidence/blv-blocked-variance-2026-11-30/",
+   "page": "/blv.html"
+  },
+  {
+   "id": "PWR-1",
+   "seal": "OMEGA-000001069",
+   "verdict": "BLOCK_BUDGET_MAPPED",
+   "metric": "block budget: median 79 independent blocks for 80% power at 5 points; 20 of 50 at <=48; CMP/XGR need hundreds",
+   "evidence": "https://clawx.click/evidence/pwr-block-budget-2026-11-30/",
+   "page": "/pwr.html"
+  },
+  {
+   "id": "BID-1",
+   "seal": "OMEGA-000001071",
+   "verdict": "BLOCK_IDENTIFIABILITY_CORRECTED",
+   "metric": "correction: only 26 contrasts have repeated blocks (median 14); 24 singletons have no identifiable budget",
+   "evidence": "https://clawx.click/evidence/bid-block-identifiability-2026-11-30/",
+   "page": "/bid.html"
+  },
+  {
+   "id": "RBL-1",
+   "seal": "OMEGA-000001257",
+   "verdict": "REPEATED_BLOCK_DECISION_CONFIRMED",
+   "metric": "192 fresh blocks decide CMP composition at 5 points: +0.260, MDE 0.028, CONFIRMED on both salts",
+   "evidence": "https://clawx.click/evidence/rbl-repeated-block-2026-11-30/",
+   "page": "/rbl.html"
+  }
+ ]
+}

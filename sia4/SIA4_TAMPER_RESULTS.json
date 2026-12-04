@@ -1,0 +1,58 @@
+{
+ "schema": "cain42.sia4.tamper.v1",
+ "study": "SIA-4",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H2_meta_beats_best_single",
+   "failed": [
+    "H2_meta_beats_best_single"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 6,
+ "total": 6,
+ "all_rejected": true
+}

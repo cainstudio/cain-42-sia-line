@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia3/run.py": "caed95841fca601b63879e7b9ae6c0b575b58b4bd35ca77b7c10032efb5cde73"
+ },
+ "frozen_at": "2026-11-30T10:29:54Z",
+ "prereg_sha256": "405475caac7792ae3e2a7eda9b1c0d19bdc770e99a174d05826f952599b0c5a9",
+ "schema": "cain42.sia3.engine_freeze.v1",
+ "study": "SIA-3"
+}

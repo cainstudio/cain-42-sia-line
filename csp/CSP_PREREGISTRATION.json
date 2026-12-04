@@ -1,0 +1,77 @@
+{
+ "created_at": "2026-11-30T17:16:00Z",
+ "decidability": {
+  "n_per_salt": 192,
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE",
+  "sesoi": 0.15,
+  "unit": "one world in a contrast regime"
+ },
+ "design": {
+  "K": 40,
+  "cap": 4800,
+  "policies": [
+   "sia6",
+   "split",
+   "ctd",
+   "oracle"
+  ],
+  "protocol": "CTD's select/confirm and SIA-6's estimator imported unchanged; only the nuisance changes",
+  "regimes": 6,
+  "salts": 2,
+  "sesoi": 0.1,
+  "sparsities": [
+   40,
+   10,
+   5,
+   2
+  ],
+  "worlds": 48
+ },
+ "engine_files": {
+  "cain/csp/run.py": "b5a1d9df314a2af66b6a2c8ce637f4523cffadcf66cd71e9fbecd41a9f96b203",
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "hypotheses": {
+  "H1": "contrast regimes: ctd - split >= 0.15 (CONFIRMED)",
+  "H2": "contrast regimes: ctd - sia6 >= 0.15 (CONFIRMED)",
+  "H3": "common-mode control: ctd >= split - 0.05",
+  "H4": "the ctd-split gain is >=0.15 larger in common-mode than in contrast",
+  "H5": "null worlds: ctd mean false <= 0.05",
+  "H6": "no non-oracle arm exceeds the cap",
+  "H7": "H1-H4 repeat on salt 2"
+ },
+ "pilot": {
+  "note": "two non-sealed pilot salts, 6 worlds/cell; thresholds fixed after it",
+  "paired": {
+   "pilot-csp-alpha": {
+    "ctd_vs_sia6": [
+     "UNDERPOWERED",
+     0.167
+    ],
+    "ctd_vs_split": [
+     "CONFIRMED",
+     0.167
+    ]
+   },
+   "pilot-csp-beta": {
+    "ctd_vs_sia6": [
+     "UNDERPOWERED",
+     0.083
+    ],
+    "ctd_vs_split": [
+     "CONFIRMED",
+     0.208
+    ]
+   }
+  },
+  "verdict": "NOT_SUPPORTED"
+ },
+ "prereg_sha256": "2fb05be549a07c2ec342a42a8c4eca27953c3ee9ec369760461de45de1892af0",
+ "question": "CTD repaired SIA-7F's protocol ceiling under a single-factor loading nuisance. SIA-8C showed that a contrast nuisance (+-1 on a subset) is invisible to every mean-based control. Does CTD's protocol gain survive a contrast nuisance, or is it estimator-specific?",
+ "salt_commitment": "5bf091b1623e6d905b1e55d0426372b04f166115129d50c842e617a7b4e85668",
+ "schema": "cain42.csp1.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CSP-1",
+ "title": "Does confirm-to-decide survive a contrast nuisance?"
+}

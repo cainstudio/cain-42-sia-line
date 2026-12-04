@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/pps/run.py": "9f9083bf9b0ad42e2b5a6a4b2f25dfda6e4d5a79911f57ff8dce0d97073f1911"
+ },
+ "frozen_at": "2026-11-30T19:43:02Z",
+ "prereg_sha256": "23611637bf748c4cc56d0770fb0163d43ac969ec287f1951ffa8bdbcfea6814e",
+ "schema": "cain42.pps1.engine_freeze.v1",
+ "study": "PPS-1"
+}

@@ -1,0 +1,27 @@
+{
+ "created_at": "2026-11-30T18:26:15Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "CSP3_DEVIATIONS.json": "bd9136501d51a4971c54a3423c3c0b79737c5f3a1cbb9b93e5d910e91f7c0176",
+  "CSP3_ENGINE_FREEZE.json": "c292c325fad2d99bf3df488e68619d9a924127c91ec939e17538d80e564aaccc",
+  "CSP3_PREREGISTRATION.json": "52ea2e05ecd1bc84447b1b014c471ac7c4d5136c77a53f6626029f3546cdb3d0",
+  "CSP3_ROWS.json": "b9ffc4d912c784a7c12ddb4b9fa6474349e6191aa6388dd17a9a2ab219caabba",
+  "CSP3_ROWS.v1.json": "5d6633da119746e7996827e91a2a03b6c99a6ad2371e06fe78bbedac4645c877",
+  "CSP3_RUN_REPORT.json": "740804ab88ccbbca788411dc98923e0e4028cdda6f74b57f05c9e980b5798b47",
+  "CSP3_RUN_REPORT.v1.json": "ec582f029275fa936a3b0654f5c22be71910d6572f377bb832511c221025f566",
+  "LIMITATIONS.md": "ea62df5e860f6d7a6ad6b39ddcec54611971110a0fee63540101e3281b489d33",
+  "REPORT.md": "5ac41e4d4cf6c90a66253b21cf7c49edc2e24dbfb577efb1cf7e6723b483efc6",
+  "SALTS.revealed.json": "b42b52accc54d1a1cb4aed4f864ebc4a728ea70370b7a9ecfc14ff07a809f16e",
+  "verify_csp3_offline.py": "01bbec20b4f613bb64a89ed0485d62fe056cbac8d9c0a1302d2ba25838212ad8"
+ },
+ "merkle_root": "3073749e5bae6dc3e3075b5aca37a36ffadc39520522d570bc65e6f4be67f8fa",
+ "model_calls": 0,
+ "name": "csp3-sesoi-boundary-2026-11-30",
+ "pubkey_ed25519": "296ca03621ae35bd6ed85677abb0c5c0da50fefaf5a89a365406f20d64274e08",
+ "schema": "cain42.csp3.manifest.v1",
+ "signature": "06273f4ad822b528c6ff0fb7bfdd611ea1cfe72336b59b36f117ec5a8fde2a9a8a8261d795ca8574319b002f4c759b93cadece46ea16d70db9ddcfd282899603",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CSP-3",
+ "verifier": "verify_csp3_offline.py"
+}

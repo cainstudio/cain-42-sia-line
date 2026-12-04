@@ -1,0 +1,94 @@
+{
+ "schema": "cain42.sia7c.tamper.v1",
+ "study": "SIA-7C",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "row f1 recomputes",
+   "failed": [
+    "row f1 recomputes",
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H1_contrast_shock_beats_block_mean",
+   "failed": [
+    "H1_contrast_shock_beats_block_mean"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cell",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "decidability",
+   "expected": "decidability recomputes",
+   "failed": [
+    "decidability recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "factor-count",
+   "expected": "H9_factor_count_recovered",
+   "failed": [
+    "H9_factor_count_recovered",
+    "H9 detail",
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 10,
+ "total": 10,
+ "all_rejected": true
+}

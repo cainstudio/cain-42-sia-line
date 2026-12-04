@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T16:05:48Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "54cbbb253ad061e5bad70873a47a718ae3b7f429195fcb8fc5c47d858a81218e",
+  "REPORT.md": "325a9fed8566050cc3218d10a5b79bcd99eb9b99eda7d42e47586c05905b7776",
+  "SALTS.revealed.json": "680b08559f260e826c7fab886ba66b9d74b91f15bfdb3450f49ea3ecbda34079",
+  "SIA7F_ENGINE_FREEZE.json": "b6068aeb1ea61a85465a83464b4c01fb82a27238657edae3488e54410856c33c",
+  "SIA7F_PREREGISTRATION.json": "e5fac4dfc8c606ee37e955fa6d3c12bb605b02814a73b42c9484e4df7383c3ca",
+  "SIA7F_ROWS.json": "701c8c4109819614ecf0fa9e730ba0dd5f356c45550fb6e8f6700527d7c2115c",
+  "SIA7F_RUN_REPORT.json": "9d1e2715db63ea24b3a12a9e735d36af36532f4661dddeebce573ad044e2a040",
+  "verify_sia7f_offline.py": "635d89af78d1bf89d5739a9cb835a670f37c63402aa9d5ed3bb57c680399887f"
+ },
+ "merkle_root": "2c23b82a3262456be546bb765f194da4c84f31b948d1459e01c987abdc0dfca9",
+ "model_calls": 0,
+ "name": "sia7f-multifactor-2026-11-30",
+ "pubkey_ed25519": "3ee3786d2bc1174b93bdf901b18d50a29db9f2c7221db7bd5810fe8402f910a3",
+ "schema": "cain42.sia7f.manifest.v1",
+ "signature": "9f0aa00a2f8f7e43da3b7fe4fddf9f4b4641d6cb155f78c91a18c26c57e8643dfaf42864629915b457e1f3afa1089864dbb9c57bf7e044fc5b48299560b0b009",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-7F",
+ "verifier": "verify_sia7f_offline.py"
+}

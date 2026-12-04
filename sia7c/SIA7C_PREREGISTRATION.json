@@ -1,0 +1,75 @@
+{
+ "created_at": "2026-11-30T15:59:02Z",
+ "decidability": {
+  "n_per_salt": 240,
+  "note": "MDE and required n are reported per contrast",
+  "paired_unit": "one world in a contrast cell",
+  "sesoi": 0.3
+ },
+ "descriptive_not_gated": {
+  "D1": "mf vs SIA-6's panel estimator (pilot gap was below the 0.30 gate; reported on both salts)",
+  "D2": "block-mean false discoveries under a contrast shock",
+  "D3": "the harder 0.15 contrast effect"
+ },
+ "design": {
+  "K": 40,
+  "allocation": "FIXED for the estimator ablation; halving is the allocation baseline",
+  "budgets": [
+   2400,
+   4800
+  ],
+  "delta": 0.2,
+  "factor_cap": 4,
+  "factor_gap": 4.0,
+  "noise_sd": 0.4,
+  "policies": [
+   "fixed_raw",
+   "fixed_pair (SIA-5)",
+   "fixed_cv (SIA-6 estimator)",
+   "fixed_mf (primary)",
+   "fixed_mf_full (ablation)",
+   "halving",
+   "oracle"
+  ],
+  "regimes": {
+   "f1_clean": "1 common factor, 3 positives",
+   "f1_contam": "1 common factor, 3 positives + 1 negative (exploratory)",
+   "f2_contrast": "common factor + one +-1 contrast factor, 3 positives",
+   "f3_contrast": "common factor + two contrast factors (+-1, +-0.7)",
+   "noshock": "no shared shock, 3 positives",
+   "null_f2": "no effects, one contrast factor",
+   "null_f3": "no effects, two contrast factors"
+  },
+  "sesoi": 0.1,
+  "shared_sd": 0.8,
+  "worlds": 60
+ },
+ "disclosure": {
+  "method_development": "during the pilot the estimator was corrected three times (factor-count rule, factor LEVEL, differencing); each is a method fix made before the freeze and before any sealed result. The pilot report on disk is the final design's pilot.",
+  "namespace_collision": "SIA-7 is a concurrent session's ANCOVA study; this study is SIA-7C.",
+  "pilot": "an unsealed pilot on two non-sealed salts (pilot7c-alpha/beta, 20 worlds) fixed the gates and the hypothesis set before the sealed run; the sealed run uses two fresh committed random salts",
+  "pilot_supported": "9/9",
+  "pilot_verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED"
+ },
+ "engine_files": {
+  "cain/sia7c/run.py": "b1f30d323fb2d684660602d024e71a3067b831631109aee1d587feab250355ff"
+ },
+ "hypotheses": {
+  "H1": "contrast cells, 0.20 at 4,800: mean F1(mf) - mean F1(block-mean pair) >= 0.30",
+  "H2": "common-mode single factor: mean F1(mf) >= mean F1(pair) - 0.05",
+  "H3": "mean F1(mf) > mean F1(halving) in every sparse regime",
+  "H4": "null worlds: mean false(mf) <= 0.10",
+  "H5": "mf precision >= 0.90 in every sparse regime",
+  "H6": "no shared shock: mean F1(mf) >= mean F1(halving) - 0.10",
+  "H7": "every arm respects its budget",
+  "H8": "H1, H2 and H4 repeat on salt 2",
+  "H9": "after differencing F_hat = 1 (f2), 2 (f3), 0 (no shock), 0 (clean) in >= 2/3 of worlds"
+ },
+ "prereg_sha256": "4e640b71cd8c8267e3d180e76c995bb15df8f46747d159aa2e48a6e66efe71c8",
+ "question": "SIA-5 subtracts the block mean and SIA-6 subtracts a 4-candidate panel mean. Both assume the shared shock moves every candidate in the same direction. When the shock is a CONTRAST (helps half the candidates, hurts the other half) its mean is zero and every mean-based control is blind to it. Does a factor model estimated on the differenced series recover the discovery power, and does it fall back to SIA-5 exactly when there is no contrast structure?",
+ "salt_commitment": "33f5a4f3bc1a178d85d84b0cab4f6e194b0c0dddefd41fdcd3595b86e28e679f",
+ "schema": "cain42.sia7c.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-7C",
+ "title": "The shared shock is not always common-mode: a multi-factor control variate"
+}

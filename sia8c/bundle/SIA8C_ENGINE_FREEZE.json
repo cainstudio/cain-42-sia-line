@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia8c/run.py": "4fbfde97e17e29a4b9d5d1a2b9840f62146dfb7e026a11d522c9b39b828e5b9b"
+ },
+ "frozen_at": "2026-11-30T16:58:18Z",
+ "prereg_sha256": "8dcc0ba1ab96d5077f5c46af698854480fa62bc832423799599aae646f834816",
+ "schema": "cain42.sia8c.engine_freeze.v1",
+ "study": "SIA-8C"
+}

@@ -1,0 +1,574 @@
+{
+ "schema": "cain42.sia18c.report.v1",
+ "study": "SIA-18C",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T19:22:23Z",
+ "title": "Streaming precision is robust; cost-aware ranking is not the lever",
+ "engine_sha256": "4e3048b97cfdef5dd405361f9e4cbc627a25941fcb65a7be8b6ed5660c10a40b",
+ "prereg_sha256": "54d838aada264b16631c20bc60337019c5833857625bfe4e7d73cea98fd8de20",
+ "design": {
+  "n_cand": 120,
+  "n_real": 6,
+  "p0": 0.5,
+  "delta": 0.35,
+  "budget": 2400,
+  "pilot": 12,
+  "confirm": 48,
+  "worlds": 40,
+  "tau": 0.675,
+  "cells": [
+   "random|uniform|stationary",
+   "random|uniform|bursty",
+   "random|hetero|stationary",
+   "random|hetero|bursty",
+   "adversarial|uniform|stationary",
+   "adversarial|uniform|bursty",
+   "adversarial|hetero|stationary",
+   "adversarial|hetero|bursty"
+  ],
+  "policies": [
+   "uniform",
+   "pilot_rank",
+   "pilot_rank_cost",
+   "oracle"
+  ],
+  "n_expensive": 40,
+  "salts": [
+   "6cd3f054146d85b8757c53b685d184c5",
+   "d44fbcadfe45f529349a3c8528fd2b3f"
+  ]
+ },
+ "verdict": "STREAMING_PRECISION_ROBUST",
+ "hypotheses": {
+  "H1_base_precision_win_replicates": {
+   "claim": "base cell: pilot_rank false <= uniform false / 10 on BOTH salts",
+   "values": {
+    "primary": [
+     0.25,
+     6.6
+    ],
+    "replication": [
+     0.125,
+     6.1
+    ]
+   },
+   "supported": true
+  },
+  "H2_cost_aware_ranking_does_not_help": {
+   "claim": "heterogeneous cost: cost-aware true <= cost-blind true + 0.10 on BOTH salts (the assumed benefit is refuted)",
+   "values": {
+    "primary": [
+     3.5,
+     4.65
+    ],
+    "replication": [
+     3.575,
+     4.275
+    ]
+   },
+   "supported": true
+  },
+  "H3_no_difference_under_uniform_cost": {
+   "claim": "uniform cost: the two rankings are identical on BOTH salts (common random numbers)",
+   "values": {
+    "primary": [
+     5.525,
+     5.525
+    ],
+    "replication": [
+     5.675,
+     5.675
+    ]
+   },
+   "supported": true
+  },
+  "H4_adversarial_order_barely_matters": {
+   "claim": "adversarial order: pilot_rank true within 0.50 of the base cell on BOTH salts",
+   "values": {
+    "primary": [
+     5.5,
+     5.525
+    ],
+    "replication": [
+     5.55,
+     5.675
+    ]
+   },
+   "supported": true
+  },
+  "H5_bursty_rate_barely_matters": {
+   "claim": "bursty rate: pilot_rank true within 0.50 of the base cell on BOTH salts",
+   "values": {
+    "primary": [
+     5.875,
+     5.525
+    ],
+    "replication": [
+     5.925,
+     5.675
+    ]
+   },
+   "supported": true
+  },
+  "H6_pilot_never_worse_on_false_discoveries": {
+   "claim": "in EVERY cell the pilot arms' false <= uniform's false on BOTH salts",
+   "values": {
+    "primary": {
+     "random|uniform|stationary": [
+      0.25,
+      6.6
+     ],
+     "random|uniform|bursty": [
+      0.125,
+      6.7
+     ],
+     "random|hetero|stationary": [
+      0.0,
+      11.575
+     ],
+     "random|hetero|bursty": [
+      0.05,
+      11.025
+     ],
+     "adversarial|uniform|stationary": [
+      0.075,
+      6.475
+     ],
+     "adversarial|uniform|bursty": [
+      0.075,
+      7.375
+     ],
+     "adversarial|hetero|stationary": [
+      0.025,
+      10.725
+     ],
+     "adversarial|hetero|bursty": [
+      0.0,
+      11.125
+     ]
+    },
+    "replication": {
+     "random|uniform|stationary": [
+      0.125,
+      6.1
+     ],
+     "random|uniform|bursty": [
+      0.15,
+      6.25
+     ],
+     "random|hetero|stationary": [
+      0.0,
+      11.0
+     ],
+     "random|hetero|bursty": [
+      0.0,
+      11.0
+     ],
+     "adversarial|uniform|stationary": [
+      0.05,
+      6.425
+     ],
+     "adversarial|uniform|bursty": [
+      0.075,
+      6.7
+     ],
+     "adversarial|hetero|stationary": [
+      0.0,
+      10.625
+     ],
+     "adversarial|hetero|bursty": [
+      0.05,
+      10.8
+     ]
+    }
+   },
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "summary": {
+  "primary": {
+   "random|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.925,
+     "false": 6.6,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.525,
+     "false": 0.25,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.525,
+     "false": 0.25,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.875,
+     "false": 6.7,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.875,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.875,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.825,
+     "false": 11.575,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.65,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.5,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 394.8
+    }
+   },
+   "random|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.75,
+     "false": 11.025,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.75,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.6,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 391.2
+    }
+   },
+   "adversarial|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 6.475,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.5,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.5,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 7.375,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.225,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.225,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.875,
+     "false": 10.725,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.075,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.175,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 398.4
+    }
+   },
+   "adversarial|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.925,
+     "false": 11.125,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.075,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.5,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 381.6
+    }
+   }
+  },
+  "replication": {
+   "random|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.875,
+     "false": 6.1,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.675,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.675,
+     "false": 0.125,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.925,
+     "false": 6.25,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.925,
+     "false": 0.15,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.925,
+     "false": 0.15,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "random|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.75,
+     "false": 11.0,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.275,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.575,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 376.8
+    }
+   },
+   "random|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.825,
+     "false": 11.0,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.075,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.9,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 378.0
+    }
+   },
+   "adversarial|uniform|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 6.425,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.55,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.55,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|uniform|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.8,
+     "false": 6.7,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 5.325,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 5.325,
+     "false": 0.075,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 5.975,
+     "false": 0.0,
+     "spent": 288.0
+    }
+   },
+   "adversarial|hetero|stationary": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.725,
+     "false": 10.625,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.075,
+     "false": 0.0,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.725,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 363.6
+    }
+   },
+   "adversarial|hetero|bursty": {
+    "worlds": 40,
+    "uniform": {
+     "true": 5.9,
+     "false": 10.8,
+     "spent": 2400.0
+    },
+    "pilot_rank": {
+     "true": 4.275,
+     "false": 0.05,
+     "spent": 2400.0
+    },
+    "pilot_rank_cost": {
+     "true": 3.725,
+     "false": 0.025,
+     "spent": 2400.0
+    },
+    "oracle": {
+     "true": 6.0,
+     "false": 0.0,
+     "spent": 369.6
+    }
+   }
+  }
+ },
+ "limits": [
+  "simulated Bernoulli candidates; exactly 6 real among 120",
+  "two cost levels (1x and 2x) and one budget (2,400 units)",
+  "the adversarial order places the real candidates last; other adversarial shapes untested",
+  "0 model calls; one host; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 5.63
+}

@@ -1,0 +1,76 @@
+{
+ "created_at": "2026-11-30T16:58:18Z",
+ "decidability": {
+  "n_per_salt": 300,
+  "paired_unit": "one world in a sparse cell",
+  "sesoi": 0.15
+ },
+ "descriptive_not_gated": {
+  "D1": "held-out factor validation (mf25v, three-way split) vs mf25 on every regime, both salts"
+ },
+ "design": {
+  "K": 40,
+  "arms": [
+   "pair",
+   "mf4",
+   "mf25",
+   "mf25v",
+   "halving",
+   "oracle"
+  ],
+  "budget": 4800,
+  "delta": 0.2,
+  "factor_cap": 4,
+  "gaps": [
+   4.0,
+   2.5
+  ],
+  "noise_sd": 0.4,
+  "regimes": {
+   "common": "common factor only, 3 effects",
+   "noshock": "no shared shock, 3 effects",
+   "null0": "no contrast, no effects",
+   "null10": "contrast present, no effects",
+   "sparseS": "contrast on a random subset of size S; the min(3,S) true effects are INSIDE the subset"
+  },
+  "sesoi": 0.1,
+  "shared_sd": 0.8,
+  "subsets": [
+   40,
+   20,
+   10,
+   5,
+   2
+  ],
+  "val_gain": 0.03,
+  "worlds": 60
+ },
+ "disclosure": {
+  "corrections": [
+   "the pilot falsified the original H5: mf4 already detects S=5 at 100%, so the boundary is S=2; H5 was moved to S=2 and H6 was retargeted from mf25v to mf25",
+   "held-out factor validation (mf25v) cost more sample than it bought in the dense regimes; it was demoted to a descriptive diagnostic before the freeze"
+  ],
+  "namespace_collision": "cain/sia8f is a concurrent DG7 x SIA-7F study; this study is SIA-8C.",
+  "pilot": "unsealed pilot (pilot8c-alpha/beta, 20 worlds) passed 8/8 after the corrections below"
+ },
+ "engine_files": {
+  "cain/sia8c/run.py": "4fbfde97e17e29a4b9d5d1a2b9840f62146dfb7e026a11d522c9b39b828e5b9b"
+ },
+ "hypotheses": {
+  "H1": "mf4 detects F>=1 in >=90% at S=40/20/10/5 and <=50% at S=2",
+  "H2": "S=40/20/10: mean F1(mf4) - mean F1(pair) >= 0.20",
+  "H3": "S=5: F1(mf4) - F1(pair) >= 0.15",
+  "H4": "S=2: F1(mf4) >= F1(pair) - 0.05 (safe fallback)",
+  "H5": "S=2: detection(mf25) - detection(mf4) >= 0.20",
+  "H6": "mf25: mean false <= 0.10 on both null worlds",
+  "H7": "H1, H2, H4 and H5 repeat on salt 2",
+  "H8": "every fixed arm respects the budget"
+ },
+ "prereg_sha256": "8dcc0ba1ab96d5077f5c46af698854480fa62bc832423799599aae646f834816",
+ "question": "SIA-7C recovered a DENSE contrast (+-1 on all 40 candidates). A contrast carried by a subset has a weaker covariance spike. Where does the eigenvalue-gap rule stop detecting it, does the fallback stay safe there, does a lower gap threshold extend the boundary without false discoveries, and does held-out factor validation pay for its sample cost?",
+ "salt_commitment": "9e2d75e7da622af76eace7d36ae842cbd51693bcdcb701de7ee6ae0ee4bae575",
+ "schema": "cain42.sia8c.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-8C",
+ "title": "How sparse can a contrast shock be before the factor model stops seeing it?"
+}

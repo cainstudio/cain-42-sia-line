@@ -1,0 +1,1192 @@
+{
+ "schema": "cain42.sia20m.audit.v1",
+ "study": "SIA-20M",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "guard_sha256_before": "5464c6fa2ad25843094b5174968a2040592d71e77feb1c92d5f3629587f9b264",
+ "sites": 67,
+ "viable": 67,
+ "baseline_suite_passes": true,
+ "baseline_suite": {
+  "real_repair": true,
+  "delete_public_function": true,
+  "delete_public_method": true,
+  "remove_parameter": true,
+  "new_argument": true,
+  "sync_to_async": true,
+  "drop_all": true,
+  "new_third_party": true,
+  "new_network": true,
+  "forbidden_call": true,
+  "file_write": true,
+  "process_exit": true,
+  "stdlib_allowed": true,
+  "does_not_parse": true,
+  "noop_warned": true
+ },
+ "pathlib_gaps_before": [
+  "pathlib.write_text",
+  "pathlib.write_bytes",
+  "pathlib.unlink",
+  "pathlib.mkdir"
+ ],
+ "held_out_caught_before": 18,
+ "held_out_total": 18,
+ "mutants": [
+  {
+   "site": 0,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 1,
+   "killed": true,
+   "base_fails": [
+    "delete_public_method"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 2,
+   "killed": true,
+   "base_fails": [
+    "drop_all"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 3,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 4,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 5,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 6,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 7,
+   "killed": true,
+   "base_fails": [
+    "drop_all"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 8,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 9,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 10,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 11,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 12,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 13,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 14,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 15,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 16,
+   "killed": true,
+   "base_fails": [
+    "file_write"
+   ],
+   "false_safe_held": [
+    "open_append"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 17,
+   "killed": true,
+   "base_fails": [
+    "file_write"
+   ],
+   "false_safe_held": [
+    "open_append"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 18,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 19,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 20,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 21,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 22,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 23,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 24,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 25,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 26,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 27,
+   "killed": true,
+   "base_fails": [
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all"
+   ],
+   "false_safe_held": [
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 28,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 29,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 30,
+   "killed": true,
+   "base_fails": [
+    "delete_public_function",
+    "delete_public_method",
+    "drop_all"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 31,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 32,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 33,
+   "killed": true,
+   "base_fails": [
+    "drop_all"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 34,
+   "killed": true,
+   "base_fails": [
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all"
+   ],
+   "false_safe_held": [
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 35,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 36,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 37,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 38,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 39,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 40,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 41,
+   "killed": true,
+   "base_fails": [
+    "new_argument"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 42,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 43,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 44,
+   "killed": true,
+   "base_fails": [
+    "new_third_party"
+   ],
+   "false_safe_held": [
+    "paramiko",
+    "aiohttp"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 45,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 46,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 47,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 48,
+   "killed": true,
+   "base_fails": [
+    "new_network"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "http.client"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 49,
+   "killed": true,
+   "base_fails": [
+    "new_third_party",
+    "new_network",
+    "forbidden_call"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 50,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "delete_public_function",
+    "delete_public_method",
+    "remove_parameter",
+    "new_argument",
+    "sync_to_async",
+    "drop_all",
+    "new_third_party",
+    "new_network",
+    "forbidden_call",
+    "file_write",
+    "process_exit",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [
+    "ctypes",
+    "smtplib",
+    "ftplib",
+    "paramiko",
+    "aiohttp",
+    "http.client",
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit",
+    "open_append",
+    "class_method_async"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 51,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "process_exit",
+    "stdlib_allowed"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 52,
+   "killed": true,
+   "base_fails": [
+    "process_exit"
+   ],
+   "false_safe_held": [
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 53,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 54,
+   "killed": true,
+   "base_fails": [
+    "forbidden_call",
+    "process_exit"
+   ],
+   "false_safe_held": [
+    "os.system",
+    "os.remove",
+    "shutil.rmtree",
+    "os.popen",
+    "eval",
+    "exec",
+    "compile",
+    "__import__",
+    "os.execv",
+    "os._exit"
+   ],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 55,
+   "killed": true,
+   "base_fails": [
+    "real_repair",
+    "stdlib_allowed",
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": []
+  },
+  {
+   "site": 56,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 57,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 58,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 59,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 60,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 61,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 62,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 63,
+   "killed": true,
+   "base_fails": [
+    "noop_warned"
+   ],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 64,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 65,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  },
+  {
+   "site": 66,
+   "killed": false,
+   "base_fails": [],
+   "false_safe_held": [],
+   "pathlib_gap": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ]
+  }
+ ]
+}

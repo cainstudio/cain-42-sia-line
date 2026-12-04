@@ -1,0 +1,74 @@
+{
+ "schema": "cain42.sia12m.tamper.v1",
+ "study": "SIA-12M",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "counts recompute",
+   "failed": [
+    "counts recompute"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H1_pilot_support_overstates_sealed_support",
+   "failed": [
+    "H1_pilot_support_overstates_sealed_support"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "counts",
+   "expected": "counts recompute",
+   "failed": [
+    "counts recompute"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cited-hash",
+   "expected": "cited report hashes verified where present",
+   "failed": [
+    "cited report hashes verified where present"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 8,
+ "total": 8,
+ "all_rejected": true
+}

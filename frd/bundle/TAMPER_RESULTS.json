@@ -1,0 +1,66 @@
+{
+ "schema": "cain42.frd1.tamper.v1",
+ "study": "FRD-1",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every row matches",
+   "failed": [
+    "every row matches its snapshot and seal"
+   ],
+   "ok": true
+  },
+  {
+   "case": "counts",
+   "expected": "counts",
+   "failed": [
+    "counts"
+   ],
+   "ok": true
+  },
+  {
+   "case": "plateau",
+   "expected": "plateau statement",
+   "failed": [
+    "plateau statement"
+   ],
+   "ok": true
+  },
+  {
+   "case": "seal-root",
+   "expected": "every row matches",
+   "failed": [
+    "every row matches its snapshot and seal"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 7,
+ "total": 7,
+ "all_rejected": true
+}

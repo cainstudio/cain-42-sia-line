@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T15:03:30Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "41466aa4600dd7d02d718ecea1915fd9c367756ffa3092f730392bb3ba17e464",
+  "REPORT.md": "dc2c2281b556cb6c0d5ffcbae46ee4a81260c0748c0626c7529bc21659e0bf79",
+  "SALTS.revealed.json": "7fd28d64f204768219c03bc7b78e668a123466ab33eae4e4709daebd457c3d47",
+  "SIA6_ENGINE_FREEZE.json": "fd4f8cd60d49c942525f6ec0447121a6fdcb6cc2327624e95ffbeaf7794ac2c4",
+  "SIA6_PREREGISTRATION.json": "012a82f1eae8a51d222d693e83cebce910f32de0a09214c7846a6fd448c8e50d",
+  "SIA6_ROWS.json": "a3c3f5587153d87906a3535af6d902e959166e53efd1d2145085ebf0a2662b1b",
+  "SIA6_RUN_REPORT.json": "b2f270a2e9cfd5cb2ac25393240682536e81a120f16374557fd001dab78146f7",
+  "verify_sia6_offline.py": "8aa6e203d72fdbaef0b074980f65a5dccd39694e5faa5c283a3183066f4fbedd"
+ },
+ "merkle_root": "f6c37a30aa34c2a06835c54c0f24cc07516b3cb77bf6c2b4d33661964113fabd",
+ "model_calls": 0,
+ "name": "sia6-heterogeneous-loading-2026-11-30",
+ "pubkey_ed25519": "697747cda7b2d400e2676434c3dac54798d7171327344a9af509e238d1b072da",
+ "schema": "cain42.sia6.manifest.v1",
+ "signature": "8b028a5d0d43a95cd6b2d88ee5239f7e9032d9955eedbc7fdb58a0710de88523e193b3a711d69e246bcaed0f6233dc946ad81509300d87d2f7b01d8e9653b207",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-6",
+ "verifier": "verify_sia6_offline.py"
+}

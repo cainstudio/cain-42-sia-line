@@ -1,0 +1,70 @@
+{
+ "created_at": "2026-11-30T14:59:35Z",
+ "decidability": {
+  "contrast": "cv - sia5 and cv - halving true discoveries per loading level",
+  "n_per_level_per_salt": 320,
+  "paired_unit": "one world in a sparse cell",
+  "sesoi": 0.2
+ },
+ "design": {
+  "K": 40,
+  "budgets": [
+   2400,
+   4800
+  ],
+  "deltas": [
+   0.15,
+   0.2
+  ],
+  "loadings": {
+   "homog": [
+    1,
+    1
+   ],
+   "mild": [
+    0.5,
+    1.5
+   ],
+   "strong": [
+    0,
+    2
+   ]
+  },
+  "noise_sd": 0.4,
+  "policies": [
+   "halving",
+   "sia5 (imported unchanged)",
+   "cv (primary)",
+   "oracle"
+  ],
+  "sesoi": 0.1,
+  "shared_sd": 0.8,
+  "worlds": 80
+ },
+ "disclosure": {
+  "pilot": "unsealed pilot (pilot6-alpha/beta, 30 worlds) passed 9/9; thresholds fixed after it; sealed run on fresh committed random salts",
+  "pilot_verdict": "HETEROGENEITY_ROBUST_METHOD_SUPPORTED"
+ },
+ "engine_files": {
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "hypotheses": {
+  "H1": "SIA-5's advantage over halving shrinks by >= 0.15 from homog to strong",
+  "H2": "strong: avg(cv) - avg(sia5) >= 0.20",
+  "H3": "homog: avg(cv) >= avg(sia5) - 0.10",
+  "H4": "avg(cv) > avg(halving) at every loading level",
+  "H5": "null worlds: cv mean false <= 0.10 at every level",
+  "H6": "cv precision >= 0.90 every sparse cell",
+  "H7": "no shock: cv >= halving - 0.30",
+  "H8": "budgets respected",
+  "H9": "H2, H3, H4, H5 repeat on salt 2"
+ },
+ "prereg_sha256": "0b1f8d585517d39274acab24d9057b2760723cd40ed25b1117c85c5f14fbd8aa",
+ "question": "SIA-5 assumed every candidate loads equally on the shared shock. When loadings differ (beta_k ~ U(0.5,1.5) or U(0,2)), does SIA-5 degrade, and does a per-candidate regression control variate recover the loss without harm in the homogeneous and no-shock cases?",
+ "salt_commitment": "a2892e8a65f40902a37785fd5d5441275592474f2238d84c7a7cabf8d0938115",
+ "schema": "cain42.sia6.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-6",
+ "title": "Heterogeneous shock loadings: a regression control variate repairs the discovery method"
+}

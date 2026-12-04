@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia11r/run.py": "4849873f183d996d0f33ee27476ed508a3b20dd1feb17ec72376b46e7db14955"
+ },
+ "frozen_at": "2026-11-30T18:26:15Z",
+ "prereg_sha256": "b86971dd268b04ddf3fe2b7acb79fabdfe7575c0078f7a3d0de4c7ea75fb332b",
+ "schema": "cain42.sia11r.engine_freeze.v1",
+ "study": "SIA-11R"
+}

@@ -1,0 +1,52 @@
+{
+ "created_at": "2026-11-30T10:05:16Z",
+ "design": {
+  "K": 40,
+  "alpha": 0.05,
+  "budget_B": 2400,
+  "common_random_numbers": true,
+  "deltas": [
+   0.15,
+   0.2,
+   0.25
+  ],
+  "noise_sd": 0.4,
+  "policies": {
+   "fixed": "60 per candidate; one-sided 95% LCB > SESOI",
+   "halving": "successive halving to 8; equal confirmation; gate",
+   "oracle": "true set",
+   "screen": "6 per candidate; drop UCB<=SESOI; confirm; gate"
+  },
+  "salts": [
+   "sia2-a",
+   "sia2-b"
+  ],
+  "sesoi": 0.1,
+  "shared_sd": 0.5,
+  "true_candidates": 3,
+  "worlds_per_cell": 120
+ },
+ "disclosure": {
+  "pilot": "an unsealed pilot of the same design selected the decidable regime (B=2400, K=40, delta 0.15/0.20/0.25); no sealed salt existed and no result is claimed from the pilot"
+ },
+ "engine_files": {
+  "cain/sia2/run.py": "9b5b8b2551169cf9879e3a4dc619c39f883832082b3c8ac4a829b1577af7fbe2"
+ },
+ "hypotheses": {
+  "H1_halving_beats_fixed_at_020": "at delta=0.20, halving finds >=0.5 more true candidates than fixed",
+  "H2_false_discoveries_bounded": "halving's mean false discoveries <=0.25 at every delta",
+  "H3_halving_beats_screen": "at delta=0.20, halving finds >=0.5 more than the screen policy",
+  "H4_sparse_frontier": "halving finds >=2.0 of 3 at delta=0.25",
+  "H5_replication": "the H1 direction repeats on the second salt",
+  "H6_oracle_sanity": "the oracle finds all three"
+ },
+ "limits": [
+  "simulated effects; constructed; one host; no external reviewer; no independent reproduction"
+ ],
+ "prereg_sha256": "f615d2d2a2e5241ec648051b6312172e9237fd05bdcbf9f1bac0a35512fab383",
+ "question": "At a fixed total budget with 40 candidate changes and only three real ones, which allocation finds more real improvements without buying false ones?",
+ "schema": "cain42.sia2.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-2",
+ "title": "Sparse discovery frontier (K=40, three real changes)"
+}

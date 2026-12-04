@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T17:37:17Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "CSP2_ENGINE_FREEZE.json": "c50102b3c091411b3a55c854b30b678998eedabe8a4c73adbe7a693728a505b8",
+  "CSP2_PREREGISTRATION.json": "bf110048b73886059aa028db186518031f9d726f9d544be97d5a3cb6cf796f8f",
+  "CSP2_ROWS.json": "e0c0a4e26414439efd95da3514a45727a35a7fc62860af7b18a23bef326f9839",
+  "CSP2_RUN_REPORT.json": "9114173a291292f5726fa7ae3ac5f9b6d2a4d4a2638b38124ec1a9368753a886",
+  "LIMITATIONS.md": "ea62df5e860f6d7a6ad6b39ddcec54611971110a0fee63540101e3281b489d33",
+  "REPORT.md": "0261d9b27120619a865502609ba4717ebe05ad6ecbb0b43b60c773c5450d408b",
+  "SALTS.revealed.json": "794685bf30e9f055c7bd540003d6cd6de57f4dd90ea694ef99b0b0e5ee6ace8f",
+  "verify_csp2_offline.py": "070e7bedf905dc7d0d02a85d0c6a081b41973f5e85f8f74da42e6bdd90c60985"
+ },
+ "merkle_root": "d2355e728c28c946e9fa52b13a3ae0e5b42ae1695e2b9359cf15b7102e7a5481",
+ "model_calls": 0,
+ "name": "csp2-protocol-replication-2026-11-30",
+ "pubkey_ed25519": "6a84bd99f5af4dcfdf4d3b76d5f0df895edfc66d9a5106e4b4fb48d7568bc6e9",
+ "schema": "cain42.csp2.manifest.v1",
+ "signature": "7755fe27903a3b84dbe25328d0bda94ab20d883b280b70fe806dc63494b67a3c9aceba951e15bb6e2f4923e033f1e66537747e69baf202429b147f51b4ded00e",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CSP-2",
+ "verifier": "verify_csp2_offline.py"
+}

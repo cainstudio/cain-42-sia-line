@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia13r.designation.v1",
+ "study": "SIA-13R",
+ "reason": "Repair of SIA-11R: CV-selected shrinkage of the control-variate adjustment on real CLADDER outcomes.",
+ "namespace": "cain/sia13r",
+ "artifacts": "artifacts/sia13r",
+ "bundle": "sia13r-cv-shrinkage-2026-11-30",
+ "page": "/sia13r.html",
+ "claim": "C-SIA13R",
+ "recorded_at": "2026-11-30T19:07:28Z"
+}

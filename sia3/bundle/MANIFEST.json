@@ -1,0 +1,23 @@
+{
+ "created_at": "2026-11-30T10:31:20Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "e9d7115453120742baf20d0a2f50f15aee82194664e92c5a70041a9759d98127",
+  "REPORT.md": "6f4e594fae573a49a65a02870507d91ade44650bd18417429c6b5a8dddd78471",
+  "SIA3_ENGINE_FREEZE.json": "3828b97cae393ed6628526b996688b71bd1321b818f90578f2d7fb6e6cd57a1f",
+  "SIA3_PREREGISTRATION.json": "9dbfd2f16dbb4cc91908a2dc78986292233bd242bb20dcd9e0206b5933a079b0",
+  "SIA3_ROWS.json": "ad5240f0ab891a813dd7ad1188f2b1a124d0e5f25c4fbc3300b017806ceddccc",
+  "SIA3_RUN_REPORT.json": "f439c868c94f5f65ce75051f8a86af5058231a138f7e5ab5aadd6caaf80f2dcb",
+  "verify_sia3_offline.py": "6ee29de2f6448d27c060f21ed36a64de00e201cf49231b25fe9f37fd234dc05d"
+ },
+ "merkle_root": "1ed62669954b659a75d08586ab8f159f85e31a7432895792824d1a8ae78f78f1",
+ "model_calls": 0,
+ "name": "sia3-discovery-cost-2026-11-30",
+ "pubkey_ed25519": "95f3473b6a19d31f7a6f031f8f23177ef13064015da45bcfd4ec0b0ff850980c",
+ "schema": "cain42.sia3.manifest.v1",
+ "signature": "5198c80341de4a34b2bada9ca6c372946a6fbe6683673b9cd40473eefa28d48d56a500bfb353ea0be38b940bc78b5873034c5338af61f4de3cd7023ae9834109",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-3",
+ "verifier": "verify_sia3_offline.py"
+}

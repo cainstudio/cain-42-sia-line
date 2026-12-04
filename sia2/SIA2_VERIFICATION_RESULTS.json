@@ -1,0 +1,33 @@
+{
+ "checks": 21,
+ "passed": 21,
+ "failed": [],
+ "verdict": "SPARSE_DISCOVERY_FRONTIER_SUPPORTED",
+ "headline": {
+  "at_0.15_halving": 0.6083333333333333,
+  "at_0.20": {
+   "fixed": {
+    "false": 0.06666666666666667,
+    "precision": 0.9402985074626866,
+    "true": 1.05
+   },
+   "halving": {
+    "false": 0.008333333333333333,
+    "precision": 0.9951456310679612,
+    "true": 1.7083333333333333
+   },
+   "oracle": {
+    "false": 0.0,
+    "precision": 1.0,
+    "true": 3.0
+   },
+   "screen": {
+    "false": 0.0,
+    "precision": 1.0,
+    "true": 0.9583333333333334
+   }
+  },
+  "at_0.25_halving": 2.558333333333333,
+  "frontier_note": "the smallest effect tested where halving reaches 2/3 is 0.25; 0.15 remains below the frontier at B=2400"
+ }
+}

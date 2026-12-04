@@ -1,0 +1,8765 @@
+{
+ "schema": "cain42.sia17s.rows.v1",
+ "study": "SIA-17S",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "engine_sha256": "4982da07edbbbb7c71a154db480ac2904995e7975629172a780305cc6c33ca23",
+ "prereg_sha256": "44e17982c56d70edcb88200069e5b7aa5cb848ccc0c892b4011eff1a599c0130",
+ "design": {
+  "n_cand": 120,
+  "n_real": 6,
+  "p0": 0.5,
+  "delta": 0.35,
+  "budget": 2400,
+  "pilot": 12,
+  "confirm": 48,
+  "worlds": 120,
+  "tau": 0.675,
+  "arms": [
+   "uniform",
+   "top28_pilot",
+   "arrival_thr",
+   "arrival_top",
+   "two_stage",
+   "oracle"
+  ],
+  "salts": [
+   "dc74f19988fa342c43b33719f93cf0b9",
+   "d874ba95047fe765fdf865e0050e1a97"
+  ]
+ },
+ "salts": {
+  "primary": {
+   "run": {
+    "seed": "dc74f19988fa342c43b33719f93cf0b9",
+    "worlds": [
+     {
+      "w": 0,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 1,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 2,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 3,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 4,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 1,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 5,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 3,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 6,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 1,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 7,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 8,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 9,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 10,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 11,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 12,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 2,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 13,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 1,
+        "spent": 2064
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 14,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 15,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 16,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 2,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 17,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 18,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 19,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 2,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 20,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 21,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 22,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 23,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 24,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1680
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 25,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 11,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 26,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 27,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 1,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 28,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 29,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 30,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 31,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 32,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 33,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 34,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 35,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 36,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 1,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 37,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 1,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 38,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 39,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 2,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 40,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 41,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 42,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 43,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 14,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 1,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 44,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 45,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 11,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 46,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1680
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 47,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 48,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 1,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 49,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 3,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 50,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2256
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 51,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 52,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 53,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 54,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 14,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 55,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 56,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1632
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 57,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1632
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 58,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 59,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1680
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 60,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 61,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 62,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 63,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 64,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 65,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1632
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 66,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 67,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 1,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 68,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 69,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 70,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 71,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 72,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 73,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 74,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 75,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 1,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 76,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 77,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 78,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 79,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 80,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 81,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 82,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 83,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 84,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 85,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 1,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 86,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 2,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 87,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 88,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 89,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 90,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 11,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1824
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 91,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1584
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 92,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 93,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 94,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 95,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 96,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 97,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 98,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1680
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 99,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 3,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 100,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 12,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 5,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 101,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 102,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 103,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 104,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1824
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 105,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 106,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 107,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2160
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 108,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 109,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 1,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 110,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 2064
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 111,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 112,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 113,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 114,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 115,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 11,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 116,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 117,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 118,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 1,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 119,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 0,
+        "false": 0,
+        "spent": 1536
+       },
+       "two_stage": {
+        "true": 3,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     }
+    ]
+   },
+   "summary": {
+    "worlds": 120,
+    "uniform": {
+     "true": 5.8333,
+     "false": 6.2917,
+     "spent": 2400.0,
+     "recall": 0.9722
+    },
+    "top28_pilot": {
+     "true": 5.6167,
+     "false": 0.1,
+     "spent": 2400.0,
+     "recall": 0.9361
+    },
+    "arrival_thr": {
+     "true": 5.5083,
+     "false": 0.0583,
+     "spent": 2090.4,
+     "recall": 0.9181
+    },
+    "arrival_top": {
+     "true": 3.575,
+     "false": 0.05,
+     "spent": 1879.6,
+     "recall": 0.5958
+    },
+    "two_stage": {
+     "true": 4.7583,
+     "false": 0.0,
+     "spent": 2400.0,
+     "recall": 0.7931
+    },
+    "oracle": {
+     "true": 5.9917,
+     "false": 0.0,
+     "spent": 288.0,
+     "recall": 0.9986
+    }
+   }
+  },
+  "replication": {
+   "run": {
+    "seed": "d874ba95047fe765fdf865e0050e1a97",
+    "worlds": [
+     {
+      "w": 0,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 1,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 2,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 3,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 4,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 1,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 5,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 6,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 2064
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 7,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 1,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 8,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 9,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 10,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 11,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 3,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 12,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 13,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 1,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 14,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1632
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 15,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 16,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 17,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 18,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 19,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 20,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 21,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 22,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 23,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 24,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 25,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 26,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 27,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 10,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2064
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 28,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 29,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 3,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 30,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 2,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 31,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 32,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 33,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 12,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2160
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 34,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 35,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 36,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 37,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 38,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 39,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 5,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 40,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 41,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 42,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 3,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 43,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 44,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 45,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 46,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 47,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 48,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 49,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 50,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 51,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 52,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 53,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 54,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 12,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 55,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 56,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 57,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 58,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 59,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 60,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 61,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 2,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 62,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 63,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 1,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 64,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 65,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 66,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 67,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 68,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 69,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 12,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 1,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 70,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 1,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 71,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 72,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 73,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 74,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2256
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 75,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 76,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 77,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 78,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2304
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 79,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 1,
+        "spent": 1968
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 80,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 81,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 1,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 82,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 83,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 84,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 2160
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 85,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 86,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 87,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 88,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2064
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 89,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 2064
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 90,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 1,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 91,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 92,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 3,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 93,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 94,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 95,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1824
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 96,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1680
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 97,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 98,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 99,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 13,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1728
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 100,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 101,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 102,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2112
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 103,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 11,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2160
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 104,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2208
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 105,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1968
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 106,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 107,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1824
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 108,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1632
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 109,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 110,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 1,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 111,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 9,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 3,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 112,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 7,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2352
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 113,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 5,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "arrival_top": {
+        "true": 1,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 114,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 8,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2016
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1920
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 115,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1776
+       },
+       "two_stage": {
+        "true": 3,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 116,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 4,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 117,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 5,
+        "false": 6,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2256
+       },
+       "arrival_top": {
+        "true": 4,
+        "false": 0,
+        "spent": 2016
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 118,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 2,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 5,
+        "false": 0,
+        "spent": 2064
+       },
+       "arrival_top": {
+        "true": 5,
+        "false": 0,
+        "spent": 1872
+       },
+       "two_stage": {
+        "true": 4,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     },
+     {
+      "w": 119,
+      "n_real": 6,
+      "arms": {
+       "uniform": {
+        "true": 6,
+        "false": 11,
+        "spent": 2400
+       },
+       "top28_pilot": {
+        "true": 6,
+        "false": 0,
+        "spent": 2400
+       },
+       "arrival_thr": {
+        "true": 6,
+        "false": 0,
+        "spent": 2112
+       },
+       "arrival_top": {
+        "true": 2,
+        "false": 0,
+        "spent": 1728
+       },
+       "two_stage": {
+        "true": 5,
+        "false": 0,
+        "spent": 2400
+       },
+       "oracle": {
+        "true": 6,
+        "false": 0,
+        "spent": 288
+       }
+      }
+     }
+    ]
+   },
+   "summary": {
+    "worlds": 120,
+    "uniform": {
+     "true": 5.8583,
+     "false": 6.7667,
+     "spent": 2400.0,
+     "recall": 0.9764
+    },
+    "top28_pilot": {
+     "true": 5.6,
+     "false": 0.0917,
+     "spent": 2400.0,
+     "recall": 0.9333
+    },
+    "arrival_thr": {
+     "true": 5.4083,
+     "false": 0.025,
+     "spent": 2092.0,
+     "recall": 0.9014
+    },
+    "arrival_top": {
+     "true": 3.7417,
+     "false": 0.05,
+     "spent": 1887.6,
+     "recall": 0.6236
+    },
+    "two_stage": {
+     "true": 4.7917,
+     "false": 0.0,
+     "spent": 2400.0,
+     "recall": 0.7986
+    },
+    "oracle": {
+     "true": 5.9917,
+     "false": 0.0,
+     "spent": 288.0,
+     "recall": 0.9986
+    }
+   }
+  }
+ }
+}

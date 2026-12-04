@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia19v.designation.v1",
+ "study": "SIA-19V",
+ "reason": "Mutation adequacy of the statistical core behind every SIA/RSD verdict, with a repaired suite applied to tests/test_rsd.py.",
+ "namespace": "cain/sia19v",
+ "artifacts": "artifacts/sia19v",
+ "bundle": "sia19v-mutation-audit-2026-11-30",
+ "page": "/sia19v.html",
+ "claim": "C-SIA19V",
+ "recorded_at": "2026-11-30T20:11:56Z"
+}

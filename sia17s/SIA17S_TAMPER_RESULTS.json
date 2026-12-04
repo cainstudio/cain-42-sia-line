@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.sia17s.tamper.v1",
+ "study": "SIA-17S",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "summary recomputes",
+   "failed": [
+    "summary recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H2_pilot_cuts_false_discoveries",
+   "failed": [
+    "H2_pilot_cuts_false_discoveries"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cell",
+   "expected": "summary recomputes",
+   "failed": [
+    "summary recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "summary",
+   "expected": "summary recomputes",
+   "failed": [
+    "summary recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "design",
+   "expected": "design constants",
+   "failed": [
+    "design constants"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 10,
+ "total": 10,
+ "all_rejected": true
+}

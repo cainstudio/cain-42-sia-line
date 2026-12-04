@@ -1,0 +1,34 @@
+{
+ "seals": {
+  "csp-confirm-to-decide-contrast-2026-11-30": {
+   "seal": "OMEGA-000001056",
+   "verdict": "ALLOWED",
+   "merkle_root": "e2e54a190efa92a3f0ba6f0dbc565f2904f4f961fcf2c569e3995b16ecfd9ca7"
+  },
+  "csp2-protocol-replication-2026-11-30": {
+   "seal": "OMEGA-000001063",
+   "verdict": "ALLOWED",
+   "merkle_root": "d2355e728c28c946e9fa52b13a3ae0e5b42ae1695e2b9359cf15b7102e7a5481"
+  },
+  "csp3-sesoi-boundary-2026-11-30": {
+   "seal": "OMEGA-000001072",
+   "verdict": "ALLOWED",
+   "merkle_root": "3073749e5bae6dc3e3075b5aca37a36ffadc39520522d570bc65e6f4be67f8fa"
+  },
+  "pps-poisoned-pilot-2026-11-30": {
+   "seal": "OMEGA-000001253",
+   "verdict": "ALLOWED",
+   "merkle_root": "eea7a619c4d29746bdfe5769da71278f14ee1efe070a23fe87e2d79b69176c35"
+  },
+  "rsi-kit-3-2026-11-30": {
+   "seal": "OMEGA-000001256",
+   "verdict": "ALLOWED",
+   "merkle_root": "169f08472ad1213c27e0f05461c9da716680f94af55460a56f680fb9cd9f91ae"
+  },
+  "xlt-cross-lineage-transfer-2026-11-30": {
+   "seal": "OMEGA-000001031",
+   "verdict": "ALLOWED",
+   "merkle_root": "4964448c3eaa3d68e222eff5b1b793a4eae078d70eb17819601e66e6610323b4"
+  }
+ }
+}

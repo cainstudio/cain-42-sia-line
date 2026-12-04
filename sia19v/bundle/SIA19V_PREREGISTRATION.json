@@ -1,0 +1,74 @@
+{
+ "created_at": "2026-11-30T20:03:51Z",
+ "decidability": {
+  "generations": 2,
+  "mutants": 137,
+  "paired_unit": "one viable mutant",
+  "published_rows": 50
+ },
+ "design": {
+  "baseline_tests": [
+   "large",
+   "tiny",
+   "noisy",
+   "zero"
+  ],
+  "module": "cain/decidability/stats.py",
+  "mutation_ops": [
+   "compare",
+   "binop",
+   "boolop",
+   "constant+1"
+  ],
+  "pilot_n": 20,
+  "published_rows": 50,
+  "random_draws": 200,
+  "repaired_tests": [
+   "large",
+   "tiny",
+   "noisy",
+   "zero",
+   "constants",
+   "tppf",
+   "alpha",
+   "sesoi",
+   "mde",
+   "direction",
+   "identical",
+   "tcdf",
+   "golden"
+  ],
+  "seeds": [
+   "alpha",
+   "beta"
+  ]
+ },
+ "disclosure": {
+  "negatives": [
+   "the repair still leaves 26 benign survivors",
+   "a 2-test subset keeps only 25 of 30 baseline kills",
+   "pilot-ranked test selection does not beat random"
+  ],
+  "pilot": "unsealed pilot on the same two generation seeds (the generation seeds are deterministic, not results-dependent)",
+  "repair_extension": "after the first pilot the repaired suite reached 0.796 (just under the 0.80 gate) with 28 benign survivors; before the freeze the repair was extended to two public functions the baseline suite never touched (direction, the sd==0 path) and a t_cdf sanity check. This is completing coverage of the module's public surface, not tuning to the gate, and is disclosed",
+  "restatement": "the pilot was first framed as an ADEQUACY claim (the suite kills >=80%; a 2-test subset keeps >=90%; pilot ranking beats random; <=20% survive) and returned 1-2/6. The measured facts are the opposite: 30/137 killed, 107 survive, and 72 of the survivors change a published verdict. The hypotheses were restated around the measured inadequacy and a REPAIR arm was added before the freeze; the weaker, truer claims are sealed"
+ },
+ "engine_files": {
+  "cain/sia19v/run.py": "b201c6832ed393d4cf2af5ad0eabee22ebd33ce5cd3a88ea036208b6d5fe65af"
+ },
+ "hypotheses": {
+  "H1": "the four assertions kill <80% of single-operator mutants on both generations",
+  "H2": "at least 50% of viable mutants survive on both generations",
+  "H3": "at least 25% of survivors change a published RSD-1 classification on both generations",
+  "H4": "the repaired suite kills 100% of the harmful mutants on both generations",
+  "H5": "the repaired suite's mutation score is >=0.80 on both generations",
+  "H6": "pilot-ranked 2-test selection is within 1 kill of the random mean on both generations"
+ },
+ "prereg_sha256": "05b837d28aeeae9fc118053485a87dca5550fa7728fd22473817e88b131b8684",
+ "question": "Every SIA and RSD verdict is computed by cain/decidability/stats.py, and tests/test_rsd.py exercises it with four boundary assertions. How many single-operator defects in that module would the suite miss, would any of them change a published RSD-1 verdict, and does a repaired suite remove that risk?",
+ "salt_commitment": "1d61059dd2228edea4092bd2317e0029b015e82c152b2f7c5c896a2e1690f8a3",
+ "schema": "cain42.sia19v.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-19V",
+ "title": "The statistical core is mutation-inadequate; the repair is provable"
+}

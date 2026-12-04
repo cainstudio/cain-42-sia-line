@@ -1,0 +1,41 @@
+{
+ "schema": "cain42.rsd.deviations.v1",
+ "study": "RSD-1",
+ "note": "This is a retrospective methodological audit. The analysis specification was frozen before the sealed run; exploratory passes used only to validate extraction are listed here. No measured value, scope member, SESOI, alpha, power or hypothesis changed after the freeze.",
+ "deviations": [
+  {
+   "id": "D0",
+   "stage": "exploratory pass 1",
+   "finding": "ACE-2 was in scope; its published per-world `sealed` vector does not reproduce the report's own `final` endpoint (salt 1 ADAPT 0.5721 vs 0.6519; FROZEN 0.6380 vs 0.4123).",
+   "action": "ACE-2 moved to the excluded list with the reason; it is not silently re-interpreted.",
+   "affects_measurement": false
+  },
+  {
+   "id": "D1",
+   "stage": "exploratory pass 1",
+   "finding": "PRS-1 I3 vs I2 and I4 vs I3 have sd=0 and d=0 because the arms produced identical output; they were being classified INFORMATIVE_NULL.",
+   "action": "Added IDENTICAL_BY_CONSTRUCTION before the freeze, so a structural null is not reported as an empirical null.",
+   "affects_measurement": false
+  },
+  {
+   "id": "D2",
+   "stage": "exploratory pass 1",
+   "finding": "H2 compared second-order vs first-order MDE including the identical zero-variance arms, which made the mean meaningless.",
+   "action": "H2 restricted to non-identical contrasts before the freeze.",
+   "affects_measurement": false
+  },
+  {
+   "id": "D3",
+   "stage": "pre-freeze",
+   "finding": "The first H5 wording required every first-order contrast to be CONFIRMED on every salt; META-1 G2 vs G1 is underpowered on the third lineage.",
+   "action": "H5 restated as direction agreement plus at least one decision-grade first-order contrast per salt; the per-contrast replication table is published in full.",
+   "affects_measurement": false
+  }
+ ],
+ "sealed_run": {
+  "prereg_sha256": "223b598f6ff3460a106c95b4e57fde77a5987c1b284ba256e99600ec79db5141",
+  "engine_unchanged": true,
+  "verifier": "32/32",
+  "tamper": "11/11 rejected including re-signed semantic mutations"
+ }
+}

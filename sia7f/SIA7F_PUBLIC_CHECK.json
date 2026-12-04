@@ -1,0 +1,126 @@
+{
+ "schema": "cain42.sia7f.public_check.v1",
+ "study": "SIA-7F",
+ "at": "2026-11-30T16:13:56Z",
+ "checks": [
+  {
+   "check": "https://cainstudio.online page 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online snapshot verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online hub row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online square SQ05",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online square SQ04 kept for DG7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online page 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online snapshot verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online hub row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online square SQ05",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online square SQ04 kept for DG7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click page 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click snapshot verdict",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click homepage block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click status line",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click hub row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click square SQ05",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click square SQ04 kept for DG7",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HF page 200",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HF snapshot",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 23,
+ "total": 23,
+ "failures": [],
+ "all_pass": true
+}

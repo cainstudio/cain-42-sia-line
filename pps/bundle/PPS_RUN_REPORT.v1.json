@@ -1,0 +1,371 @@
+{
+ "cells": {
+  "74afac6412540d21432d90ecff340c0f|clean|pilot": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 0.8625,
+   "mean_true": 5.7,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|clean|uniform": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 14.5875,
+   "mean_true": 6.0,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|clean|verify": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 0.125,
+   "mean_true": 5.8625,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|persistent|pilot": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 9.9,
+   "mean_true": 4.9625,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|persistent|uniform": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 24.375,
+   "mean_true": 5.95,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|persistent|verify": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 9.9625,
+   "mean_true": 5.2375,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|transient|pilot": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 1.7625,
+   "mean_true": 5.0375,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|transient|uniform": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 15.1875,
+   "mean_true": 5.95,
+   "n": 80
+  },
+  "74afac6412540d21432d90ecff340c0f|transient|verify": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 0.3625,
+   "mean_true": 5.5375,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|clean|pilot": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 0.9,
+   "mean_true": 5.7125,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|clean|uniform": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 14.975,
+   "mean_true": 5.9375,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|clean|verify": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 0.1125,
+   "mean_true": 5.825,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|persistent|pilot": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 9.7375,
+   "mean_true": 4.9875,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|persistent|uniform": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 24.5625,
+   "mean_true": 5.9875,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|persistent|verify": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 9.8625,
+   "mean_true": 5.225,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|transient|pilot": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 1.6,
+   "mean_true": 5.2,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|transient|uniform": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 14.95,
+   "mean_true": 5.95,
+   "n": 80
+  },
+  "de28ecb3adb853c31a4d67e561fa1d01|transient|verify": {
+   "max_budget": 2400,
+   "mean_budget": 2400.0,
+   "mean_false": 0.375,
+   "mean_true": 5.725,
+   "n": 80
+  }
+ },
+ "design": {
+  "N": 120,
+  "base": 0.5,
+  "budget": 2400,
+  "conditions": {
+   "clean": [
+    "clean",
+    0.0
+   ],
+   "persistent": [
+    "persistent",
+    0.1
+   ],
+   "transient": [
+    "transient",
+    0.1
+   ]
+  },
+  "delta": 0.35,
+  "policies": [
+   "uniform",
+   "pilot",
+   "verify"
+  ],
+  "real": 6,
+  "salts": [
+   "74afac6412540d21432d90ecff340c0f",
+   "de28ecb3adb853c31a4d67e561fa1d01"
+  ],
+  "threshold": 0.64,
+  "worlds": 80
+ },
+ "external_review": "NOT_OBTAINED",
+ "generated_at": "2026-11-30T19:42:12Z",
+ "headline": {
+  "cells": {
+   "74afac6412540d21432d90ecff340c0f": {
+    "clean": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 0.863,
+      "true": 5.7
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 14.588,
+      "true": 6.0
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.125,
+      "true": 5.862
+     }
+    },
+    "persistent": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 9.9,
+      "true": 4.963
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 24.375,
+      "true": 5.95
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 9.963,
+      "true": 5.237
+     }
+    },
+    "transient": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 1.762,
+      "true": 5.037
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 15.188,
+      "true": 5.95
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.362,
+      "true": 5.537
+     }
+    }
+   },
+   "de28ecb3adb853c31a4d67e561fa1d01": {
+    "clean": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 0.9,
+      "true": 5.713
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 14.975,
+      "true": 5.938
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.113,
+      "true": 5.825
+     }
+    },
+    "persistent": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 9.738,
+      "true": 4.987
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 24.562,
+      "true": 5.987
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 9.863,
+      "true": 5.225
+     }
+    },
+    "transient": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 1.6,
+      "true": 5.2
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 14.95,
+      "true": 5.95
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.375,
+      "true": 5.725
+     }
+    }
+   }
+  }
+ },
+ "hypotheses": {
+  "H1_transient_breaks_pilot": {
+   "claim": "transient poison raises pilot false by >=1.0 vs clean",
+   "supported": false,
+   "values": [
+    1.7625,
+    0.8625
+   ]
+  },
+  "H1_transient_breaks_pilot (salt 2)": {
+   "claim": "transient poison raises pilot false by >=1.0 vs clean",
+   "supported": false,
+   "values": [
+    1.6,
+    0.9
+   ]
+  },
+  "H2_verification_restores_transient": {
+   "claim": "transient: verify false <= 0.5",
+   "supported": true,
+   "values": 0.3625
+  },
+  "H2_verification_restores_transient (salt 2)": {
+   "claim": "transient: verify false <= 0.5",
+   "supported": true,
+   "values": 0.375
+  },
+  "H3_verification_keeps_recall": {
+   "claim": "transient: verify true >= 5.0 of 6",
+   "supported": true,
+   "values": 5.5375
+  },
+  "H3_verification_keeps_recall (salt 2)": {
+   "claim": "transient: verify true >= 5.0 of 6",
+   "supported": true,
+   "values": 5.725
+  },
+  "H4_persistent_is_not_repaired": {
+   "claim": "persistent: verify false >= 2.0 (re-reading cannot repair a persistent lie)",
+   "supported": true,
+   "values": [
+    9.9625,
+    9.9
+   ]
+  },
+  "H4_persistent_is_not_repaired (salt 2)": {
+   "claim": "persistent: verify false >= 2.0 (re-reading cannot repair a persistent lie)",
+   "supported": true,
+   "values": [
+    9.8625,
+    9.7375
+   ]
+  },
+  "H5_budget_respected": {
+   "claim": "no arm exceeds 2,400",
+   "supported": true
+  },
+  "H5_budget_respected (salt 2)": {
+   "claim": "no arm exceeds 2,400",
+   "supported": true
+  },
+  "H6_persistent_beats_uniform": {
+   "claim": "persistent: verify false <= uniform false (when the source itself lies, uniform is no better)",
+   "supported": true,
+   "values": [
+    9.9625,
+    24.375
+   ]
+  },
+  "H6_persistent_beats_uniform (salt 2)": {
+   "claim": "persistent: verify false <= uniform false (when the source itself lies, uniform is no better)",
+   "supported": true,
+   "values": [
+    9.8625,
+    24.5625
+   ]
+  }
+ },
+ "hypotheses_supported": 10,
+ "hypotheses_total": 12,
+ "limits": [
+  "simulated Bernoulli candidates; exactly 6 real among 120; 10% of nulls poisoned at the real rate",
+  "equal 2,400 budget by construction; one threshold (0.64); one poison fraction (10%)",
+  "transient poison affects the 12 pilot samples only; persistent poison affects every read of that null",
+  "one host; no external reviewer"
+ ],
+ "model_calls": 0,
+ "pilot": false,
+ "prereg_sha256": "52da467f7c58c891a66a35ad53ce43a0da7d3564c86e32b8a8e52b69ba949e6f",
+ "primary_claim_supported": true,
+ "schema": "cain42.pps1.report.v1",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "PPS-1",
+ "title": "Streaming precision under a poisoned pilot, and its verification",
+ "verdict": "TRANSIENT_REPAIR_PERSISTENT_LIMIT",
+ "wall_seconds": 1.281
+}

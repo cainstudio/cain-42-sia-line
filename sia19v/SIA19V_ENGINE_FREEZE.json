@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia19v/run.py": "b201c6832ed393d4cf2af5ad0eabee22ebd33ce5cd3a88ea036208b6d5fe65af"
+ },
+ "frozen_at": "2026-11-30T20:03:51Z",
+ "prereg_sha256": "05b837d28aeeae9fc118053485a87dca5550fa7728fd22473817e88b131b8684",
+ "schema": "cain42.sia19v.engine_freeze.v1",
+ "study": "SIA-19V"
+}

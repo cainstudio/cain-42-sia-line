@@ -1,0 +1,186 @@
+{
+ "schema": "cain42.sia11r.report.v1",
+ "study": "SIA-11R",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T18:26:26Z",
+ "title": "The contrast factor control variate on real CLADDER outcomes",
+ "engine_sha256": "4849873f183d996d0f33ee27476ed508a3b20dd1feb17ec72376b46e7db14955",
+ "prereg_sha256": "b86971dd268b04ddf3fe2b7acb79fabdfe7575c0078f7a3d0de4c7ea75fb332b",
+ "design": {
+  "source": "artifacts/acx/ACX_ROWS.json (ACX, official CLADDER v1, read-only)",
+  "dev_family": "combo_a",
+  "heldout_family": "unseen_b",
+  "arms": [
+   "BASE",
+   "PERCENT",
+   "REORDER",
+   "SYNONYM",
+   "PCT+REORDER",
+   "FULL",
+   "LEARNED",
+   "META"
+  ],
+  "n_draw": 100,
+  "draws": 500,
+  "gap": 4.0,
+  "factor_cap": 4,
+  "salts": [
+   "33a8dae412cf35f6e19e43a115232b7b",
+   "cd78297c7e55a2e41432d18387b5daa4"
+  ]
+ },
+ "verdict": "NOT_SUPPORTED",
+ "hypotheses": {
+  "H1_real_outcome_matrix_has_a_common_factor": {
+   "claim": "factor count >= 1 on the full combo_a outcome matrix (both salts)",
+   "values": [
+    1,
+    4
+   ],
+   "supported": true
+  },
+  "H2_factor_reduces_the_se_of_the_estimate": {
+   "claim": "primary: SE(factor)/SE(plain) <= 0.90 for FULL",
+   "values": [
+    0.06181,
+    0.035883
+   ],
+   "supported": true
+  },
+  "H3_factor_selects_the_best_configuration_more_often": {
+   "claim": "primary: sel(FULL, factor) >= sel(FULL, plain) + 0.03 and >= 0.90",
+   "values": [
+    0.954,
+    0.924
+   ],
+   "supported": false
+  },
+  "H4_held_out_accuracy_is_not_worse": {
+   "claim": "primary: held-out accuracy of the factor-selected arm >= plain - 0.01",
+   "values": [
+    0.8785,
+    0.8769
+   ],
+   "supported": true
+  },
+  "H5_replication": {
+   "claim": "H2, H3 and H4 repeat on the replication salt",
+   "values": [
+    0.0005,
+    0.506
+   ],
+   "supported": false
+  },
+  "H6_draws_are_valid": {
+   "claim": "every draw uses exactly 100 distinct questions and the 8 arms",
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 4,
+ "hypotheses_total": 6,
+ "summary": {
+  "primary": {
+   "se_plain": 0.06181,
+   "se_factor": 0.035883,
+   "se_ratio": 0.5805,
+   "sel_plain_full": 0.954,
+   "sel_factor_full": 0.924,
+   "ho_plain": 0.8785,
+   "ho_factor": 0.8769,
+   "mean_factor_count": 1.0
+  },
+  "replication": {
+   "se_plain": 0.057745,
+   "se_factor": 2.8e-05,
+   "se_ratio": 0.0005,
+   "sel_plain_full": 0.938,
+   "sel_factor_full": 0.506,
+   "ho_plain": 0.8675,
+   "ho_factor": 0.8558,
+   "mean_factor_count": 4.0
+  }
+ },
+ "full_data": {
+  "primary": {
+   "plain": [
+    0.0034,
+    0.0029,
+    0.0686,
+    0.0034,
+    0.2858,
+    0.2858,
+    0.2412
+   ],
+   "factor": [
+    0.0034,
+    0.0029,
+    0.0686,
+    0.0034,
+    0.2858,
+    0.2858,
+    0.2412
+   ],
+   "factor_count": 1,
+   "best_plain": "FULL",
+   "best_factor": "FULL",
+   "best_heldout": "FULL"
+  },
+  "replication": {
+   "plain": [
+    0.0028,
+    0.0025,
+    0.0748,
+    0.0028,
+    0.2897,
+    0.2897,
+    0.2479
+   ],
+   "factor": [
+    0.0028,
+    0.0025,
+    0.0748,
+    0.0028,
+    0.2897,
+    0.2897,
+    0.2479
+   ],
+   "factor_count": 4,
+   "best_plain": "FULL",
+   "best_factor": "FULL",
+   "best_heldout": "FULL"
+  }
+ },
+ "pick_distribution": {
+  "primary": {
+   "BASE": 0,
+   "PERCENT": 0,
+   "REORDER": 0,
+   "SYNONYM": 0,
+   "PCT+REORDER": 0,
+   "FULL": 462,
+   "LEARNED": 0,
+   "META": 38
+  },
+  "replication": {
+   "BASE": 0,
+   "PERCENT": 0,
+   "REORDER": 0,
+   "SYNONYM": 0,
+   "PCT+REORDER": 0,
+   "FULL": 253,
+   "LEARNED": 99,
+   "META": 148
+  }
+ },
+ "limits": [
+  "one real benchmark (official CLADDER v1) and eight real configurations",
+  "the held-out family unseen_b is a constructed surface change of the same questions",
+  "the estimator is the SIA-7C one, applied to a binary outcome matrix (no cross-fitting)",
+  "subsample n=100 and 500 draws; other sizes are not swept",
+  "no external reviewer; one host; 0 model calls"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 8.39
+}

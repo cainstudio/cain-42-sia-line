@@ -1,0 +1,56 @@
+{
+ "cases": [
+  {
+   "case": "verdict_flip",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "hypothesis_flip",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "part_a_cell",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "part_a_row",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "part_b_se",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "real_row_effect",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "eta2",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "salt",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "drop_file",
+   "rejected": true,
+   "exit": 1
+  },
+  {
+   "case": "population",
+   "rejected": true,
+   "exit": 1
+  }
+ ],
+ "rejected": 10,
+ "total": 10
+}

@@ -1,0 +1,23 @@
+{
+ "created_at": "2026-11-30T11:44:06Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "e8602e50ee4d5f0500b58f2169cc5414fb798df8671cf18ed08bd202c6a8bf2f",
+  "REPORT.md": "0b477c5c4bdcde9bbc54779c58f043fdb37fd087c389596c003c6b932d2e9f5f",
+  "SIA4_ENGINE_FREEZE.json": "9e0ce99b6fafddcb8d184a29d44624fbb2fc5a594d965bd310b6fe746d028cf2",
+  "SIA4_PREREGISTRATION.json": "d3a64f29dd17f6e7aa7dcbf4a78587295d36eea9adddd6b1fc58e491a7550880",
+  "SIA4_ROWS.json": "dc4cdc37a425d9870642b4c03e769d6f900cd6fa02aac05291ba9aa81e6a31fa",
+  "SIA4_RUN_REPORT.json": "76e9cd27cf4216925a0e6361c4c99f148d26df1402d86f7e525762942f6a014b",
+  "verify_sia4_offline.py": "52a6c19e80b82c0edc1ce66cb2eb8b051a156eaf2521c8674cd9ea9acbec2f43"
+ },
+ "merkle_root": "5255fe83a603625cd5ebbc1a073bafa23ad15de1e1bd766e2d46ca7050a4bd43",
+ "model_calls": 0,
+ "name": "sia4-regime-transfer-2026-11-30",
+ "pubkey_ed25519": "f36bfd0d23e23977f2be8327071740eb93e3b7115ed708f4ac5b9456398ce3d1",
+ "schema": "cain42.sia4.manifest.v1",
+ "signature": "09c76ceb315297e90c994901df05f9d5959983291be5b433bf3592991ab609090945245498b7fae465918aedc936097bb6e21790e8a16e48d49fc39b38f5dc0c",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-4",
+ "verifier": "verify_sia4_offline.py"
+}

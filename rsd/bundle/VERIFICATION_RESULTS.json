@@ -1,0 +1,14 @@
+{
+ "checks": 32,
+ "passed": 32,
+ "failed": [],
+ "verdict": "RSI_DECIDABILITY_AUDITED",
+ "headline": {
+  "decision_grade": 7,
+  "finding": "A majority of the audited RSI contrasts are underpowered to detect a 5-point effect at the n used",
+  "median_mde": 0.16437746376367313,
+  "n_contrasts": 50,
+  "sesoi": 0.05,
+  "share_underpowered": 0.8
+ }
+}

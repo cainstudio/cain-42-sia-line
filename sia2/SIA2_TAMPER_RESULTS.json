@@ -1,0 +1,75 @@
+{
+ "schema": "cain42.sia2.tamper.v1",
+ "study": "SIA-2",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H1_halving_beats_fixed_at_020",
+   "failed": [
+    "H1_halving_beats_fixed_at_020"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cell",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "preregistration hash",
+   "failed": [
+    "preregistration hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "drop",
+   "expected": "manifest file set",
+   "failed": [
+    "manifest file set",
+    "merkle"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 8,
+ "total": 8,
+ "all_rejected": true
+}

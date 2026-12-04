@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T08:52:01Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "eb4cce83fd18dec6472ea2adac9bc04130120ac1d4b330f971f32ca0e9dc0a57",
+  "REPORT.md": "a46e221f66da5bd679b524aca4416740a7fdb34bb2fd8ecc7f33ba97379b0eb9",
+  "SIA_DEVIATIONS.json": "e633d6b415c58ff17fc5433ea5699abf971f21f02c23271db057206e623120c9",
+  "SIA_ENGINE_FREEZE.json": "8ca7bfb840855d17dbe0c09cfa06c2493573d0d6abe75c4ddda9bcec67d87d51",
+  "SIA_PREREGISTRATION.json": "93eb6cb07aa54bea601683951f2aa0c80e2aad298433f904ff0cf65cc8000407",
+  "SIA_ROWS.json": "5423de9b2dbc163c7e9dbd2e387dc14343b6ab5fb69f94b8321d323f5e6fc2d2",
+  "SIA_RUN_REPORT.json": "31b62c41da44ab2830b35ba8e33b8a1a8e5336faaa846f03c8fa9cc7e8fdeb98",
+  "verify_sia_offline.py": "990f69dc31d3f67d592ae8826c018f78ec66b06e63a83c30d54e8e304bc04cac"
+ },
+ "merkle_root": "4d12205f4177eba19ac9b7d9828ed97dc812f5076db88c24c3298e5964155eba",
+ "model_calls": 0,
+ "name": "sia-1-adaptive-allocation-2026-11-30",
+ "pubkey_ed25519": "365daf465058b3b24db1030fe792c2dc88bc6e23daa06a4a2e63ec7a1e71d409",
+ "schema": "cain42.sia.manifest.v1",
+ "signature": "23b235c46389c5c8cb700f44d422efd1135be88f0fc37f5705fa69b0ebd97435c889e6bbfb65520655e314027094fb02f783d5f11ed660ad9d7d412a7cb08806",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-1",
+ "verifier": "verify_sia_offline.py"
+}

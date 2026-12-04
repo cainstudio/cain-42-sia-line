@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T14:50:24Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "d94363aaf20338c97be2d95789dba7baf4041b98c5f10b1991751c4b8e327e52",
+  "REPORT.md": "e355f71235dc712a48cfebef78da0113cd2341c0b38dfce104dabc0f90f7db33",
+  "SALTS.revealed.json": "bab85d2e047d73a98c8f06c869cff1cf06ae4ff9bffb736adde80a005fab2823",
+  "SIA5_ENGINE_FREEZE.json": "fa329eaadcd3ea1a5139c2792859db0336256dc328680976099f3c610f3a4049",
+  "SIA5_PREREGISTRATION.json": "6538f532a1a6c53779795b493b84c49b2d7fda1b456dd0b144f43a5b0eec1b67",
+  "SIA5_ROWS.json": "63ef81d99f264b08fdad322772fc774c8f6a6caf977cfa8a17766022aadd1b23",
+  "SIA5_RUN_REPORT.json": "05b3e69e464ea054d261be7df6c80f5f986763ece6475d31915a4de1de5d78a5",
+  "verify_sia5_offline.py": "ce381b72ebc853bbf7dbf3550a6d3f44a2d3c1388a0c37de5346125de49b09c4"
+ },
+ "merkle_root": "6336b51e4d42fdc3ef5b63e2a9bf86b3d5eb0eb0acfefdcef237e9af55e80ed2",
+ "model_calls": 0,
+ "name": "sia5-adaptive-discovery-2026-11-30",
+ "pubkey_ed25519": "339c1c2cd01d63a6716dae65ec1460ee76ac71f88a4311def1bc679fae9dfbfe",
+ "schema": "cain42.sia5.manifest.v1",
+ "signature": "8322caef05113156e6cbf6aa52e9f8e6a92ee8fcb7fe2dea19e63412656674d087e10e621930a9d0fed77107f06704ef47ee2bc79a758e9d749ed76a1ca7bc02",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-5",
+ "verifier": "verify_sia5_offline.py"
+}

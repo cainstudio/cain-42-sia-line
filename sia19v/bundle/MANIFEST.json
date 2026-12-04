@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T20:11:04Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "REPORT.md": "3bbb1c77807fa51362972f4879e6a79d5174faebed57733748f5bfe531a55730",
+  "SEEDS.revealed.json": "6f929fa8e218dd13df878bb9fd9d2ae08bf0e6e93e657273d8d5d4e6a4b87e48",
+  "SIA19V_DESIGNATION.json": "264a3e293175f9365464bdaead3a176376ae9ddba26b16ae61b53cbf96b88b86",
+  "SIA19V_ENGINE_FREEZE.json": "fe74bf751e4070b84450d37dd1a6b46a13f258c39aa375ceb1a15bafb47f5c34",
+  "SIA19V_PREREGISTRATION.json": "9bd53740e8537871fae1458a7531bfcc43dc03c05ad096b66a8f89a418dd6b2f",
+  "SIA19V_ROWS.json": "1c93bcfcc5ce2fe58b36581357d29a42ecbb534812f556f39307ed1f971dd810",
+  "SIA19V_RUN_REPORT.json": "640b5f8e4a3e379693cb3a92ea29b18300b8fac7b24c4f712f6520a91672e385",
+  "verify_sia19v_offline.py": "5bdbde06a3cb258aadf43065d46474aa1855257f337ea915415b8de15a841a1f"
+ },
+ "merkle_root": "8b0c6e1c95662a3be595f9dd8d8f011417a098df9471af23d06dabb258c3b1c9",
+ "model_calls": 0,
+ "name": "sia19v-sparse-contrast-2026-11-30",
+ "pubkey_ed25519": "6cd3030fdae162b7c9f4ec0468485d9142cd079acc665f4187878615c4dd28ba",
+ "schema": "cain42.sia19v.manifest.v1",
+ "signature": "6cd326fafa506d577ece22d90766c732dd97a0f971995cb9fc7fbf28bf2c7be4503c816c59f18df83152e81ed661c098b25ea393436b098f4dbfcf577412d60f",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-19V",
+ "verifier": "verify_sia19v_offline.py"
+}

@@ -1,0 +1,15 @@
+{
+ "schema": "cain42.sia20m.after.v1",
+ "study": "SIA-20M",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "guard_sha256_after": "afc67c865d2ae6d2436ee0ab5b8aa69c6a6b1bb08b0d8e8fba5a832d5aeeea61",
+ "baseline_suite_still_passes": true,
+ "repaired_suite_passes": true,
+ "pathlib_gaps_after": [],
+ "held_out_caught_after": 18,
+ "held_out_total": 18,
+ "mutants": 67,
+ "killed_after": 67,
+ "score_after": 1.0,
+ "false_safe_survivors_after": []
+}

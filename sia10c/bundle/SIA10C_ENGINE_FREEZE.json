@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia10c/run.py": "ae74ea1aaccf57f929de248d5c16a7b477181eebdde1eea66db40d88ca937366"
+ },
+ "frozen_at": "2026-11-30T18:06:49Z",
+ "prereg_sha256": "a817ced395031ed18fcb6d3da97a494e719693702692532fc9d6208863cb4521",
+ "schema": "cain42.sia10c.engine_freeze.v1",
+ "study": "SIA-10C"
+}

@@ -1,0 +1,12 @@
+{
+ "files": {
+  "cain/csp/run.py": "b5a1d9df314a2af66b6a2c8ce637f4523cffadcf66cd71e9fbecd41a9f96b203",
+  "cain/csp2/run.py": "62d10754856138843cb26a7e17fa2e54bb52aff2dc9877db2a249a7f640c3e12",
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "frozen_at": "2026-11-30T17:34:45Z",
+ "prereg_sha256": "2c5c1d7a533bc465a15a5081e27876424ba44d0ea3b5a0b7401c4b4e92e034b5",
+ "schema": "cain42.csp2.engine_freeze.v1",
+ "study": "CSP-2"
+}

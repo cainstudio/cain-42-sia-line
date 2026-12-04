@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia7c.designation.v1",
+ "study": "SIA-7C",
+ "reason": "A concurrent session owns cain/sia7/ (an ANCOVA/meta-effect study) and had written cain/sia7/{design.py,run.py} before this study froze. This study publishes as SIA-7C in cain/sia7c/ with its own bundle, page and claim. No SIA-7 result is used or claimed.",
+ "namespace": "cain/sia7c",
+ "artifacts": "artifacts/sia7c",
+ "bundle": "sia7c-contrast-shock-2026-11-30",
+ "page": "/sia7c.html",
+ "claim": "C-SIA7C",
+ "recorded_at": "2026-11-30T15:59:02Z"
+}

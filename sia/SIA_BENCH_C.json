@@ -1,0 +1,72 @@
+{
+ "schema": "cain42.sia.bench_c.v1",
+ "study": "SIA-1",
+ "baseline_wall_s": 326.2,
+ "cold": {
+  "total_s": 3.267,
+  "generate_s": 2.937,
+  "simulate_s": 0.331,
+  "speedup": 99.8
+ },
+ "warm": {
+  "total_s": 0.183,
+  "load_s": 0.013,
+  "simulate_s": 0.17,
+  "speedup": 1781.8
+ },
+ "cache_write_s": 0.652,
+ "mismatch": {
+  "sia-salt-a|0.00": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-a|0.05": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-a|0.10": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-a|0.15": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-a|0.20": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-b|0.00": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-b|0.05": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-b|0.10": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-b|0.15": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  },
+  "sia-salt-b|0.20": {
+   "fixed": 0,
+   "halving": 0,
+   "sia": 0
+  }
+ },
+ "kernel": "cain/sia/kernel.so (gcc -O3 -march=native)",
+ "note": "cold includes numpy data generation; warm loads the frozen inputs. Every per-world decision is compared with the sealed SIA-1 rows."
+}

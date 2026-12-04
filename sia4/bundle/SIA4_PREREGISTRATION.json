@@ -1,0 +1,48 @@
+{
+ "created_at": "2026-11-30T11:43:16Z",
+ "design": {
+  "meta": "pilot 6/candidate; halving if best pilot mean > SESOI else fixed",
+  "policies": [
+   "fixed",
+   "halving",
+   "screen",
+   "meta",
+   "oracle"
+  ],
+  "regimes": [
+   "R1 K40 B2400 d0.20",
+   "R2 K20 B1200 d0.20",
+   "R3 K80 B4800 d0.20",
+   "R4 K40 B2400 noise0.3 d0.15"
+  ],
+  "salts": [
+   "sia4-a",
+   "sia4-b"
+  ],
+  "sesoi": 0.1,
+  "worlds": 120
+ },
+ "disclosure": {
+  "pilot": "an unsealed 30-world pilot chose the regime grid; no sealed salt existed"
+ },
+ "engine_files": {
+  "cain/sia4/run.py": "f96a23e6c4721d7ee03c1203ab5759013df5f790cbde03086f748407f59f2db5"
+ },
+ "hypotheses": {
+  "H1_no_universal_policy": "the best policy differs across regimes",
+  "H2_meta_beats_best_single": "meta mean discoveries exceed the best single by >=0.05",
+  "H3_meta_near_oracle": "meta within 0.10 of the per-regime oracle on average",
+  "H4_meta_false_bounded": "meta false discoveries <=0.25 every regime",
+  "H5_replication": "H2 direction repeats on salt 2",
+  "H6_bounded_loss": "meta never >0.25 below the best single in any regime"
+ },
+ "limits": [
+  "simulated regimes; four hand-chosen; meta pilot 6; one host"
+ ],
+ "prereg_sha256": "8642808201f933c39fd0009654b159d95b16230bf47f76accd79b590c2e48664",
+ "question": "Does diagnose-then-allocate beat the best single allocation on held-out regimes?",
+ "schema": "cain42.sia4.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-4",
+ "title": "Cross-regime transfer of the allocation policy"
+}

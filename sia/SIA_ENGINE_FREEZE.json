@@ -1,0 +1,11 @@
+{
+ "files": {
+  "cain/sia/policies.py": "3ca468945973aa4b02ff14bde6d0755e75e105c9da1cb027a30ec71875670cc2",
+  "cain/sia/run.py": "76dcdce0f2a8b1aaf018d1a9f723bd9b494a3676cbee1e0aeea50686bf7c0a8a"
+ },
+ "frozen_at": "2026-11-30T08:46:20Z",
+ "note": "python3 -m cain.sia.run --sealed refuses if any engine hash or the prereg body changed",
+ "prereg_sha256": "346e56a8c5ddb6c4d0e876e2f9c28c62c68ddddb647eae4449cc74068b6bfcb0",
+ "schema": "cain42.sia.engine_freeze.v1",
+ "study": "SIA-1"
+}

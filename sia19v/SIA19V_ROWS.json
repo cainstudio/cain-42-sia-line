@@ -1,0 +1,2169 @@
+{
+ "schema": "cain42.sia19v.rows.v1",
+ "study": "SIA-19V",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "engine_sha256": "b201c6832ed393d4cf2af5ad0eabee22ebd33ce5cd3a88ea036208b6d5fe65af",
+ "prereg_sha256": "05b837d28aeeae9fc118053485a87dca5550fa7728fd22473817e88b131b8684",
+ "design": {
+  "module": "cain/decidability/stats.py",
+  "baseline_tests": [
+   "large",
+   "tiny",
+   "noisy",
+   "zero"
+  ],
+  "repaired_tests": [
+   "large",
+   "tiny",
+   "noisy",
+   "zero",
+   "constants",
+   "tppf",
+   "alpha",
+   "sesoi",
+   "mde",
+   "direction",
+   "identical",
+   "tcdf",
+   "golden"
+  ],
+  "pilot_n": 20,
+  "random_draws": 200,
+  "seeds": {
+   "alpha": 113132,
+   "beta": 529956
+  },
+  "published_rows": 50,
+  "mutation_ops": [
+   "compare",
+   "binop",
+   "boolop",
+   "constant+1"
+  ]
+ },
+ "generations": {
+  "alpha": {
+   "viable": 137,
+   "sites": 137,
+   "mutants": [
+    {
+     "site": 0,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 1,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 2,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 3,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 4,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 5,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 6,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 7,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 8,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 9,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 10,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 11,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 12,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 13,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 14,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 15,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 16,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 17,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 18,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 19,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 20,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 21,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 22,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 23,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 24,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 25,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 26,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 27,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 28,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 29,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 30,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 31,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 32,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 33,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 34,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 35,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 36,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 37,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 38,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 39,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 40,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 41,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 42,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 43,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 44,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 45,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 46,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 47,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 48,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 49,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 50,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 51,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 52,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 53,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 54,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 55,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 56,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 57,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 58,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 59,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 60,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 61,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 62,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 63,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 64,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 65,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 66,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 67,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 68,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 69,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 70,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 71,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 72,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 73,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 74,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 75,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 76,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 77,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 78,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 79,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 80,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 81,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 82,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 83,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 84,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 85,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 86,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 87,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 88,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 89,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 90,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 91,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 92,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 93,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 94,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 95,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": false
+    },
+    {
+     "site": 96,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 97,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 98,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 99,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 100,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 101,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 102,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 103,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 104,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 105,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 106,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 107,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 108,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 109,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 110,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 111,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 112,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 113,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": false
+    },
+    {
+     "site": 114,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 115,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 116,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 117,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 118,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 119,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 120,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 121,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 122,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 123,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 124,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 125,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 126,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 127,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 128,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 129,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy"
+     ],
+     "row_harmful": false
+    },
+    {
+     "site": 130,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 131,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 132,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 133,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 134,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 135,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 136,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    }
+   ]
+  },
+  "beta": {
+   "viable": 137,
+   "sites": 137,
+   "mutants": [
+    {
+     "site": 0,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 1,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 2,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 3,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 4,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 5,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 6,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 7,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 8,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 9,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 10,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 11,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 12,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 13,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 14,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 15,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 16,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 17,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 18,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 19,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 20,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 21,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 22,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 23,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 24,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 25,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 26,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 27,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 28,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 29,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 30,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 31,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 32,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 33,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 34,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 35,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 36,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 37,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 38,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 39,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 40,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 41,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 42,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 43,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 44,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 45,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 46,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 47,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 48,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 49,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 50,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 51,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 52,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 53,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 54,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 55,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 56,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 57,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 58,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 59,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 60,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 61,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 62,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 63,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 64,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 65,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 66,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 67,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 68,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 69,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 70,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 71,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 72,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 73,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 74,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 75,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 76,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 77,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 78,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 79,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 80,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 81,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 82,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 83,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 84,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 85,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 86,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 87,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 88,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 89,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 90,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 91,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 92,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 93,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 94,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 95,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": false
+    },
+    {
+     "site": 96,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 97,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 98,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 99,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 100,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 101,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 102,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 103,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 104,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 105,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 106,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 107,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 108,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 109,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 110,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 111,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 112,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 113,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": false
+    },
+    {
+     "site": 114,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 115,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 116,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 117,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 118,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 119,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 120,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 121,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 122,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 123,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 124,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 125,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 126,
+     "killed": false,
+     "killed_fixed": false,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 127,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "noisy"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 128,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 129,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny",
+      "noisy"
+     ],
+     "row_harmful": false
+    },
+    {
+     "site": 130,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 131,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "large",
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 132,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "tiny"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 133,
+     "killed": true,
+     "killed_fixed": true,
+     "base_fails": [
+      "tiny",
+      "noisy",
+      "zero"
+     ],
+     "row_harmful": true
+    },
+    {
+     "site": 134,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": true
+    },
+    {
+     "site": 135,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    },
+    {
+     "site": 136,
+     "killed": false,
+     "killed_fixed": true,
+     "base_fails": [],
+     "row_harmful": false
+    }
+   ]
+  }
+ }
+}

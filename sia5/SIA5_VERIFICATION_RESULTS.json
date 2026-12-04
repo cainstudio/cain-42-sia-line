@@ -1,0 +1,6 @@
+{
+ "checks": 31,
+ "passed": 31,
+ "failed": [],
+ "verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED"
+}

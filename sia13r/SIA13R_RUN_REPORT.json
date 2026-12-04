@@ -1,0 +1,176 @@
+{
+ "schema": "cain42.sia13r.report.v1",
+ "study": "SIA-13R",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T19:06:44Z",
+ "title": "CV shrinkage repairs the real-data collapse without improving the decision",
+ "engine_sha256": "6adbed2f88f3288bfe5eead5c30219bc01cdc13332a6d17deaf8f8825111c614",
+ "prereg_sha256": "550818bf2f34dab16f0301b2683084f760cf16f984a6869a3e7d2aed0bc3e450",
+ "design": {
+  "source": "artifacts/acx/ACX_ROWS.json (read-only)",
+  "dev_family": "combo_a",
+  "heldout_family": "unseen_b",
+  "arms": [
+   "BASE",
+   "PERCENT",
+   "REORDER",
+   "SYNONYM",
+   "PCT+REORDER",
+   "FULL",
+   "LEARNED",
+   "META"
+  ],
+  "n_draw": 100,
+  "draws": 500,
+  "cv_draws": 200,
+  "lambdas": [
+   0.0,
+   0.25,
+   0.5,
+   0.75,
+   1.0
+  ],
+  "gap": 4.0,
+  "factor_cap": 4,
+  "salts": [
+   "90e92f4b6236439547dae4ee47e74d43",
+   "20bfcfd281ecedf8b4b0b11645f0be67"
+  ]
+ },
+ "verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED",
+ "hypotheses": {
+  "H1_the_uncapped_failure_replicates": {
+   "claim": "replication: uncapped selection <= plain - 0.10 (the collapse is real)",
+   "values": [
+    0.53,
+    0.936
+   ],
+   "supported": true
+  },
+  "H2_cv_detects_over_correction": {
+   "claim": "the CV lambda is < 1 on the salt whose rank was 4",
+   "values": [
+    1.0,
+    0.0
+   ],
+   "supported": true
+  },
+  "H3_shrinkage_restores_selection": {
+   "claim": "replication: shrunk >= plain - 0.02 AND shrunk >= uncapped + 0.20",
+   "values": [
+    0.936,
+    0.936,
+    0.53
+   ],
+   "supported": true
+  },
+  "H4_the_repair_is_not_a_lift": {
+   "claim": "shrunk selection <= plain + 0.02 on BOTH salts (no improvement is claimed)",
+   "values": {
+    "primary": [
+     0.932,
+     0.968
+    ],
+    "replication": [
+     0.936,
+     0.936
+    ]
+   },
+   "supported": true
+  },
+  "H5_held_out_accuracy_is_not_worse": {
+   "claim": "shrunk held-out >= plain - 0.01 on BOTH salts",
+   "values": {
+    "primary": [
+     0.8773,
+     0.8792
+    ],
+    "replication": [
+     0.8674,
+     0.8674
+    ]
+   },
+   "supported": true
+  },
+  "H6_the_mechanism_is_the_lambda": {
+   "claim": "lambda = 1 when the rank is 1, and lambda < 1 when the rank is > 1",
+   "values": {
+    "primary": [
+     1,
+     1.0
+    ],
+    "replication": [
+     4,
+     0.0
+    ]
+   },
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "summary": {
+  "primary": {
+   "lambda": 1.0,
+   "factor_count": 1,
+   "plain": {
+    "se": 0.058508,
+    "sel_full": 0.968,
+    "ho": 0.8792
+   },
+   "uncapped": {
+    "se": 0.034386,
+    "sel_full": 0.932,
+    "ho": 0.8773
+   },
+   "shrunk": {
+    "se": 0.034386,
+    "sel_full": 0.932,
+    "ho": 0.8773
+   },
+   "rank1": {
+    "se": 0.034386,
+    "sel_full": 0.932,
+    "ho": 0.8773
+   },
+   "se_ratio_uncapped": 0.5877,
+   "se_ratio_shrunk": 0.5877
+  },
+  "replication": {
+   "lambda": 0.0,
+   "factor_count": 4,
+   "plain": {
+    "se": 0.06135,
+    "sel_full": 0.936,
+    "ho": 0.8674
+   },
+   "uncapped": {
+    "se": 2.8e-05,
+    "sel_full": 0.53,
+    "ho": 0.8551
+   },
+   "shrunk": {
+    "se": 0.06135,
+    "sel_full": 0.936,
+    "ho": 0.8674
+   },
+   "rank1": {
+    "se": 0.035511,
+    "sel_full": 0.776,
+    "ho": 0.8648
+   },
+   "se_ratio_uncapped": 0.0005,
+   "se_ratio_shrunk": 1.0
+  }
+ },
+ "limits": [
+  "one real benchmark (CLADDER) and eight configurations",
+  "the CV lambda is chosen on the bank that the evaluation draws come from; the held-out family is independent for the accuracy endpoint",
+  "five lambda values on a grid; not a continuous optimisation",
+  "0 model calls; one host; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 9.68
+}

@@ -1,0 +1,25 @@
+{
+ "schema": "cain42.sia.deviations.v1",
+ "study": "SIA-1",
+ "note": "Design and analysis frozen before the sealed run. One denominator correction was made before the freeze; no arm, budget, delta, policy, world or threshold changed after it.",
+ "deviations": [
+  {
+   "id": "D1",
+   "stage": "pre-freeze analysis correction",
+   "finding": "The first aggregate computed the held-out confirmation rate over all worlds, including abstentions; H6 says 'of SIA selections'.",
+   "action": "Added heldout_selected with the selected-only denominator and used it for H6. Raw rows, policies and thresholds unchanged.",
+   "affects_measurement": false
+  },
+  {
+   "id": "D2",
+   "stage": "pre-freeze parameter choice",
+   "finding": "K=8, B=960, sigma_shared=0.5, sigma_noise=0.4 and the five deltas were fixed after a small non-sealed pilot used only to check the simulation and avoid a degenerate design.",
+   "action": "Disclosed in the preregistration. The sealed run used the frozen engine and the same design.",
+   "affects_measurement": false
+  }
+ ],
+ "sealed_run": {
+  "prereg_sha256": "346e56a8c5ddb6c4d0e876e2f9c28c62c68ddddb647eae4449cc74068b6bfcb0",
+  "engine_unchanged": true
+ }
+}

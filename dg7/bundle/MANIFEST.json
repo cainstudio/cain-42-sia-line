@@ -1,0 +1,24 @@
+{
+ "created_at": "2026-11-30T15:56:22Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "DG7_ENGINE_FREEZE.json": "d852d5cbf10899a5a4aa2b066c13f028cec334b593397e1a523248fa0def99f8",
+  "DG7_PREREGISTRATION.json": "3edcd4e2befe2492936699c8b3051e6c87c243544ce0eed0bc4799652abbc907",
+  "DG7_ROWS.json": "a18b687250d467cfbb5f70e1c73b397e68d81bcb864bbcd953a2fa040f81f7c1",
+  "DG7_RUN_REPORT.json": "50cea5155dc822692e1cbdc8298a4cd5fa86c78708131777f83a479f09456a69",
+  "LIMITATIONS.md": "7f3e8ff67940504fd3b82ad7bb328a3c361ebaa98f2ed22449ae25a518e5761d",
+  "REPORT.md": "d9787b5ecf02c41909f425e8df1cff96b8cb736b9d14bf185058a84c194473ea",
+  "SALTS.revealed.json": "1504b808486db4a6aeb42c39e91a0b9e1cffb16e4b7a886a82e519ba5ccff57e",
+  "verify_dg7_offline.py": "8c9931d37a75ea085fee4ae8f12488bdfda7d77d5b14106d0d3c157706504479"
+ },
+ "merkle_root": "277d2c02257e267c8e4d6c7dde5184bea2f1d15fb3f23884059367f4266e0b57",
+ "model_calls": 0,
+ "name": "dg7-decision-grade-2026-11-30",
+ "pubkey_ed25519": "9803211a6fe8dcbdb3def408ba23180c970f07b91287a4028bc92c7042ccf594",
+ "schema": "cain42.dg7.manifest.v1",
+ "signature": "1dae9dcadef183a47c81d4c49bf3223c01e497e626524417386a1a2b48eedeb4972899cb6d63fd72980d21b1307bc92ecc850a2e28cecf7cbf9275b6512b7f06",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "DG7",
+ "verifier": "verify_dg7_offline.py"
+}

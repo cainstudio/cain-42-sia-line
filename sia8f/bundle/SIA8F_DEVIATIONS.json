@@ -1,0 +1,11 @@
+{
+ "D1": {
+  "effect": "outcome labels in the decidability table use 0.20; no hypothesis, gate or measurement changes",
+  "kind": "reporting_parameter",
+  "not_changed": "engine, salts, worlds, arms, thresholds, verdict",
+  "what": "the decidability table's paired-contrast SESOI field is 0.20; the gated hypotheses use 0.10 (non-inferiority) and 0.15 (F=1 retention)",
+  "why": "paired() was called with its default 0.20 when the report was produced; mean, MDE and n are unaffected"
+ },
+ "schema": "cain42.sia8f.deviations.v1",
+ "study": "SIA-8F"
+}

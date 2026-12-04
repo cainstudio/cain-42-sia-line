@@ -1,0 +1,228 @@
+{
+ "schema": "cain42.csp2.snapshot.v1",
+ "study": "CSP-2",
+ "title": "Held-out dose-response replication of the confirm-to-decide protocol",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "PROTOCOL_GAIN_REPLICATES",
+ "primary_claim_supported": true,
+ "hypotheses": {
+  "supported": 16,
+  "total": 16
+ },
+ "seal": "OMEGA-000001063",
+ "seal_number": 1063,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "d2355e728c28c946e9fa52b13a3ae0e5b42ae1695e2b9359cf15b7102e7a5481",
+ "bundle": "https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/csp2-protocol-replication-2026-11-30/verify_csp2_offline.py",
+ "verifier_checks": "22/22",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T17:42:16Z",
+ "headline": {
+  "mean_true": {
+   "1de58cd43e9c893cac3efc145ed1ae3e": {
+    "common|homog|0.20": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.925,
+     "split": 2.775
+    },
+    "contrast|d0.15|S20": {
+     "ctd": 1.35,
+     "oracle": 3.0,
+     "sia6": 0.9,
+     "split": 0.85
+    },
+    "contrast|d0.15|S3": {
+     "ctd": 2.15,
+     "oracle": 3.0,
+     "sia6": 1.475,
+     "split": 1.2
+    },
+    "contrast|d0.15|S40": {
+     "ctd": 1.1,
+     "oracle": 3.0,
+     "sia6": 1.025,
+     "split": 0.625
+    },
+    "contrast|d0.15|S5": {
+     "ctd": 2.125,
+     "oracle": 3.0,
+     "sia6": 1.5,
+     "split": 1.1
+    },
+    "contrast|d0.25|S20": {
+     "ctd": 2.975,
+     "oracle": 3.0,
+     "sia6": 2.9,
+     "split": 2.975
+    },
+    "contrast|d0.25|S3": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 3.0,
+     "split": 3.0
+    },
+    "contrast|d0.25|S40": {
+     "ctd": 2.975,
+     "oracle": 3.0,
+     "sia6": 2.875,
+     "split": 2.95
+    },
+    "contrast|d0.25|S5": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.975,
+     "split": 3.0
+    },
+    "null|S40|0.00": {
+     "ctd": 0.0,
+     "oracle": 0.0,
+     "sia6": 0.0,
+     "split": 0.0
+    }
+   },
+   "808535a3a4a870725ab3f52b77547cd7": {
+    "common|homog|0.20": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.8,
+     "split": 2.825
+    },
+    "contrast|d0.15|S20": {
+     "ctd": 1.375,
+     "oracle": 3.0,
+     "sia6": 1.1,
+     "split": 0.9
+    },
+    "contrast|d0.15|S3": {
+     "ctd": 2.225,
+     "oracle": 3.0,
+     "sia6": 1.5,
+     "split": 1.05
+    },
+    "contrast|d0.15|S40": {
+     "ctd": 1.175,
+     "oracle": 3.0,
+     "sia6": 1.025,
+     "split": 0.7
+    },
+    "contrast|d0.15|S5": {
+     "ctd": 1.925,
+     "oracle": 3.0,
+     "sia6": 1.3,
+     "split": 1.025
+    },
+    "contrast|d0.25|S20": {
+     "ctd": 2.975,
+     "oracle": 3.0,
+     "sia6": 2.95,
+     "split": 2.925
+    },
+    "contrast|d0.25|S3": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.975,
+     "split": 3.0
+    },
+    "contrast|d0.25|S40": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 2.9,
+     "split": 2.925
+    },
+    "contrast|d0.25|S5": {
+     "ctd": 3.0,
+     "oracle": 3.0,
+     "sia6": 3.0,
+     "split": 3.0
+    },
+    "null|S40|0.00": {
+     "ctd": 0.0,
+     "oracle": 0.0,
+     "sia6": 0.0,
+     "split": 0.0
+    }
+   }
+  },
+  "paired": {
+   "1de58cd43e9c893cac3efc145ed1ae3e": {
+    "d0.15_ctd_vs_sia6": [
+     "CONFIRMED",
+     0.4562,
+     0.1873,
+     160
+    ],
+    "d0.15_ctd_vs_split": [
+     "CONFIRMED",
+     0.7375,
+     0.1675,
+     160
+    ],
+    "d0.25_ctd_vs_sia6": [
+     "INFORMATIVE_NULL",
+     0.05,
+     0.0598,
+     160
+    ],
+    "d0.25_ctd_vs_split": [
+     "INFORMATIVE_NULL",
+     0.0063,
+     0.0175,
+     160
+    ]
+   },
+   "808535a3a4a870725ab3f52b77547cd7": {
+    "d0.15_ctd_vs_sia6": [
+     "CONFIRMED",
+     0.4437,
+     0.1936,
+     160
+    ],
+    "d0.15_ctd_vs_split": [
+     "CONFIRMED",
+     0.7562,
+     0.177,
+     160
+    ],
+    "d0.25_ctd_vs_sia6": [
+     "INFORMATIVE_NULL",
+     0.0375,
+     0.049,
+     160
+    ],
+    "d0.25_ctd_vs_split": [
+     "INFORMATIVE_NULL",
+     0.0312,
+     0.0387,
+     160
+    ]
+   }
+  },
+  "common": {
+   "1de58cd43e9c893cac3efc145ed1ae3e": {
+    "ctd": 3.0,
+    "oracle": 3.0,
+    "sia6": 2.925,
+    "split": 2.775
+   },
+   "808535a3a4a870725ab3f52b77547cd7": {
+    "ctd": 3.0,
+    "oracle": 3.0,
+    "sia6": 2.8,
+    "split": 2.825
+   }
+  }
+ },
+ "finding": "CSP-2 is a preregistered held-out dose-response replication of CSP-1. At delta 0.15, where discovery is hard, CTD beats the fixed split by +0.738 / +0.756 and SIA-6 by +0.456 / +0.444 (CONFIRMED both salts). At delta 0.25 the split arm is at the 3-effect ceiling and CTD is non-inferior (+0.006 / +0.031). The protocol's value is effect-size dependent: large where discovery is hard, harmless at the ceiling. 16/16 hypotheses, 0 false discoveries.",
+ "lineage": "CSP-1 (protocol generalizes at delta 0.20) -> CSP-2 (dose-response replication: large at 0.15, non-inferior at 0.25)",
+ "limits": [
+  "held-out effect sizes on the same simulated world family (near transfer)",
+  "CTD protocol and SIA-6 estimator imported unchanged; no new estimator",
+  "one host; two fresh salts; no external reviewer"
+ ],
+ "deviations": "D1: verdict string mapped to the primary hypotheses H1-H3; raw report preserved; no data change"
+}

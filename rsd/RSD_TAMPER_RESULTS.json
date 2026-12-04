@@ -1,0 +1,110 @@
+{
+ "schema": "cain42.rsd.tamper.v1",
+ "study": "RSD-1",
+ "cases": [
+  {
+   "case": "rows-pair-value",
+   "expected": "every contrast recomputes",
+   "failed": [
+    "every contrast recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "report-class",
+   "expected": "every contrast recomputes",
+   "failed": [
+    "every contrast recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "report-mde",
+   "expected": "every contrast recomputes",
+   "failed": [
+    "every contrast recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "report-verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "prereg-sesoi",
+   "expected": "preregistration body matches its committed hash",
+   "failed": [
+    "preregistration body matches its committed hash"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "report-prereg-binding",
+   "expected": "report binds the preregistration",
+   "failed": [
+    "report binds the preregistration"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "report-sealed-flag",
+   "expected": "sealed run",
+   "failed": [
+    "sealed run"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "scope-empty",
+   "expected": "scope names the excluded aggregate-only studies",
+   "failed": [
+    "scope names the excluded aggregate-only studies"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "manifest-file-hash",
+   "expected": "file hashes match",
+   "failed": [
+    "manifest signature",
+    "file hashes match"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "drop-file",
+   "expected": "manifest lists exactly the bundle files",
+   "failed": [
+    "manifest lists exactly the bundle files",
+    "merkle root recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "manifest-signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "exit": 1,
+   "ok": true
+  }
+ ],
+ "passed": 11,
+ "total": 11,
+ "all_rejected": true
+}

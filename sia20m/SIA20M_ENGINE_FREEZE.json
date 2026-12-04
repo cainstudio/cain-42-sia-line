@@ -1,0 +1,10 @@
+{
+ "amendment": "D1: reporting-only engine change (sealed=True parameter + prereg binding) after the first freeze; no measurement, mutant, threshold or hypothesis changed; the audit re-ran deterministically from the saved pre-fix source and is identical.",
+ "files": {
+  "cain/sia20m/run.py": "3678db2d22eba569c51c922e506144f56b06a665444773a9a02277a38fa863cc"
+ },
+ "frozen_at": "2026-11-30T20:59:53Z",
+ "prereg_sha256": "4221088cba9f9be064aacc963c89ab3ad8ab6aea483581ae1650901c77df8c5f",
+ "schema": "cain42.sia20m.engine_freeze.v2",
+ "study": "SIA-20M"
+}

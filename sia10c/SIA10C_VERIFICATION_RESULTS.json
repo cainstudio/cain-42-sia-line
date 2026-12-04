@@ -1,0 +1,6 @@
+{
+ "checks": 27,
+ "passed": 27,
+ "failed": [],
+ "verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS"
+}

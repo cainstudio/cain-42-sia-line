@@ -1,0 +1,90 @@
+{
+ "schema": "cain42.sia19v.tamper.v1",
+ "study": "SIA-19V",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "summary and selection recompute",
+   "failed": [
+    "summary and selection recompute"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H4_the_repair_kills_every_harmful_mutant",
+   "failed": [
+    "H4_the_repair_kills_every_harmful_mutant"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cell",
+   "expected": "summary and selection recompute",
+   "failed": [
+    "summary and selection recompute"
+   ],
+   "ok": true
+  },
+  {
+   "case": "summary",
+   "expected": "summary and selection recompute",
+   "failed": [
+    "summary and selection recompute"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "seed commitment",
+   "failed": [
+    "seed commitment"
+   ],
+   "ok": true
+  },
+  {
+   "case": "design",
+   "expected": "design constants",
+   "failed": [
+    "design constants"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 10,
+ "total": 10,
+ "all_rejected": true
+}

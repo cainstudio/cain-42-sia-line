@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia11r.designation.v1",
+ "study": "SIA-11R",
+ "reason": "Real-data transfer study: the SIA-7C control variate applied to ACX per-question CLADDER outcomes (8 configurations x 2040 questions).",
+ "namespace": "cain/sia11r",
+ "artifacts": "artifacts/sia11r",
+ "bundle": "sia11r-real-cladder-2026-11-30",
+ "page": "/sia11r.html",
+ "claim": "C-SIA11R",
+ "recorded_at": "2026-11-30T18:27:11Z"
+}

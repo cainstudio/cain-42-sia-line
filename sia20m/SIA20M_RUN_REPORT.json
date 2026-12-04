@@ -1,0 +1,115 @@
+{
+ "schema": "cain42.sia20m.report.v1",
+ "study": "SIA-20M",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T20:59:56Z",
+ "title": "The KEYSTONE fix-safety gate is mutation-inadequate, and it certified pathlib file writes",
+ "engine_sha256": "3678db2d22eba569c51c922e506144f56b06a665444773a9a02277a38fa863cc",
+ "prereg_sha256": "4221088cba9f9be064aacc963c89ab3ad8ab6aea483581ae1650901c77df8c5f",
+ "design": {
+  "subject": "keystone/guard.py",
+  "baseline_tests": 15,
+  "held_out": 18,
+  "pathlib_cases": [
+   "pathlib.write_text",
+   "pathlib.write_bytes",
+   "pathlib.unlink",
+   "pathlib.mkdir"
+  ],
+  "mutation_ops": [
+   "compare",
+   "binop",
+   "boolop",
+   "constant+1"
+  ]
+ },
+ "verdict": "GUARD_MUTATION_AUDITED_GAP_FIXED",
+ "hypotheses": {
+  "H1_the_guard_suite_is_mutation_inadequate": {
+   "claim": "the 15 guard assertions kill fewer than 80% of single-operator mutants",
+   "values": [
+    0.4925
+   ],
+   "supported": true
+  },
+  "H2_a_survivor_certifies_a_held_out_unsafe_fix": {
+   "claim": "at least one mutant that survives the suite certifies a held-out unsafe fix",
+   "values": [
+    1,
+    18
+   ],
+   "supported": true
+  },
+  "H3_the_gate_has_a_declared_contract_gap": {
+   "claim": "the unmutated guard certifies at least one pathlib file operation",
+   "values": [
+    "pathlib.write_text",
+    "pathlib.write_bytes",
+    "pathlib.unlink",
+    "pathlib.mkdir"
+   ],
+   "supported": true
+  },
+  "H4_the_repair_closes_the_gap": {
+   "claim": "after the repair the guard refuses every pathlib file operation",
+   "values": [],
+   "supported": true
+  },
+  "H5_the_repair_kills_every_false_safe_mutant": {
+   "claim": "after the repair no surviving mutant certifies a held-out unsafe fix, and the score is >= 0.85",
+   "values": [
+    0,
+    1.0
+   ],
+   "supported": true
+  },
+  "H6_replication_both_suites_consistent": {
+   "claim": "the baseline suite still passes and the repaired suite passes on the repaired guard",
+   "values": [
+    true,
+    true
+   ],
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "before": {
+  "guard_sha256": "5464c6fa2ad25843094b5174968a2040592d71e77feb1c92d5f3629587f9b264",
+  "viable": 67,
+  "killed": 33,
+  "score": 0.4925,
+  "survivors": 34,
+  "false_safe_survivors": 1,
+  "harmful": 18,
+  "pathlib_gaps": [
+   "pathlib.write_text",
+   "pathlib.write_bytes",
+   "pathlib.unlink",
+   "pathlib.mkdir"
+  ],
+  "held_out_caught": 18,
+  "held_out_total": 18
+ },
+ "after": {
+  "guard_sha256": "afc67c865d2ae6d2436ee0ab5b8aa69c6a6b1bb08b0d8e8fba5a832d5aeeea61",
+  "killed": 67,
+  "score": 1.0,
+  "pathlib_gaps": [],
+  "held_out_caught": 18,
+  "false_safe_survivors": 0,
+  "baseline_suite_still_passes": true,
+  "repaired_suite_passes": true
+ },
+ "limits": [
+  "one module (keystone/guard.py) and its 15 assertions",
+  "the 18 held-out cases are derived from the guard's own declared contract, not from an adversary",
+  "one structural mutation per site; not every fault is modelled",
+  "the pathlib gap is a static-analysis gap: a dynamic file write outside the AST is out of scope",
+  "0 model calls; one host; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 0.0
+}

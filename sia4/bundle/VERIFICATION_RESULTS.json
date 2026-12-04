@@ -1,0 +1,39 @@
+{
+ "checks": 21,
+ "passed": 21,
+ "failed": [],
+ "verdict": "REGIME_TRANSFER_PARTIAL",
+ "headline": {
+  "best_single": "halving",
+  "by_regime": {
+   "R1": {
+    "fixed": 0.975,
+    "halving": 1.4833333333333334,
+    "meta": 1.4416666666666667
+   },
+   "R2": {
+    "fixed": 0.95,
+    "halving": 1.175,
+    "meta": 1.275
+   },
+   "R3": {
+    "fixed": 1.075,
+    "halving": 1.7833333333333334,
+    "meta": 1.7916666666666667
+   },
+   "R4": {
+    "fixed": 0.8,
+    "halving": 1.0083333333333333,
+    "meta": 1.1166666666666667
+   }
+  },
+  "mean_true": {
+   "fixed": 0.95,
+   "halving": 1.3625,
+   "meta": 1.40625,
+   "oracle": 3.0,
+   "screen": 0.8583333333333333
+  },
+  "oracle_avg": 1.3625
+ }
+}

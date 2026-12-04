@@ -1,0 +1,15 @@
+{
+ "files": {
+  "cain/acx/dataset.py": "9370f606081950bbd154f876f80956021dc517b7b09575f10e0174e9683719d5",
+  "cain/acx/normalizer.py": "b7b24a376267067d7a4c6229c4cf5f04fbeb4e9ae45d48693883fca978cc4686",
+  "cain/cain2027/e161/causal_dag_v3.py": "b8d5a74c5eb49890f11ab1cdee65ec31ade95c671922dc35282b7e742e05c07d",
+  "cain/sia7/design.py": "2fcb901119f649f0e85b4567c3cfebbbd54c253dff3459a509ed71f183250a57",
+  "cain/sia7/run.py": "8262916b8bf28536be27fc28112b3008aa97d1b2073ae3f19fdb608fc2e2ead5",
+  "data/frontier_benchmarks/cladder-v1-meta-models.json": "f288ed9046a1ef5e39c0dbf6b971b8a3a485887130b7831dc5da4fe2af5d64b5",
+  "data/frontier_benchmarks/cladder-v1-questions.json": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40"
+ },
+ "frozen_at": "2026-11-30T15:46:34Z",
+ "prereg_sha256": "d22bf1a397c428fedd3c9700e3a18d310176693b78d297ba7e4ea35e1f68d952",
+ "schema": "cain42.sia7.engine_freeze.v1",
+ "study": "SIA-7"
+}

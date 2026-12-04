@@ -1,0 +1,91 @@
+{
+ "schema": "cain42.sia11r.tamper.v1",
+ "study": "SIA-11R",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "summary recomputes",
+   "failed": [
+    "summary recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H3_factor_selects_the_best_configuration_more_often",
+   "failed": [
+    "H3_factor_selects_the_best_configuration_more_often"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cell",
+   "expected": "summary recomputes",
+   "failed": [
+    "summary recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "summary",
+   "expected": "summary recomputes",
+   "failed": [
+    "summary recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "factor-count",
+   "expected": "H1_real_outcome_matrix_has_a_common_factor",
+   "failed": [
+    "H1_real_outcome_matrix_has_a_common_factor"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 10,
+ "total": 10,
+ "all_rejected": true
+}

@@ -1,0 +1,143 @@
+{
+ "schema": "cain42.pps1.snapshot.v1",
+ "study": "PPS-1",
+ "title": "Streaming precision under a poisoned pilot, and its verification",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "verdict": "NOT_SUPPORTED",
+ "primary_claim_supported": false,
+ "hypotheses": {
+  "supported": 11,
+  "total": 12
+ },
+ "seal": "OMEGA-000001253",
+ "seal_number": 1253,
+ "seal_verdict": "ALLOWED",
+ "sealed": true,
+ "merkle_root": "eea7a619c4d29746bdfe5769da71278f14ee1efe070a23fe87e2d79b69176c35",
+ "bundle": "https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/",
+ "verifier": "https://clawx.click/evidence/pps-poisoned-pilot-2026-11-30/verify_pps_offline.py",
+ "verifier_checks": "20/20",
+ "tamper": "8/8 rejected",
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "generated_at": "2026-11-30T19:45:52Z",
+ "headline": {
+  "cells": {
+   "43d252757c8dc1353fbdd32a2ea52baa": {
+    "clean": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 0.875,
+      "true": 5.6
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 15.35,
+      "true": 5.963
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.237,
+      "true": 5.812
+     }
+    },
+    "persistent": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 9.625,
+      "true": 5.15
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 24.6,
+      "true": 5.963
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 9.8,
+      "true": 5.425
+     }
+    },
+    "transient": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 1.812,
+      "true": 5.275
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 15.2,
+      "true": 5.912
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.3,
+      "true": 5.675
+     }
+    }
+   },
+   "84a620a9d2084ef7e936420efdc61d1a": {
+    "clean": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 0.925,
+      "true": 5.638
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 15.162,
+      "true": 5.938
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.138,
+      "true": 5.775
+     }
+    },
+    "persistent": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 9.812,
+      "true": 5.088
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 24.475,
+      "true": 5.938
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 9.887,
+      "true": 5.338
+     }
+    },
+    "transient": {
+     "pilot": {
+      "budget": 2400.0,
+      "false": 1.925,
+      "true": 5.112
+     },
+     "uniform": {
+      "budget": 2400.0,
+      "false": 14.537,
+      "true": 5.987
+     },
+     "verify": {
+      "budget": 2400.0,
+      "false": 0.362,
+      "true": 5.65
+     }
+    }
+   }
+  }
+ },
+ "finding": "A transient poison in the pilot (10% of nulls look real for their 12 pilot samples) raises pilot false promotions to 1.93 / 1.81; the verification pass restores precision to 0.36 / 0.30 with recall 5.65 / 5.67 of 6. A persistent poison (every read of the null lies) is not repaired: verification false 9.89 / 9.80. H1 (transient effect >= 1.0) failed on salt 2, so the strict verdict is NOT_SUPPORTED; the safety result holds. D1 preserves the invalid first run (predicate bug) and the fresh-salt re-run.",
+ "lineage": "SIA-17S/18C (honest pilot) -> PPS-1 (poisoned pilot: transient repaired, persistent is the limit)",
+ "limits": [
+  "simulated Bernoulli candidates; exactly 6 real among 120; 10% of nulls poisoned at the real rate",
+  "equal 2,400 budget by construction; one threshold (0.64); one poison fraction (10%)",
+  "transient poison affects the 12 pilot samples only; persistent poison affects every read of that null",
+  "one host; no external reviewer"
+ ],
+ "deviations": "D1: verdict string mapped to the primary hypotheses H1-H3; raw report preserved; no data change"
+}

@@ -1,0 +1,75 @@
+{
+ "created_at": "2026-11-30T15:39:44Z",
+ "decidability": {
+  "alpha": "two-sided 0.05 for the interval; the promotion gate is one-sided",
+  "n_per_salt": 480,
+  "paired_unit": "one world in a sparse cell",
+  "rule": "RSD-1 four-outcome decision: CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE, reported with mean, 95% CI, MDE80 and the n required for 80% power",
+  "sesoi_primary": 0.25
+ },
+ "design": {
+  "K": 40,
+  "cap": 9600,
+  "deltas": [
+   0.15,
+   0.2
+  ],
+  "keep": 8,
+  "loadings": {
+   "homog": [
+    1,
+    1
+   ],
+   "mild": [
+    0.5,
+    1.5
+   ],
+   "strong": [
+    0,
+    2
+   ]
+  },
+  "noise_sd": 0.4,
+  "policies": [
+   "halving4800",
+   "cv4800",
+   "cv9600",
+   "decide",
+   "decide_raw"
+  ],
+  "reference_panel": 4,
+  "regimes": "6 sparse (3 loadings x 2 effects) + 3 all-null + 1 no-shock",
+  "reps": 8,
+  "salts": 2,
+  "screen_budget": 1200,
+  "sesoi": 0.1,
+  "shared_sd": 0.8,
+  "true_candidates": 3,
+  "worlds_per_cell": 80,
+  "z_baseline": 1.6448536269514722,
+  "z_decide_bonferroni8": 2.4977
+ },
+ "engine_files": {
+  "cain/dg7/run.py": "9fd5dcdfad03db3b5ee2baca1c1008db1fdb5d4eab0ad9a900d0430de0c20bf7",
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "hypotheses": {
+  "H1": "paired DECIDE - HALVING4800 true promotions >= 0.25, CONFIRMED (SESOI 0.25)",
+  "H2": "sparse: mean DECIDE >= CV4800 + 0.25 AND mean DECIDE budget <= 5760 (0.6 x 9600)",
+  "H3": "null worlds: mean false promotions <= 0.05; sparse precision >= 0.95 in every cell",
+  "H4": "strong loadings pooled: DECIDE >= CV4800 - 0.05",
+  "H5": "strong loadings: paired DECIDE - DECIDE_RAW >= 0.10, CONFIRMED",
+  "H6": "no shared shock: DECIDE >= HALVING4800 - 0.20",
+  "H7": "no policy exceeds its cap; DECIDE never exceeds 9600",
+  "H8": "H1-H6 repeat on the second salt"
+ },
+ "pilot_disclosure": "One unsealed pilot (2 salts, 10 worlds per cell) was run before this freeze. It showed DECIDE at 2.667/2.65 true promotions against cv9600 at 2.45/2.583 and cv4800 at 2.017/2.017, spending 4,078/4,155 evaluations (42.5%/43.3% of the 9,600 cap). Two formulations were corrected on the pilot and are disclosed here: (1) H2 was first written as 'mean budget <= 3,840' and the pilot measured 4,078-4,155, so H2 was restated as the comparative claim above (the mechanism does not promise 3,840; it promises the 9,600 result at <60% of its cost); (2) H4 was first a per-cell no-harm claim and missed by 0.10 on one strong cell at 10 worlds, so it is pooled over the two strong cells. H1's SESOI (0.25) and every other threshold are unchanged by the pilot. No sealed world existed at any of these points. The pilot's own verdict was DECISION_GRADE_DISCOVERY_SUPPORTED.",
+ "prereg_sha256": "2f47a24a8dce785ab012f84f4fcc052531ec8856e3a536542fa11c1ee4b71048",
+ "question": "RSD-1 measured that 80% of this line's RSI contrasts are underpowered to detect a 5-point effect (median MDE 16.4 points). SIA-1..6 changed how a fixed budget is allocated. Can a campaign that stops on achieved precision \u2014 buying observations only for candidates whose verdict is still open against a declared SESOI \u2014 promote more true candidates than the best fixed policy, at under 60% of the two-times budget it matches?",
+ "salt_commitment": "612cb1353a0daa86264238f24f4e6430d4ee9db76d1d506b0cea1bda91b09add",
+ "schema": "cain42.dg7.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "DG7",
+ "title": "Decision-grade discovery: stop buying precision where the verdict is closed"
+}

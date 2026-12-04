@@ -1,0 +1,92 @@
+{
+ "schema": "cain42.sia.tamper.v1",
+ "study": "SIA-1",
+ "cases": [
+  {
+   "case": "row-selected",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "row-heldout",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "hypothesis-flag",
+   "expected": "H1_sia_beats_fixed_at_010 recomputes",
+   "failed": [
+    "H1_sia_beats_fixed_at_010 recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "frontier",
+   "expected": "frontiers recompute",
+   "failed": [
+    "frontiers recompute"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "prereg-sesoi",
+   "expected": "preregistration body matches its committed hash",
+   "failed": [
+    "preregistration body matches its committed hash"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes match",
+   "failed": [
+    "manifest signature",
+    "file hashes match"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "drop-file",
+   "expected": "manifest lists exactly the bundle files",
+   "failed": [
+    "manifest lists exactly the bundle files",
+    "merkle root recomputes"
+   ],
+   "exit": 1,
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "exit": 1,
+   "ok": true
+  }
+ ],
+ "passed": 9,
+ "total": 9,
+ "all_rejected": true
+}

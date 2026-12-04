@@ -1,0 +1,100 @@
+{
+ "created_at": "2026-11-30T17:34:45Z",
+ "decidability": {
+  "n_per_salt": 160,
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE",
+  "sesoi": 0.15,
+  "unit": "one world in a contrast regime"
+ },
+ "design": {
+  "K": 40,
+  "cap": 4800,
+  "deltas": [
+   0.15,
+   0.25
+  ],
+  "policies": [
+   "sia6",
+   "split",
+   "ctd",
+   "oracle"
+  ],
+  "protocol": "CTD's select/confirm and SIA-6's estimator imported unchanged; only the nuisance changes",
+  "regimes": 10,
+  "salts": 2,
+  "sesoi": 0.1,
+  "sparsities": [
+   40,
+   20,
+   5,
+   3
+  ],
+  "worlds": 40
+ },
+ "engine_files": {
+  "cain/csp/run.py": "b5a1d9df314a2af66b6a2c8ce637f4523cffadcf66cd71e9fbecd41a9f96b203",
+  "cain/csp2/run.py": "62d10754856138843cb26a7e17fa2e54bb52aff2dc9877db2a249a7f640c3e12",
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "hypotheses": {
+  "H1": "delta 0.15 contrast: ctd - split >= 0.15 (CONFIRMED)",
+  "H2": "delta 0.25 contrast: ctd >= split - 0.05 (no harm at the ceiling)",
+  "H3": "delta 0.15 contrast: ctd - sia6 >= 0.15 (CONFIRMED)",
+  "H4": "delta 0.25 contrast: ctd >= sia6 - 0.05",
+  "H5": "the ctd-split gain at 0.15 is >= the gain at 0.25 - 0.05",
+  "H6": "common-mode: ctd >= split - 0.05",
+  "H7": "null worlds: ctd mean false <= 0.05",
+  "H8": "no non-oracle arm exceeds the cap",
+  "H9": "H1-H6 repeat on salt 2"
+ },
+ "pilot": {
+  "note": "two non-sealed pilot salts, 6 worlds/cell; thresholds fixed after it",
+  "paired": {
+   "pilot-csp2-alpha": {
+    "d0.15_ctd_vs_sia6": [
+     "CONFIRMED",
+     0.5
+    ],
+    "d0.15_ctd_vs_split": [
+     "CONFIRMED",
+     0.625
+    ],
+    "d0.25_ctd_vs_sia6": [
+     "UNDERPOWERED",
+     0.208
+    ],
+    "d0.25_ctd_vs_split": [
+     "INFORMATIVE_NULL",
+     0.0
+    ]
+   },
+   "pilot-csp2-beta": {
+    "d0.15_ctd_vs_sia6": [
+     "CONFIRMED",
+     0.625
+    ],
+    "d0.15_ctd_vs_split": [
+     "CONFIRMED",
+     1.042
+    ],
+    "d0.25_ctd_vs_sia6": [
+     "INFORMATIVE_NULL",
+     0.042
+    ],
+    "d0.25_ctd_vs_split": [
+     "INFORMATIVE_NULL",
+     0.042
+    ]
+   }
+  },
+  "verdict": "PROTOCOL_GAIN_REPLICATES"
+ },
+ "prereg_sha256": "2c5c1d7a533bc465a15a5081e27876424ba44d0ea3b5a0b7401c4b4e92e034b5",
+ "question": "At other effect sizes (delta 0.15 and 0.25) with fresh salts, does CTD's protocol still beat the fixed split and SIA-6 where discovery is hard, and avoid harm where the split arm is at the ceiling? CTD repaired SIA-7F's protocol ceiling under a single-factor loading nuisance. SIA-8C showed that a contrast nuisance (+-1 on a subset) is invisible to every mean-based control. Does CTD's protocol gain survive a contrast nuisance, or is it estimator-specific?",
+ "salt_commitment": "e6cd561665731122ea6901eb08ad4d4f16d86407f4818b8b3a572239dea83f70",
+ "schema": "cain42.csp2.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CSP-2",
+ "title": "Held-out dose-response replication of the confirm-to-decide protocol"
+}

@@ -1,0 +1,73 @@
+{
+ "created_at": "2026-11-30T15:46:34Z",
+ "decidability": {
+  "mde_reported": "2.801585 * SE for every estimator and every n",
+  "paired_unit": "one world (Part A) / one question (Part B)",
+  "required_n_reported": "n * (MDE / SESOI)^2 at n=500 (Part B)",
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE per contrast; a study passes only if every hypothesis holds",
+  "sesoi": 0.03
+ },
+ "design": {
+  "alpha_one_sided": 0.025,
+  "part_a": "planted meta-effect d = delta + g*z + noise; z ~ N(0,1) observed before the policies run; mu_z=0 known by design; estimators plain paired mean, ANCOVA on z, post-stratification on the known N(0,1) terciles; 400 repetitions per cell; n in {128, 256}",
+  "part_b": "official CLADDER v1, 10,560 questions, combo_a surface family; per-question effect of the ACX capability (FULL minus BASE); free covariate = the control arm's own outcome (base correctness); post-stratified estimate uses the population stratum weights; 400 subsamples at n in {200,500,1000}",
+  "power": 0.8,
+  "scenarios": {
+   "hetero": [
+    0.03,
+    0.15
+   ],
+   "homog": [
+    0.03,
+    0.0
+   ],
+   "null_hetero": [
+    0.0,
+    0.15
+   ],
+   "null_homog": [
+    0.0,
+    0.0
+   ]
+  },
+  "sesoi": 0.03,
+  "sesoi_rsd": 0.05
+ },
+ "disclosure": {
+  "pilot": "an unsealed pilot on two non-sealed salts: Part A passed its thresholds; on real CLADDER, question rung explained only 0.039 of the effect variance and query type 0.066, while the control arm's own outcome explained 0.671. The primary real covariate was therefore changed from rung to the control outcome BEFORE this freeze, and Part B thresholds were fixed after the pilot. Rung and query-type effects are reported in the sealed record as descriptive, not gated.",
+  "pilot_hypotheses": "14/14",
+  "pilot_verdict": "COVARIATE_ADJUSTED_META_DISCOVERY_SUPPORTED"
+ },
+ "engine_files": {
+  "cain/acx/dataset.py": "9370f606081950bbd154f876f80956021dc517b7b09575f10e0174e9683719d5",
+  "cain/acx/normalizer.py": "b7b24a376267067d7a4c6229c4cf5f04fbeb4e9ae45d48693883fca978cc4686",
+  "cain/cain2027/e161/causal_dag_v3.py": "b8d5a74c5eb49890f11ab1cdee65ec31ade95c671922dc35282b7e742e05c07d",
+  "cain/sia7/design.py": "2fcb901119f649f0e85b4567c3cfebbbd54c253dff3459a509ed71f183250a57",
+  "cain/sia7/run.py": "8262916b8bf28536be27fc28112b3008aa97d1b2073ae3f19fdb608fc2e2ead5",
+  "data/frontier_benchmarks/cladder-v1-meta-models.json": "f288ed9046a1ef5e39c0dbf6b971b8a3a485887130b7831dc5da4fe2af5d64b5",
+  "data/frontier_benchmarks/cladder-v1-questions.json": "59ecdc5ac2a6b4583b798b1aaf7bab3744316762769325adea69317ac1b4ae40"
+ },
+ "hypotheses": {
+  "H10_real_strat_se_cut_at_500": "real CLADDER, n=500: stratified SE <= 0.75 * plain SE",
+  "H11_real_required_n_cut": "real CLADDER, n=500: required n at a 3-point MDE <= 0.60 * plain",
+  "H12_average_hides_a_conditional_regression": "real CLADDER: effect | base correct < 0 < overall effect",
+  "H13_conditional_sign_stable_across_story_splits": "the sign structure holds in both story halves",
+  "H14_real_strat_agrees_with_full_data": "at n=1000 the stratified estimate is within 2 SE of the full mean",
+  "H1_ancova_power_gain_hetero": "hetero, 256 worlds, salt 1: power(ANCOVA) - power(plain) >= 0.20",
+  "H2_ancova_mde_cut_hetero": "hetero, 256, salt 1: MDE(ANCOVA) <= 0.75 * MDE(plain)",
+  "H3_no_harm_homog": "homog, 256, salt 1: MDE(ANCOVA) <= 1.10 * MDE(plain)",
+  "H4_null_typeI_controlled": "null scenarios, 256, salt 1: type-I(ANCOVA) <= 0.05",
+  "H5_strat_not_worse_than_plain": "hetero, 256, salt 1: power(strat) >= power(plain)",
+  "H6_replicated_on_salt2": "H1-H4 hold on salt 2",
+  "H7_uncorrelated_covariate_is_unbiased": "hetero, 256, salt 1: |bias(ANCOVA)| <= 0.005",
+  "H8_averaging_hides_a_real_effect_at_128": "hetero, 128, salt 1: MDE(plain) > 0.05 and MDE(ANCOVA) <= 0.05",
+  "H9_baseline_explains_real_effect_variance": "real CLADDER: eta^2 of base correctness on the effect >= 0.20"
+ },
+ "prereg_sha256": "d22bf1a397c428fedd3c9700e3a18d310176693b78d297ba7e4ea35e1f68d952",
+ "question": "Every second-order RSI test in this record compared research policies by an unconditional average over worlds and returned parity or a null. RSD-1 showed the binding constraint is decision quality. Does a covariate that is free - observed before a campaign, or already measured by the control arm - make a small (3-point) meta-effect decidable at a fixed number of worlds, and does the same adjustment buy real efficiency on a real benchmark?",
+ "salt_commitment": "8d2501816e7ae3db512359040045c60aa8c3c76bba0876f2b7a275d91b9af37e",
+ "schema": "cain42.sia7.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-7",
+ "title": "Covariate-adjusted meta-discovery: does a free covariate make a small meta-effect decidable?"
+}

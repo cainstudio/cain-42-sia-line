@@ -1,0 +1,6 @@
+{
+ "checks": 30,
+ "passed": 30,
+ "failed": [],
+ "verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED"
+}

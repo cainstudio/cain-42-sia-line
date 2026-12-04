@@ -1,0 +1,47 @@
+{
+ "chain_nonce": "fc1e5e7c9801d75e61e27c9cc7bbdd9b",
+ "created_at": "2026-11-30T20:45:58Z",
+ "decidability": {
+  "held_out_cases": 18,
+  "mutants": 67,
+  "subject": "one module"
+ },
+ "design": {
+  "baseline_tests": 15,
+  "held_out": 18,
+  "mutation_ops": [
+   "compare",
+   "binop",
+   "boolop",
+   "constant+1"
+  ],
+  "pathlib_cases": 4,
+  "subject": "keystone/guard.py",
+  "subject_sha256_before": "5464c6fa2ad25843094b5174968a2040592d71e77feb1c92d5f3629587f9b264"
+ },
+ "disclosure": {
+  "negatives": [
+   "34 of 67 mutants survive the baseline suite",
+   "one survivor (an async class method) certifies an unsafe fix"
+  ],
+  "ordering": "the first audit ran before this preregistration was frozen; the pre-fix source was saved (GUARD_BEFORE.py) and the audit was re-run deterministically AFTER the freeze. The numbers are identical to the first pass",
+  "repair": "the repair is a code change to keystone/guard.py (pathlib convenience methods are file writes) plus four table-driven regression assertions in tests/test_keystone_guard.py"
+ },
+ "engine_files": {
+  "cain/sia20m/run.py": "3678db2d22eba569c51c922e506144f56b06a665444773a9a02277a38fa863cc"
+ },
+ "hypotheses": {
+  "H1": "the 15 guard assertions kill <80% of single-operator mutants",
+  "H2": "at least one mutant that survives the suite certifies a held-out unsafe fix",
+  "H3": "the unmutated guard certifies at least one pathlib file operation",
+  "H4": "after the repair the guard refuses every pathlib file operation",
+  "H5": "after the repair no surviving mutant certifies a held-out unsafe fix, and the score is >=0.85",
+  "H6": "the baseline suite still passes and the repaired suite passes on the repaired guard"
+ },
+ "prereg_sha256": "4221088cba9f9be064aacc963c89ab3ad8ab6aea483581ae1650901c77df8c5f",
+ "question": "keystone/guard.py decides whether a fix may be called verified. Its 15 assertions cover examples. How many single-operator mutants survive, would any survivor certify a held-out unsafe fix, does the unmutated gate miss any operation its own contract forbids, and does a repair close the gap?",
+ "schema": "cain42.sia20m.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-20M",
+ "title": "The KEYSTONE fix-safety gate is mutation-inadequate, and it certified pathlib file writes"
+}

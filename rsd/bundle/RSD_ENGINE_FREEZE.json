@@ -1,0 +1,12 @@
+{
+ "files": {
+  "cain/decidability/run.py": "0b51a5713e0e1414694140c32756b73dffb2b3af1c1f55f6dafa17df669b3df9",
+  "cain/decidability/scope.py": "b8773b347bd079220f628718b8f3502f4ab57a7f874c6abc5f7040d475e5ca2a",
+  "cain/decidability/stats.py": "81cc51ecb4392b407a689a09e7b3453009d9e505830cebb5bb3446110c4c45a5"
+ },
+ "frozen_at": "2026-11-30T07:48:57Z",
+ "note": "python3 -m cain.decidability.run --sealed refuses if any engine hash or the prereg body changed",
+ "prereg_sha256": "223b598f6ff3460a106c95b4e57fde77a5987c1b284ba256e99600ec79db5141",
+ "schema": "cain42.rsd.engine_freeze.v1",
+ "study": "RSD-1"
+}

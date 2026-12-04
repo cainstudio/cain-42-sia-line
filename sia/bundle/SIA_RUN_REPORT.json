@@ -1,0 +1,506 @@
+{
+ "aggregates": {
+  "sia-salt-a|0.00|fixed": {
+   "false_promotion": 0.0375,
+   "heldout_all": 0.016666666666666666,
+   "heldout_selected": 0.4444444444444444,
+   "mean_n": 960.0,
+   "mean_regret": 0.0,
+   "n": 240,
+   "power": 0.0,
+   "precision": 0.0,
+   "selected": 9,
+   "undecided": 0.9625
+  },
+  "sia-salt-a|0.00|halving": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.004166666666666667,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.0,
+   "n": 240,
+   "power": 0.0,
+   "precision": 0.0,
+   "selected": 1,
+   "undecided": 0.9958333333333333
+  },
+  "sia-salt-a|0.00|sia": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.0,
+   "heldout_selected": 0.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.0,
+   "n": 240,
+   "power": 0.0,
+   "precision": 0.0,
+   "selected": 0,
+   "undecided": 1.0
+  },
+  "sia-salt-a|0.05|fixed": {
+   "false_promotion": 0.041666666666666664,
+   "heldout_all": 0.07916666666666666,
+   "heldout_selected": 0.7307692307692307,
+   "mean_n": 960.0,
+   "mean_regret": 0.04666666666666667,
+   "n": 240,
+   "power": 0.06666666666666667,
+   "precision": 0.6153846153846154,
+   "selected": 26,
+   "undecided": 0.8916666666666667
+  },
+  "sia-salt-a|0.05|halving": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.05,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.0475,
+   "n": 240,
+   "power": 0.05,
+   "precision": 1.0,
+   "selected": 12,
+   "undecided": 0.95
+  },
+  "sia-salt-a|0.05|sia": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.020833333333333332,
+   "heldout_selected": 0.8333333333333334,
+   "mean_n": 960.0,
+   "mean_regret": 0.04895833333333333,
+   "n": 240,
+   "power": 0.020833333333333332,
+   "precision": 0.8333333333333334,
+   "selected": 6,
+   "undecided": 0.975
+  },
+  "sia-salt-a|0.10|fixed": {
+   "false_promotion": 0.04583333333333333,
+   "heldout_all": 0.25833333333333336,
+   "heldout_selected": 0.8985507246376812,
+   "mean_n": 960.0,
+   "mean_regret": 0.07583333333333334,
+   "n": 240,
+   "power": 0.24166666666666667,
+   "precision": 0.8405797101449275,
+   "selected": 69,
+   "undecided": 0.7125
+  },
+  "sia-salt-a|0.10|halving": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.35833333333333334,
+   "heldout_selected": 0.9885057471264368,
+   "mean_n": 960.0,
+   "mean_regret": 0.06375,
+   "n": 240,
+   "power": 0.3625,
+   "precision": 1.0,
+   "selected": 87,
+   "undecided": 0.6375
+  },
+  "sia-salt-a|0.10|sia": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.4,
+   "heldout_selected": 0.9795918367346939,
+   "mean_n": 960.0,
+   "mean_regret": 0.05916666666666667,
+   "n": 240,
+   "power": 0.4083333333333333,
+   "precision": 1.0,
+   "selected": 98,
+   "undecided": 0.5916666666666667
+  },
+  "sia-salt-a|0.15|fixed": {
+   "false_promotion": 0.020833333333333332,
+   "heldout_all": 0.5291666666666667,
+   "heldout_selected": 0.9844961240310077,
+   "mean_n": 960.0,
+   "mean_regret": 0.0725,
+   "n": 240,
+   "power": 0.5166666666666667,
+   "precision": 0.9612403100775194,
+   "selected": 129,
+   "undecided": 0.4625
+  },
+  "sia-salt-a|0.15|halving": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.775,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.034375,
+   "n": 240,
+   "power": 0.7708333333333334,
+   "precision": 0.9946236559139785,
+   "selected": 186,
+   "undecided": 0.225
+  },
+  "sia-salt-a|0.15|sia": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.7833333333333333,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.033124999999999995,
+   "n": 240,
+   "power": 0.7791666666666667,
+   "precision": 0.9946808510638298,
+   "selected": 188,
+   "undecided": 0.21666666666666667
+  },
+  "sia-salt-a|0.20|fixed": {
+   "false_promotion": 0.008333333333333333,
+   "heldout_all": 0.8458333333333333,
+   "heldout_selected": 0.9950980392156863,
+   "mean_n": 960.0,
+   "mean_regret": 0.03166666666666667,
+   "n": 240,
+   "power": 0.8416666666666667,
+   "precision": 0.9901960784313726,
+   "selected": 204,
+   "undecided": 0.15
+  },
+  "sia-salt-a|0.20|halving": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.9875,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.0025000000000000005,
+   "n": 240,
+   "power": 0.9875,
+   "precision": 1.0,
+   "selected": 237,
+   "undecided": 0.0125
+  },
+  "sia-salt-a|0.20|sia": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.8916666666666667,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.021666666666666667,
+   "n": 240,
+   "power": 0.8916666666666667,
+   "precision": 1.0,
+   "selected": 214,
+   "undecided": 0.10833333333333334
+  },
+  "sia-salt-b|0.00|fixed": {
+   "false_promotion": 0.058333333333333334,
+   "heldout_all": 0.029166666666666667,
+   "heldout_selected": 0.5,
+   "mean_n": 960.0,
+   "mean_regret": 0.0,
+   "n": 240,
+   "power": 0.0,
+   "precision": 0.0,
+   "selected": 14,
+   "undecided": 0.9416666666666667
+  },
+  "sia-salt-b|0.00|halving": {
+   "false_promotion": 0.016666666666666666,
+   "heldout_all": 0.0125,
+   "heldout_selected": 0.75,
+   "mean_n": 960.0,
+   "mean_regret": 0.0,
+   "n": 240,
+   "power": 0.0,
+   "precision": 0.0,
+   "selected": 4,
+   "undecided": 0.9833333333333333
+  },
+  "sia-salt-b|0.00|sia": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.004166666666666667,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.0,
+   "n": 240,
+   "power": 0.0,
+   "precision": 0.0,
+   "selected": 1,
+   "undecided": 0.9958333333333333
+  },
+  "sia-salt-b|0.05|fixed": {
+   "false_promotion": 0.041666666666666664,
+   "heldout_all": 0.05,
+   "heldout_selected": 0.8,
+   "mean_n": 960.0,
+   "mean_regret": 0.04895833333333333,
+   "n": 240,
+   "power": 0.020833333333333332,
+   "precision": 0.3333333333333333,
+   "selected": 15,
+   "undecided": 0.9375
+  },
+  "sia-salt-b|0.05|halving": {
+   "false_promotion": 0.0125,
+   "heldout_all": 0.016666666666666666,
+   "heldout_selected": 0.6666666666666666,
+   "mean_n": 960.0,
+   "mean_regret": 0.04937500000000001,
+   "n": 240,
+   "power": 0.0125,
+   "precision": 0.5,
+   "selected": 6,
+   "undecided": 0.975
+  },
+  "sia-salt-b|0.05|sia": {
+   "false_promotion": 0.016666666666666666,
+   "heldout_all": 0.0375,
+   "heldout_selected": 0.75,
+   "mean_n": 960.0,
+   "mean_regret": 0.04833333333333334,
+   "n": 240,
+   "power": 0.03333333333333333,
+   "precision": 0.6666666666666666,
+   "selected": 12,
+   "undecided": 0.95
+  },
+  "sia-salt-b|0.10|fixed": {
+   "false_promotion": 0.06666666666666667,
+   "heldout_all": 0.25833333333333336,
+   "heldout_selected": 0.8985507246376812,
+   "mean_n": 960.0,
+   "mean_regret": 0.07791666666666666,
+   "n": 240,
+   "power": 0.22083333333333333,
+   "precision": 0.7681159420289855,
+   "selected": 69,
+   "undecided": 0.7125
+  },
+  "sia-salt-b|0.10|halving": {
+   "false_promotion": 0.0125,
+   "heldout_all": 0.37916666666666665,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.06333333333333334,
+   "n": 240,
+   "power": 0.36666666666666664,
+   "precision": 0.967032967032967,
+   "selected": 91,
+   "undecided": 0.6208333333333333
+  },
+  "sia-salt-b|0.10|sia": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.37916666666666665,
+   "heldout_selected": 0.978494623655914,
+   "mean_n": 960.0,
+   "mean_regret": 0.06166666666666667,
+   "n": 240,
+   "power": 0.38333333333333336,
+   "precision": 0.989247311827957,
+   "selected": 93,
+   "undecided": 0.6125
+  },
+  "sia-salt-b|0.15|fixed": {
+   "false_promotion": 0.05416666666666667,
+   "heldout_all": 0.5208333333333334,
+   "heldout_selected": 0.9541984732824428,
+   "mean_n": 960.0,
+   "mean_regret": 0.07625,
+   "n": 240,
+   "power": 0.49166666666666664,
+   "precision": 0.9007633587786259,
+   "selected": 131,
+   "undecided": 0.45416666666666666
+  },
+  "sia-salt-b|0.15|halving": {
+   "false_promotion": 0.004166666666666667,
+   "heldout_all": 0.7791666666666667,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.033749999999999995,
+   "n": 240,
+   "power": 0.775,
+   "precision": 0.9946524064171123,
+   "selected": 187,
+   "undecided": 0.22083333333333333
+  },
+  "sia-salt-b|0.15|sia": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.775,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.033749999999999995,
+   "n": 240,
+   "power": 0.775,
+   "precision": 1.0,
+   "selected": 186,
+   "undecided": 0.225
+  },
+  "sia-salt-b|0.20|fixed": {
+   "false_promotion": 0.0125,
+   "heldout_all": 0.7833333333333333,
+   "heldout_selected": 0.9894736842105263,
+   "mean_n": 960.0,
+   "mean_regret": 0.044166666666666674,
+   "n": 240,
+   "power": 0.7791666666666667,
+   "precision": 0.9842105263157894,
+   "selected": 190,
+   "undecided": 0.20833333333333334
+  },
+  "sia-salt-b|0.20|halving": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.975,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.005000000000000001,
+   "n": 240,
+   "power": 0.975,
+   "precision": 1.0,
+   "selected": 234,
+   "undecided": 0.025
+  },
+  "sia-salt-b|0.20|sia": {
+   "false_promotion": 0.0,
+   "heldout_all": 0.8875,
+   "heldout_selected": 1.0,
+   "mean_n": 960.0,
+   "mean_regret": 0.022500000000000003,
+   "n": 240,
+   "power": 0.8875,
+   "precision": 1.0,
+   "selected": 213,
+   "undecided": 0.1125
+  }
+ },
+ "design": {
+  "B": 960,
+  "K": 8,
+  "alpha": 0.05,
+  "common_random_numbers": true,
+  "deltas": [
+   0.0,
+   0.05,
+   0.1,
+   0.15,
+   0.2
+  ],
+  "heldout": 200,
+  "noise_sd": 0.4,
+  "power_target": 0.8,
+  "salts": [
+   "sia-salt-a",
+   "sia-salt-b"
+  ],
+  "sesoi": 0.05,
+  "shared_sd": 0.5,
+  "worlds_per_salt": 240
+ },
+ "engine_sha256": {
+  "cain/sia/policies.py": "3ca468945973aa4b02ff14bde6d0755e75e105c9da1cb027a30ec71875670cc2",
+  "cain/sia/run.py": "76dcdce0f2a8b1aaf018d1a9f723bd9b494a3676cbee1e0aeea50686bf7c0a8a"
+ },
+ "external_review": "NOT_OBTAINED",
+ "frontiers": {
+  "fixed": 0.1936,
+  "halving": 0.1567,
+  "sia": 0.1593
+ },
+ "generated_at": "2026-11-30T08:52:01Z",
+ "headline": {
+  "false_promotion_all_null": {
+   "fixed": 0.0375,
+   "sia": 0.0
+  },
+  "frontier_80": {
+   "fixed": 0.1936,
+   "halving": 0.1567,
+   "sia": 0.1593
+  },
+  "heldout_sia_010": 0.9795918367346939,
+  "power_at_0.10": {
+   "fixed": 0.24166666666666667,
+   "halving": 0.3625,
+   "sia": 0.4083333333333333
+  },
+  "power_at_0.20": {
+   "fixed": 0.8416666666666667,
+   "halving": 0.9875,
+   "sia": 0.8916666666666667
+  },
+  "precision_at_0.10": {
+   "fixed": 0.8405797101449275,
+   "halving": 1.0,
+   "sia": 1.0
+  },
+  "undecided_at_0.10": {
+   "fixed": 0.7125,
+   "halving": 0.6375,
+   "sia": 0.5916666666666667
+  }
+ },
+ "hypotheses": {
+  "H1_sia_beats_fixed_at_010": {
+   "claim": "at delta=0.10 and equal B, SIA power exceeds fixed-with-materiality by >=0.10",
+   "supported": true,
+   "values": [
+    0.4083333333333333,
+    0.24166666666666667
+   ]
+  },
+  "H2_calibrated_false_promotion": {
+   "claim": "SIA and fixed-with-materiality promote a null in <=5% of all-null worlds",
+   "supported": true,
+   "values": {
+    "fixed": 0.0375,
+    "sia": 0.0
+   }
+  },
+  "H3_frontier_shift": {
+   "claim": "SIA's 80%-power frontier is at least 0.03 below fixed-with-materiality's",
+   "frontiers": {
+    "fixed": 0.1936,
+    "halving": 0.1567,
+    "sia": 0.1593
+   },
+   "supported": true
+  },
+  "H4_no_single_dominator": {
+   "at_010": {
+    "halving": 0.3625,
+    "sia": 0.4083333333333333
+   },
+   "at_020": {
+    "halving": 0.9875,
+    "sia": 0.8916666666666667
+   },
+   "claim": "SIA leads at delta=0.10 while halving leads at delta=0.20",
+   "supported": true
+  },
+  "H5_replication": {
+   "claim": "the H1 and H3 directions repeat on the second salt",
+   "salt2": {
+    "fixed_010": 0.22083333333333333,
+    "frontiers": {
+     "fixed": null,
+     "halving": 0.1562,
+     "sia": 0.1611
+    },
+    "sia_010": 0.38333333333333336
+   },
+   "supported": true
+  },
+  "H6_heldout_confirms": {
+   "claim": "at delta=0.10, >=90% of SIA selections replicate a positive effect on 200 fresh evaluations",
+   "selections": 98,
+   "supported": true,
+   "value": 0.9795918367346939
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "limits": [
+  "simulated candidate effects; not a model or a customer workload",
+  "one true candidate among eight; a sparse many-candidate regime is the next experiment",
+  "common random numbers are modelled as a shared world shock plus candidate noise",
+  "the materiality floor is SESOI=0.05; a study with a smaller gate would need more budget",
+  "two salts on one host; no external reviewer; no independent reproduction"
+ ],
+ "model_calls": 0,
+ "prereg_sha256": "346e56a8c5ddb6c4d0e876e2f9c28c62c68ddddb647eae4449cc74068b6bfcb0",
+ "question": "At an equal total evaluation budget and a calibrated false-promotion rate, does an information-directed allocation of experiments detect smaller true improvements than fixed or sequential-halving allocation?",
+ "schema": "cain42.sia.report.v1",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-1",
+ "title": "Sequential Information Allocation for RSI decisions",
+ "verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER"
+}

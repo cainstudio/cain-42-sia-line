@@ -1,0 +1,127 @@
+{
+ "schema": "cain42.sia8f.public_check.v1",
+ "study": "SIA-8F",
+ "at": "2026-11-30T17:14:16Z",
+ "checks": [
+  {
+   "check": "https://cainstudio.online page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online hub",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online SQ04 related SIA-8F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online SQ04 DG7 headline kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://cainstudio.online record row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online hub",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online SQ04 related SIA-8F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online SQ04 DG7 headline kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://mcpgate.online record row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click snapshot",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click block",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click hub",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click SQ04 related SIA-8F",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click SQ04 DG7 headline kept",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "https://clawx.click record row",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HF page",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "HF snapshot",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "passed": 23,
+ "total": 23,
+ "failures": [],
+ "all_pass": true,
+ "note": "homepage publishers rewrite index.html every minute; the block is pinned by cron at :17 and :37 and was present when this run completed"
+}

@@ -1,0 +1,67 @@
+{
+ "schema": "cain42.sia3.tamper.v1",
+ "study": "SIA-3",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H1_020_reaches_2_of_3_by_4800",
+   "failed": [
+    "H1_020_reaches_2_of_3_by_4800"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "drop",
+   "expected": "manifest set",
+   "failed": [
+    "manifest set",
+    "merkle"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 7,
+ "total": 7,
+ "all_rejected": true
+}

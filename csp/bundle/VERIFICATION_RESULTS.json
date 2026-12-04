@@ -1,0 +1,7 @@
+{
+ "checks": 22,
+ "passed": 22,
+ "failed": [],
+ "verdict": "PROTOCOL_GAIN_GENERALIZES",
+ "primary": true
+}

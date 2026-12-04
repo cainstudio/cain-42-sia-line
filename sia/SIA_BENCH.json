@@ -1,0 +1,19 @@
+{
+ "schema": "cain42.sia.bench.v1",
+ "study": "SIA-1",
+ "baseline_wall_s": 326.2,
+ "host_cores": 8,
+ "note": "block=1 is the exact sealed schedule (per-world decisions compared to SIA_ROWS.json); block=4 is a candidate for SIA-2, not a replacement.",
+ "results": {
+  "1": {
+   "wall_s": 17.25758147239685,
+   "speedup": 18.9,
+   "mismatch_vs_sealed": 0
+  },
+  "4": {
+   "wall_s": 26.419600009918213,
+   "speedup": 12.3,
+   "mismatch_vs_sealed": null
+  }
+ }
+}

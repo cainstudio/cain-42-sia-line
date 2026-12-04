@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia17s.designation.v1",
+ "study": "SIA-17S",
+ "reason": "First streaming/online sparse-discovery study: the candidate set is not known in advance.",
+ "namespace": "cain/sia17s",
+ "artifacts": "artifacts/sia17s",
+ "bundle": "sia17s-streaming-discovery-2026-11-30",
+ "page": "/sia17s.html",
+ "claim": "C-SIA17S",
+ "recorded_at": "2026-11-30T19:16:13Z"
+}

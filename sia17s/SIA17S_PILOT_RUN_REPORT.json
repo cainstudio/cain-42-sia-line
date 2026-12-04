@@ -1,0 +1,219 @@
+{
+ "schema": "cain42.sia17s.pilot_report.v1",
+ "study": "SIA-17S",
+ "sealed": false,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T19:15:25Z",
+ "title": "Streaming sparse discovery: a cheap pilot buys precision, not recall",
+ "engine_sha256": "4982da07edbbbb7c71a154db480ac2904995e7975629172a780305cc6c33ca23",
+ "prereg_sha256": null,
+ "design": {
+  "n_cand": 120,
+  "n_real": 6,
+  "p0": 0.5,
+  "delta": 0.35,
+  "budget": 2400,
+  "pilot": 12,
+  "confirm": 48,
+  "worlds": 120,
+  "tau": 0.675,
+  "arms": [
+   "uniform",
+   "top28_pilot",
+   "arrival_thr",
+   "arrival_top",
+   "two_stage",
+   "oracle"
+  ],
+  "salts": [
+   "pilot17s-alpha",
+   "pilot17s-beta"
+  ]
+ },
+ "verdict": "STREAMING_CONCENTRATION_SUPPORTED",
+ "hypotheses": {
+  "H1_pilot_matches_uniform_recall": {
+   "claim": "top28_pilot true discoveries == uniform within 0.50 on BOTH salts",
+   "values": {
+    "primary": [
+     5.5917,
+     5.9333
+    ],
+    "replication": [
+     5.5833,
+     5.8583
+    ]
+   },
+   "supported": true
+  },
+  "H2_pilot_cuts_false_discoveries": {
+   "claim": "top28_pilot false discoveries <= uniform / 10 on BOTH salts",
+   "values": {
+    "primary": [
+     0.125,
+     6.5667
+    ],
+    "replication": [
+     0.0833,
+     6.8917
+    ]
+   },
+   "supported": true
+  },
+  "H3_arrival_order_costs_little": {
+   "claim": "arrival_thr true discoveries >= top28_pilot - 0.25 on BOTH salts",
+   "values": {
+    "primary": [
+     5.4167,
+     5.5917
+    ],
+    "replication": [
+     5.5417,
+     5.5833
+    ]
+   },
+   "supported": true
+  },
+  "H4_truncated_exploration_costs_recall": {
+   "claim": "arrival_top true discoveries <= top28_pilot - 1.0 on BOTH salts",
+   "values": {
+    "primary": [
+     3.5167,
+     5.5917
+    ],
+    "replication": [
+     3.425,
+     5.5833
+    ]
+   },
+   "supported": true
+  },
+  "H5_two_stage_does_not_beat_one": {
+   "claim": "two_stage true discoveries <= top28_pilot + 0.05 on BOTH salts",
+   "values": {
+    "primary": [
+     4.8167,
+     5.5917
+    ],
+    "replication": [
+     4.8,
+     5.5833
+    ]
+   },
+   "supported": true
+  },
+  "H6_oracle_is_the_ceiling": {
+   "claim": "oracle true discoveries >= every arm on BOTH salts",
+   "values": {
+    "primary": {
+     "uniform": 5.9333,
+     "top28_pilot": 5.5917,
+     "arrival_thr": 5.4167,
+     "arrival_top": 3.5167,
+     "two_stage": 4.8167,
+     "oracle": 5.9917
+    },
+    "replication": {
+     "uniform": 5.8583,
+     "top28_pilot": 5.5833,
+     "arrival_thr": 5.5417,
+     "arrival_top": 3.425,
+     "two_stage": 4.8,
+     "oracle": 5.9917
+    }
+   },
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "summary": {
+  "primary": {
+   "worlds": 120,
+   "uniform": {
+    "true": 5.9333,
+    "false": 6.5667,
+    "spent": 2400.0,
+    "recall": 0.9889
+   },
+   "top28_pilot": {
+    "true": 5.5917,
+    "false": 0.125,
+    "spent": 2400.0,
+    "recall": 0.9319
+   },
+   "arrival_thr": {
+    "true": 5.4167,
+    "false": 0.0583,
+    "spent": 2084.8,
+    "recall": 0.9028
+   },
+   "arrival_top": {
+    "true": 3.5167,
+    "false": 0.025,
+    "spent": 1885.2,
+    "recall": 0.5861
+   },
+   "two_stage": {
+    "true": 4.8167,
+    "false": 0.0,
+    "spent": 2400.0,
+    "recall": 0.8028
+   },
+   "oracle": {
+    "true": 5.9917,
+    "false": 0.0,
+    "spent": 288.0,
+    "recall": 0.9986
+   }
+  },
+  "replication": {
+   "worlds": 120,
+   "uniform": {
+    "true": 5.8583,
+    "false": 6.8917,
+    "spent": 2400.0,
+    "recall": 0.9764
+   },
+   "top28_pilot": {
+    "true": 5.5833,
+    "false": 0.0833,
+    "spent": 2400.0,
+    "recall": 0.9306
+   },
+   "arrival_thr": {
+    "true": 5.5417,
+    "false": 0.0083,
+    "spent": 2092.0,
+    "recall": 0.9236
+   },
+   "arrival_top": {
+    "true": 3.425,
+    "false": 0.0667,
+    "spent": 1880.4,
+    "recall": 0.5708
+   },
+   "two_stage": {
+    "true": 4.8,
+    "false": 0.0083,
+    "spent": 2400.0,
+    "recall": 0.8
+   },
+   "oracle": {
+    "true": 5.9917,
+    "false": 0.0,
+    "spent": 288.0,
+    "recall": 0.9986
+   }
+  }
+ },
+ "limits": [
+  "simulated Bernoulli candidates; exactly 6 real among 120",
+  "one delta (0.35) and one budget (2,400); other regimes untested",
+  "the arrival order is uniform-random; an adversarial order is not tested",
+  "0 model calls; one host; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 3.51
+}

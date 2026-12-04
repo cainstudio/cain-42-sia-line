@@ -1,0 +1,79 @@
+{
+ "created_at": "2026-11-30T18:24:58Z",
+ "decidability": {
+  "n_per_salt": 144,
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE",
+  "sesoi": 0.1,
+  "unit": "one world at delta 0.10"
+ },
+ "design": {
+  "K": 40,
+  "cap": 4800,
+  "deltas": [
+   0.1
+  ],
+  "policies": [
+   "sia6",
+   "split",
+   "ctd",
+   "oracle"
+  ],
+  "regimes": 6,
+  "salts": 2,
+  "sesoi": 0.1,
+  "sparsities": [
+   40,
+   20,
+   5
+  ],
+  "worlds": 48
+ },
+ "engine_files": {
+  "cain/csp/run.py": "b5a1d9df314a2af66b6a2c8ce637f4523cffadcf66cd71e9fbecd41a9f96b203",
+  "cain/csp3/run.py": "9e7f44aeb9e5978db44fd33e1c23694f3aacb14a78d061875d540bb2db405b2d",
+  "cain/ctd/run.py": "3418d7b262f040b5f461b811fd6cba8db993bc46d1d07329436708940aa4e372",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87"
+ },
+ "hypotheses": {
+  "H1": "delta 0.10: ctd - split >= 0.10 (CONFIRMED)",
+  "H2": "delta 0.10: ctd - sia6 >= 0.10 (CONFIRMED)",
+  "H3": "common-mode: ctd >= split - 0.05",
+  "H4": "null: ctd mean false <= 0.05",
+  "H5": "no non-oracle arm exceeds the cap",
+  "H6": "delta 0.10: ctd mean true >= 1.5 of 3",
+  "H7": "H1-H3 and H6 repeat on salt 2"
+ },
+ "pilot": {
+  "note": "two non-sealed pilot salts, 6 worlds/cell; thresholds fixed after it",
+  "paired": {
+   "pilot-csp3-alpha": {
+    "d0.10_ctd_vs_sia6": [
+     "UNDERPOWERED",
+     0.111
+    ],
+    "d0.10_ctd_vs_split": [
+     "UNDERPOWERED",
+     0.056
+    ]
+   },
+   "pilot-csp3-beta": {
+    "d0.10_ctd_vs_sia6": [
+     "UNDERPOWERED",
+     -0.056
+    ],
+    "d0.10_ctd_vs_split": [
+     "UNDERPOWERED",
+     0.167
+    ]
+   }
+  },
+  "verdict": "PROTOCOL_GAIN_AT_SESOI"
+ },
+ "prereg_sha256": "fef0ce8240c02f29a90a47435d252b2a65cd79bf123a147782d1e30fa40a3ace",
+ "question": "At other effect sizes (delta 0.15 and 0.25) with fresh salts, does CTD's protocol still beat the fixed split and SIA-6 where discovery is hard, and avoid harm where the split arm is at the ceiling? CTD repaired SIA-7F's protocol ceiling under a single-factor loading nuisance. SIA-8C showed that a contrast nuisance (+-1 on a subset) is invisible to every mean-based control. Does CTD's protocol gain survive a contrast nuisance, or is it estimator-specific?",
+ "salt_commitment": "c792f61c857d5eff0b4a5e232b91fddc23f3cb9530332c4b0fc8c9ef10361160",
+ "schema": "cain42.csp3.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "CSP-3",
+ "title": "The confirm-to-decide protocol at the SESOI boundary (delta=0.10)"
+}

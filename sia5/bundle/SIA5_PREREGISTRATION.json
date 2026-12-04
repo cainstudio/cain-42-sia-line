@@ -1,0 +1,66 @@
+{
+ "created_at": "2026-11-30T14:47:24Z",
+ "decidability": {
+  "contrast": "adapt - halving true discoveries",
+  "n_per_salt": 640,
+  "paired_unit": "one world in a sparse cell",
+  "pilot_mde80": 0.1936293606370634,
+  "rule": "CONFIRMED / INFORMATIVE_NULL / UNDERPOWERED / NEGATIVE / SIGNIFICANT_BELOW_SESOI",
+  "sesoi": 0.25
+ },
+ "design": {
+  "K": 40,
+  "budgets": [
+   1200,
+   2400,
+   4800,
+   9600
+  ],
+  "deltas": [
+   0.15,
+   0.2
+  ],
+  "gates": "adapt and pair_always use the EMPIRICAL residual SD; halving and block_raw get the known SD",
+  "keep": 8,
+  "noise_sd": 0.4,
+  "policies": [
+   "halving",
+   "adapt (primary)",
+   "pair_always (ablation)",
+   "block_raw (attribution)",
+   "oracle"
+  ],
+  "ratio_threshold": 1.5,
+  "reference_panel": 4,
+  "regimes": "8 sparse (3/40 real), 4 all-null, 1 dense (12/40), 2 no-shock",
+  "sesoi": 0.1,
+  "shared_sd": 0.5,
+  "worlds": 80
+ },
+ "disclosure": {
+  "pilot": "an unsealed pilot on labels pilot-alpha/pilot-beta (30 worlds) found that always-pairing loses when no shock exists, which motivated the adaptive rule; thresholds (0.25, 0.15, 0.30, 0.95/0.05, ratio 1.5) were set after that pilot; the sealed run uses two fresh committed random salts",
+  "pilot_verdict": "ADAPTIVE_DISCOVERY_METHOD_SUPPORTED"
+ },
+ "engine_files": {
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa"
+ },
+ "hypotheses": {
+  "H1": "adapt >= halving in every sparse cell, strictly greater in >= 6 of 8",
+  "H10": "H2, H3, H5, H8 repeat on salt 2",
+  "H2": "avg over sparse cells adapt - halving >= 0.25 true discoveries",
+  "H3": "adapt mean false discoveries <= 0.10 on all-null worlds at every budget",
+  "H4": "adapt precision >= 0.90 in every sparse cell",
+  "H5": "avg(adapt) - avg(block_raw) >= 0.15 over sparse cells (pairing, not scheduling)",
+  "H6": "dense 12/40: adapt >= halving",
+  "H7": "no-shock: adapt >= halving - 0.30",
+  "H8": "adapt pairs in >= 95% of shared-shock worlds, <= 5% of no-shock worlds",
+  "H9": "no policy exceeds its budget"
+ },
+ "prereg_sha256": "b2573ebbfddf27b13cb428cad1c92114242e0c1f7d06e920736c07837a1a8f5c",
+ "question": "SIA-3 measured that a 0.15 sparse discovery costs >9,600 evaluations under halving. Does a method change - synchronized blocks, paired certification against a reference panel, used only when round-1 data shows a shared shock - find more true improvements at the same budget, without more false ones, and without harm when no shock exists?",
+ "salt_commitment": "aad697d06db5a982b2ff38421869aa385fa7220125d56dc40c99e2edf40efbaf",
+ "schema": "cain42.sia5.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-5",
+ "title": "A regime-diagnosing discovery method (paired certification on common random numbers)"
+}

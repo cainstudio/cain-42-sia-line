@@ -1,0 +1,6 @@
+{
+ "checks": 28,
+ "passed": 28,
+ "failed": [],
+ "verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED"
+}

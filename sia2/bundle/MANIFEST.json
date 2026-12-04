@@ -1,0 +1,23 @@
+{
+ "created_at": "2026-11-30T10:05:43Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "12a08209312015f582c4538e8c3496800020332cccd8246854548c9a20b41eb2",
+  "REPORT.md": "661d52a2b817bfc6d97d4810b0ae3b0152cd579c5f36c0b0da34ea67b2e12469",
+  "SIA2_ENGINE_FREEZE.json": "aca417cd0640bf1b82c76c331f13155f3c9502c55e3fa61e91a0f48d89053a7d",
+  "SIA2_PREREGISTRATION.json": "c8e8a6ece28275e0366b6658c175aaba28c4647347d4b65347615fdb15e3f2f4",
+  "SIA2_ROWS.json": "89422b85e1e791bcfef60fe8df9a41b552ec45465ee34425487192cb9ca2b09a",
+  "SIA2_RUN_REPORT.json": "eacd98d762158792c3e8b05ff7e0189574eb439c0ee232379ade3dab2d1e710d",
+  "verify_sia2_offline.py": "be84276cc243bbb7e028d87748e805fe5344832fa930378cad73646cc2f213ff"
+ },
+ "merkle_root": "9e90ed609990d052eddf7146506a1646f8e059757e69b67dc17e7745dd2cfeec",
+ "model_calls": 0,
+ "name": "sia2-sparse-discovery-2026-11-30",
+ "pubkey_ed25519": "eb71156c6ad4fd5c7f62ee06a6106603577ce36ca2fe2dce48c5174141913bd0",
+ "schema": "cain42.sia2.manifest.v1",
+ "signature": "bf356dc22e2a18c79e2a38ee7512246a8851ebb2faa831db4a74dab0ce2471efa5f7fec6ba2d54ba1b58eff3d7309c3aebe57eac4a56cc98915414c7b1140e0d",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-2",
+ "verifier": "verify_sia2_offline.py"
+}

@@ -1,0 +1,38 @@
+{
+ "checks": 25,
+ "passed": 25,
+ "failed": [],
+ "verdict": "ADAPTIVE_ALLOCATION_SHIFTS_THE_FRONTIER",
+ "headline": {
+  "false_promotion_all_null": {
+   "fixed": 0.0375,
+   "sia": 0.0
+  },
+  "frontier_80": {
+   "fixed": 0.1936,
+   "halving": 0.1567,
+   "sia": 0.1593
+  },
+  "heldout_sia_010": 0.9795918367346939,
+  "power_at_0.10": {
+   "fixed": 0.24166666666666667,
+   "halving": 0.3625,
+   "sia": 0.4083333333333333
+  },
+  "power_at_0.20": {
+   "fixed": 0.8416666666666667,
+   "halving": 0.9875,
+   "sia": 0.8916666666666667
+  },
+  "precision_at_0.10": {
+   "fixed": 0.8405797101449275,
+   "halving": 1.0,
+   "sia": 1.0
+  },
+  "undecided_at_0.10": {
+   "fixed": 0.7125,
+   "halving": 0.6375,
+   "sia": 0.5916666666666667
+  }
+ }
+}

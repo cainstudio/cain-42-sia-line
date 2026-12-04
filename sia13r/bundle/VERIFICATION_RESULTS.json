@@ -1,0 +1,6 @@
+{
+ "checks": 24,
+ "passed": 24,
+ "failed": [],
+ "verdict": "CV_SHRINKAGE_SAFETY_FIX_SUPPORTED"
+}

@@ -1,0 +1,81 @@
+{
+ "created_at": "2026-11-30T16:46:08Z",
+ "decidability": {
+  "contrast": "mv - decide at F=1/2/3 (non-inferiority, SESOI 0.10)",
+  "efficiency_contrast": "mean evaluations at F=2",
+  "n_per_level_per_salt": 60,
+  "paired_unit": "one world",
+  "primary_endpoint": "true promotions of 3 per sparse world"
+ },
+ "declared_diagnostic": {
+  "gated": false,
+  "name": "decide_raw vs decide_mv at F=2/F=3",
+  "note": "DG7's raw-mean stopping is expected to find MORE true promotions under multi-factor nuisance; the factor model is an EFFICIENCY instrument (fewer evaluations at parity), not a capability lift. Reported in full; if raw wins, say so."
+ },
+ "design": {
+  "K": 40,
+  "calibration_blocks": 80,
+  "cap": 9600,
+  "delta": 0.2,
+  "factors": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "keep": 8,
+  "min_confirmation": 32,
+  "panel": 8,
+  "policies": [
+   "decide (DG7 unchanged)",
+   "decide_mv (primary)",
+   "decide_raw (DG7 raw)",
+   "cv9600",
+   "halving4800",
+   "oracle"
+  ],
+  "rank_cap": 3,
+  "reps": 8,
+  "screen": 1200,
+  "sesoi": 0.1,
+  "worlds": 60,
+  "worlds_note": "F=0 is also the no-shock control",
+  "z_look": 2.4977
+ },
+ "disclosure": {
+  "engine_history": [
+   "pilot 1: the factor estimator aligned each candidate's observations with the FIRST panel rows, not the rows of the blocks in which that candidate was observed (DG7 observes subsets); fixed by storing a panel-row index per observation",
+   "pilot 2: paying for the panel during screening starved the ranking step so true candidates were dropped before confirmation; screening now ranks on raw means and calibration runs after the screen",
+   "pilot 3: at rank 0 the confirmation step kept the survivor-mean control (upward-biased by selection) and abandoned everything; the phase is now explicit and rank 0 certifies on raw means",
+   "pilot 4: the minimum-confirmation rule counted panel rows, which do not exist at rank 0; it now counts fresh confirmation observations",
+   "thresholds set on the final pilot: H4 <= 0.10 false/world and H7 <= 0.85x DG7's budget (the measured saving is ~34% at F=2)"
+  ],
+  "pilot": "unsealed pilots pilot8f-alpha/beta; the final engine passed 9/9 on 12 worlds before the freeze",
+  "pilot_verdict": "STOPPED_MULTIFACTOR_EFFICIENCY_SUPPORTED"
+ },
+ "engine_files": {
+  "cain/dg7/run.py": "9fd5dcdfad03db3b5ee2baca1c1008db1fdb5d4eab0ad9a900d0430de0c20bf7",
+  "cain/sia5/run.py": "1dce9df86f54349b25daeb00ad5d79e43ddf5e3066de3289832c4d48215c68aa",
+  "cain/sia6/run.py": "614104f61e4bd243d88090ae5a33a5aac8d9b747cf15b7bc8179d56316de1c87",
+  "cain/sia7f/run.py": "048d1f784a737216d48e61d55fd2dff5b835ba8b15c696392f3ad0c8e2153d1b",
+  "cain/sia8f/run.py": "ee0d31fa11be5daff292f09df5bfa193b19da7063911cb019160294ba8eebd77"
+ },
+ "hypotheses": {
+  "H1": "F=1: mv >= decide - 0.15 (retention)",
+  "H2": "F=2: mv >= decide - 0.10 (non-inferiority)",
+  "H3": "F=3: mv >= decide - 0.10 (non-inferiority)",
+  "H4": "null worlds at every F: mv mean false promotions <= 0.10",
+  "H5": "F=0 (no shared factor): mv >= decide - 0.20",
+  "H6": "H1-H5, H7-H9 repeat on salt 2",
+  "H7": "F=2: mv mean budget <= 0.85 x decide mean budget",
+  "H8": "no policy exceeds the 9,600 cap",
+  "H9": "F=2: mv cost per true promotion <= decide cost per true promotion"
+ },
+ "prereg_sha256": "04b09bd3a1fcd3d11e4cbb64b3cf9f7b024f6d93a846c99054a94682be9b91ee",
+ "question": "DG7's precision-targeted stopping removed the selection/confirmation split cost that SIA-7F diagnosed as binding. DG7 still assumes one shared shock. Does DG7's stopping schedule, with only the estimator replaced by SIA-7F's rank-adaptive factor model, preserve DG7's decisions under multi-factor nuisance at a lower evaluation cost?",
+ "salt_commitment": "f87a0730d5534ff72c3c5cbbf6a2f3814e2d22bcc040c0cb2c21c6175935b636",
+ "schema": "cain42.sia8f.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-8F",
+ "title": "Precision-targeted stopping with a rank-adaptive factor control variate"
+}

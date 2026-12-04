@@ -1,0 +1,25 @@
+{
+ "created_at": "2026-11-30T07:49:00Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "LIMITATIONS.md": "1c7cfb02509e0e3bcedd55cf66830e6eb91fd5c2a9183ad8e0a55011aba0ee51",
+  "REPORT.md": "497d51acd09a2bc66562fe1226fe152d2bb4f47f9c2657615c16c1f385e7945c",
+  "RSD_DEVIATIONS.json": "c010151f19a7a44f4c272477bd91e180d0c520d8fb79492246381f7207ae4bca",
+  "RSD_ENGINE_FREEZE.json": "f5be679f9311090c4c9f487d407c16ab1e54849d9eab7a8a942cd3c33afcca7d",
+  "RSD_PREREGISTRATION.json": "70c75a5d799d803416a2b3c987f4771cb9cbd3af8cf98bfce2718708fae3603c",
+  "RSD_ROWS.json": "4dd5543ae58e10811e91d95e1942f949ddc6a447842fe2fffb41d48011d2c0c7",
+  "RSD_RUN_REPORT.json": "22b6557319588338f5f457189a4480c0bf7a04286506d9fa95cda4aa3b928b73",
+  "RSD_SCOPE.json": "081c85bd57242a2ba4b73c3172ad34c506d9030f75f0d1da1bdc90c03d7485de",
+  "verify_rsd_offline.py": "6e67ef504e94d2a2367ada7b8dd34577d6cf47163b55eeed877a983c78345d6b"
+ },
+ "merkle_root": "0c531c1006e3e1f6163d42ea6b5b263bce91974da731e1e3c203c16d4fb25b3e",
+ "model_calls": 0,
+ "name": "rsd-rsi-decidability-2026-11-30",
+ "pubkey_ed25519": "6a80fb44ffc7f2dcc3b13d89cbca358250dada7dd00ccf1bd3d8975ff0d4341d",
+ "schema": "cain42.rsd.manifest.v1",
+ "signature": "180d516938fcb029664b230c9fc60364962900726ffc05a502533889af2a96cf0ea2793ac36b27a3bcd02a75a2953c5c5fd00975456ec339c30638ec138df509",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "RSD-1",
+ "verifier": "verify_rsd_offline.py"
+}

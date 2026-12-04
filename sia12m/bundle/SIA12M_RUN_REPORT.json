@@ -1,0 +1,227 @@
+{
+ "schema": "cain42.sia12m.report.v1",
+ "study": "SIA-12M",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T18:38:47Z",
+ "title": "Is the research process improving? A measured audit of the pilot -> sealed pipeline",
+ "engine_sha256": "84cc9fcded2b322285bf441026858d1fc9065a8669864d4fa32ce19bf0592946",
+ "prereg_sha256": "51cfbb8876962c194e943fe22e25675cbe15a2ae35afcc3b19802c1ce96c07bb",
+ "design": {
+  "studies": [
+   "SIA-7C",
+   "SIA-8C",
+   "SIA-9C",
+   "SIA-10C",
+   "SIA-11R"
+  ],
+  "common_hypotheses": 38
+ },
+ "verdict": "PILOT_OPTIMISM_MEASURED",
+ "hypotheses": {
+  "H1_pilot_support_overstates_sealed_support": {
+   "claim": "sealed supported count < pilot supported count over the common hypotheses",
+   "values": [
+    36,
+    32,
+    38
+   ],
+   "supported": true
+  },
+  "H2_at_least_one_study_reverses_its_verdict_class": {
+   "claim": "at least one study goes SUPPORTED -> NOT_SUPPORTED",
+   "values": [
+    "SIA-9C"
+   ],
+   "supported": true
+  },
+  "H3_verdict_class_survives_in_at_least_two_thirds_of_studies": {
+   "claim": "unchanged verdict class in >= 2/3 of studies",
+   "values": [
+    4,
+    5
+   ],
+   "supported": true
+  },
+  "H4_pilots_are_structurally_underpowered": {
+   "claim": "of the studies that report worlds, every pilot used fewer than its sealed run, and the pilot MDE is >= 1.5x (SIA-11R is draw-based and is excluded from this claim)",
+   "values": {
+    "worlds": [
+     [
+      20,
+      60
+     ],
+     [
+      20,
+      60
+     ],
+     [
+      20,
+      60
+     ],
+     [
+      20,
+      60
+     ],
+     [
+      null,
+      null
+     ]
+    ],
+    "mde_ratio": 1.732,
+    "world_studies": 4
+   },
+   "supported": true
+  },
+  "H5_flips_are_concentrated_not_diffuse": {
+   "claim": "a single study accounts for 100% of the hypothesis flips",
+   "values": [
+    "SIA-9C"
+   ],
+   "supported": true
+  },
+  "H6_the_bias_is_optimistic_not_random": {
+   "claim": "optimistic flips (pilot pass -> sealed fail) outnumber reverse flips",
+   "values": [
+    4,
+    0
+   ],
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "studies": [
+  {
+   "study": "SIA-7C",
+   "pilot_report": "artifacts/sia7c/SIA7C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia7c/SIA7C_RUN_REPORT.json",
+   "pilot_sha256": "8498e88805057ebc09e60f8e766e9fd527cc763868ee128612e1604073b3e212",
+   "sealed_sha256": "674521e05fe5e7cc33cb9963adc8e727a1e531e2efea20c1cc5ee1c226c62356",
+   "pilot_supported": 9,
+   "pilot_total": 9,
+   "sealed_supported": 9,
+   "sealed_total": 9,
+   "common": 9,
+   "flips": 0,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+   "sealed_verdict": "MULTIFACTOR_SHOCK_MODEL_SUPPORTED",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "SUPPORTED",
+   "flip_names": []
+  },
+  {
+   "study": "SIA-8C",
+   "pilot_report": "artifacts/sia8c/SIA8C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia8c/SIA8C_RUN_REPORT.json",
+   "pilot_sha256": "903ba142904aca10f7d63b1a9de4c2c3951629567d66661b2caa6aa032cc402c",
+   "sealed_sha256": "de57fd5f783ca1fcb3580961beb07deacdc43108fde280d55ccd07c29cb7302e",
+   "pilot_supported": 8,
+   "pilot_total": 8,
+   "sealed_supported": 8,
+   "sealed_total": 8,
+   "common": 8,
+   "flips": 0,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "sealed_verdict": "SPARSE_CONTRAST_BOUNDARY_MAPPED",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "SUPPORTED",
+   "flip_names": []
+  },
+  {
+   "study": "SIA-9C",
+   "pilot_report": "artifacts/sia9c/SIA9C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia9c/SIA9C_RUN_REPORT.json",
+   "pilot_sha256": "74b49647b5bd20fdaf57528d972a607bf0d2af0a8050b9eb8723d54326093e59",
+   "sealed_sha256": "e59dd1306f033d8fa62905f5846090088658e707d7e51c68bf115c3a89f31d67",
+   "pilot_supported": 8,
+   "pilot_total": 8,
+   "sealed_supported": 4,
+   "sealed_total": 8,
+   "common": 8,
+   "flips": 4,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "ROTATING_CONTRAST_WINDOWED_RECOVERY_SUPPORTED",
+   "sealed_verdict": "NOT_SUPPORTED",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "NOT_SUPPORTED",
+   "flip_names": [
+    "H1_decorrelating_rotation_degrades_whole_trace",
+    "H2_windowed_recovers_detection",
+    "H6_stale_covariance_is_less_safe",
+    "H7_replication"
+   ]
+  },
+  {
+   "study": "SIA-10C",
+   "pilot_report": "artifacts/sia10c/SIA10C_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia10c/SIA10C_RUN_REPORT.json",
+   "pilot_sha256": "0b749ef30bef648826dd703762004a70635f29f0c57ee19d53c59f38479817f2",
+   "sealed_sha256": "95a3e7a89cf5ef340bb62eac9ad17954f0df761a8697ba2c033c9b85e3d96573",
+   "pilot_supported": 7,
+   "pilot_total": 7,
+   "sealed_supported": 7,
+   "sealed_total": 7,
+   "common": 7,
+   "flips": 0,
+   "pilot_worlds": 20,
+   "sealed_worlds": 60,
+   "pilot_verdict": "SEGMENTED_FACTOR_RECOVERY_SUPPORTED",
+   "sealed_verdict": "SHARED_TIME_CHANGE_ABSORBED_BY_MORE_FACTORS",
+   "pilot_class": "SUPPORTED",
+   "sealed_class": "SUPPORTED",
+   "flip_names": []
+  },
+  {
+   "study": "SIA-11R",
+   "pilot_report": "artifacts/sia11r/SIA11R_PILOT_RUN_REPORT.json",
+   "sealed_report": "artifacts/sia11r/SIA11R_RUN_REPORT.json",
+   "pilot_sha256": "cefbf533c40bb9319d5af7bca7d73ed99392ca8f9767fd06332ee76e9b6ac4fe",
+   "sealed_sha256": "ae0d5bfb3afab454a8860bdb2cfefc9728ca408a156263cc2e7932d06253661b",
+   "pilot_supported": 4,
+   "pilot_total": 6,
+   "sealed_supported": 4,
+   "sealed_total": 6,
+   "common": 6,
+   "flips": 0,
+   "pilot_worlds": null,
+   "sealed_worlds": null,
+   "pilot_verdict": "NOT_SUPPORTED",
+   "sealed_verdict": "NOT_SUPPORTED",
+   "pilot_class": "NOT_SUPPORTED",
+   "sealed_class": "NOT_SUPPORTED",
+   "flip_names": []
+  }
+ ],
+ "counts": {
+  "common_hypotheses": 38,
+  "pilot_supported": 36,
+  "sealed_supported": 32,
+  "hypothesis_flips": 4,
+  "flip_rate": 0.1053,
+  "optimistic_flips": 4,
+  "reverse_flips": 0,
+  "studies": 5,
+  "studies_reversed": 1,
+  "flip_studies": [
+   "SIA-9C"
+  ],
+  "mde_ratio": 1.732
+ },
+ "finding": "Across 38 gated hypotheses in five studies, 4 flipped between the 20-world pilot and the 60-world sealed run (10.5%), every one of them optimistic, and all in one study (SIA-9C). The verdict class survived in 4/5 studies. The pilots are structurally underpowered: under the same effect and SD their MDE is sqrt(3) = 1.73x the sealed run's. The pilot is a design screen; the sealed run is the decision point, and a ~10% hypothesis flip should be budgeted.",
+ "limits": [
+  "a retrospective over this session's five studies, not an external audit",
+  "38 hypotheses is a small sample; the counts are descriptive, not inferential",
+  "the studies differ in domain, so the flip rate is an aggregate over heterogeneous gates",
+  "SIA-10C's verdict string changed while remaining SUPPORTED; classes are compared, not strings",
+  "SIA-11R is a draw-based design (500 x 100-question draws) with no world count, so the structural MDE claim covers the four world-based studies only",
+  "one host; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0
+}

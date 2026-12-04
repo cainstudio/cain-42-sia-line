@@ -1,0 +1,76 @@
+{
+ "schema": "cain42.sia5.tamper.v1",
+ "study": "SIA-5",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes",
+    "decidability recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H7_no_harm_without_shared_shock",
+   "failed": [
+    "H7_no_harm_without_shared_shock"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "decidability",
+   "expected": "decidability recomputes",
+   "failed": [
+    "decidability recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 8,
+ "total": 8,
+ "all_rejected": true
+}

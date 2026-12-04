@@ -1,0 +1,65 @@
+{
+ "created_at": "2026-11-30T18:06:49Z",
+ "decidability": {
+  "n_per_salt": 300,
+  "paired_unit": "one world in a sparse cell",
+  "sesoi": 0.15
+ },
+ "descriptive_not_gated": {
+  "D1": "boundary mismatch (shift at T/4 vs a T/2 boundary)"
+ },
+ "design": {
+  "K": 40,
+  "arms": [
+   "pair",
+   "mf4",
+   "mfwin2",
+   "mfseg2",
+   "halving",
+   "oracle"
+  ],
+  "boundary": 60,
+  "budget": 4800,
+  "delta": 0.2,
+  "gap": 4.0,
+  "noise_sd": 0.4,
+  "regimes": {
+   "noshock": "no shared shock",
+   "null_shift": "no effects, shift at mid",
+   "null_stat": "no effects, stationary",
+   "shift_mid": "a new vector after t=60",
+   "shift_quarter": "a new vector after t=30 (boundary mismatch control)",
+   "stationary": "one contrast vector"
+  },
+  "sesoi": 0.1,
+  "shared_sd": 0.8,
+  "worlds": 60
+ },
+ "disclosure": {
+  "corrections": [
+   "the pilot falsified the original H5: mf4 already detects S=5 at 100%, so the boundary is S=2; H5 was moved to S=2 and H6 was retargeted from mf25v to mf25",
+   "held-out factor validation (mf25v) cost more sample than it bought in the dense regimes; it was demoted to a descriptive diagnostic before the freeze"
+  ],
+  "namespace_collision": "cain/sia8f is a concurrent DG7 x SIA-7F study; this study is SIA-10C.",
+  "pilot": "unsealed pilot (pilot10c-alpha/beta, 20 worlds) passed 7/7 after the correction below"
+ },
+ "engine_files": {
+  "cain/sia10c/run.py": "ae74ea1aaccf57f929de248d5c16a7b477181eebdde1eea66db40d88ca937366"
+ },
+ "hypotheses": {
+  "H1": "|F1(mf4, stationary) - F1(mf4, shift_mid)| <= 0.10",
+  "H2": "mean F_hat(mf4) under shift_mid >= stationary + 0.50 (the extra direction is kept)",
+  "H3": "|F1(mfseg2) - F1(mf4)| <= 0.10 under shift_mid (segmentation is unnecessary)",
+  "H4": "stationary: F1(mfseg2) >= F1(mf4) - 0.05",
+  "H5": "mfseg2 mean false <= 0.10 on both nulls",
+  "H6": "H1-H5 repeat on salt 2",
+  "H7": "every fixed arm respects the budget"
+ },
+ "prereg_sha256": "a817ced395031ed18fcb6d3da97a494e719693702692532fc9d6208863cb4521",
+ "question": "SIA-9C found that a DECORRELATING rotation costs a third of the factor control variate's F1 and that windowed averaging does not recover it. Does a SHARED-TIME direction change (a different random contrast vector after a boundary) degrade the same estimator, is the repair segmentation or simply a higher factor count, and is segmentation unnecessary?",
+ "salt_commitment": "d547966d9c600dea0060bfc4b7aa00d8b76d91e7d93b97402a988b464ad986e7",
+ "schema": "cain42.sia10c.preregistration.v1",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "SIA-10C",
+ "title": "A shared-time direction change is absorbed by a higher factor count, not by segmentation"
+}

@@ -1,0 +1,11 @@
+{
+ "schema": "cain42.sia9c.designation.v1",
+ "study": "SIA-9C",
+ "reason": "cain/sia8f/ is a concurrent study (DG7 stopping x SIA-7F rank-adaptive estimator). SIA-9C is the sparse-contrast boundary study, in its own package with its own bundle.",
+ "namespace": "cain/sia9c",
+ "artifacts": "artifacts/sia9c",
+ "bundle": "sia9c-sparse-contrast-2026-11-30",
+ "page": "/sia9c.html",
+ "claim": "C-SIA9C",
+ "recorded_at": "2026-11-30T17:25:37Z"
+}

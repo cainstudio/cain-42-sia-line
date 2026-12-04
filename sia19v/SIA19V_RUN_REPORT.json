@@ -1,0 +1,205 @@
+{
+ "schema": "cain42.sia19v.report.v1",
+ "study": "SIA-19V",
+ "sealed": true,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T20:11:04Z",
+ "title": "The statistical core is mutation-inadequate; the repair is provable",
+ "engine_sha256": "b201c6832ed393d4cf2af5ad0eabee22ebd33ce5cd3a88ea036208b6d5fe65af",
+ "prereg_sha256": "05b837d28aeeae9fc118053485a87dca5550fa7728fd22473817e88b131b8684",
+ "design": {
+  "module": "cain/decidability/stats.py",
+  "baseline_tests": [
+   "large",
+   "tiny",
+   "noisy",
+   "zero"
+  ],
+  "repaired_tests": [
+   "large",
+   "tiny",
+   "noisy",
+   "zero",
+   "constants",
+   "tppf",
+   "alpha",
+   "sesoi",
+   "mde",
+   "direction",
+   "identical",
+   "tcdf",
+   "golden"
+  ],
+  "pilot_n": 20,
+  "random_draws": 200,
+  "seeds": {
+   "alpha": 113132,
+   "beta": 529956
+  },
+  "published_rows": 50,
+  "mutation_ops": [
+   "compare",
+   "binop",
+   "boolop",
+   "constant+1"
+  ]
+ },
+ "verdict": "STATISTICAL_CORE_UNDER_TESTED_REPAIR_PROVEN",
+ "hypotheses": {
+  "H1_the_suite_is_mutation_inadequate": {
+   "claim": "the four assertions kill fewer than 80% of single-operator mutants on BOTH generations",
+   "values": {
+    "alpha": 0.219,
+    "beta": 0.219
+   },
+   "supported": true
+  },
+  "H2_most_mutants_survive": {
+   "claim": "at least 50% of viable mutants survive on BOTH generations",
+   "values": {
+    "alpha": [
+     107,
+     137
+    ],
+    "beta": [
+     107,
+     137
+    ]
+   },
+   "supported": true
+  },
+  "H3_untested_defects_change_published_verdicts": {
+   "claim": "at least 25% of survivors change a published RSD-1 classification on BOTH generations",
+   "values": {
+    "alpha": [
+     72,
+     107
+    ],
+    "beta": [
+     72,
+     107
+    ]
+   },
+   "supported": true
+  },
+  "H4_the_repair_kills_every_harmful_mutant": {
+   "claim": "the repaired suite kills 100% of the harmful mutants on BOTH generations",
+   "values": {
+    "alpha": [
+     99,
+     99
+    ],
+    "beta": [
+     99,
+     99
+    ]
+   },
+   "supported": true
+  },
+  "H5_the_repair_reaches_adequacy": {
+   "claim": "the repaired suite's mutation score is >= 0.80 on BOTH generations",
+   "values": {
+    "alpha": 0.8102,
+    "beta": 0.8102
+   },
+   "supported": true
+  },
+  "H6_pilot_ranking_does_not_beat_random": {
+   "claim": "pilot-ranked 2-test selection is within 1 kill of the random mean on BOTH generations",
+   "values": {
+    "alpha": [
+     20,
+     19.45
+    ],
+    "beta": [
+     20,
+     19.415
+    ]
+   },
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 6,
+ "hypotheses_total": 6,
+ "summary": {
+  "alpha": {
+   "sites": 137,
+   "viable": 137,
+   "killed": 30,
+   "score": 0.219,
+   "survivors": 107,
+   "harmful_survivors": 72,
+   "harmful_total": 99,
+   "harmful_killed_fixed": 99,
+   "killed_fixed": 111,
+   "score_fixed": 0.8102,
+   "survivors_fixed": 26,
+   "selection": {
+    "full_kills": 30,
+    "n_mutants": 137,
+    "1": {
+     "best_subset": 17,
+     "ranked_rest": 13,
+     "random_rest_mean": 13.795,
+     "rest_n": 117
+    },
+    "2": {
+     "best_subset": 25,
+     "ranked_rest": 20,
+     "random_rest_mean": 19.45,
+     "rest_n": 117
+    },
+    "3": {
+     "best_subset": 28,
+     "ranked_rest": 24,
+     "random_rest_mean": 23.4,
+     "rest_n": 117
+    }
+   }
+  },
+  "beta": {
+   "sites": 137,
+   "viable": 137,
+   "killed": 30,
+   "score": 0.219,
+   "survivors": 107,
+   "harmful_survivors": 72,
+   "harmful_total": 99,
+   "harmful_killed_fixed": 99,
+   "killed_fixed": 111,
+   "score_fixed": 0.8102,
+   "survivors_fixed": 26,
+   "selection": {
+    "full_kills": 30,
+    "n_mutants": 137,
+    "1": {
+     "best_subset": 17,
+     "ranked_rest": 13,
+     "random_rest_mean": 13.62,
+     "rest_n": 117
+    },
+    "2": {
+     "best_subset": 25,
+     "ranked_rest": 20,
+     "random_rest_mean": 19.415,
+     "rest_n": 117
+    },
+    "3": {
+     "best_subset": 28,
+     "ranked_rest": 24,
+     "random_rest_mean": 23.5,
+     "rest_n": 117
+    }
+   }
+  }
+ },
+ "limits": [
+  "one module (cain/decidability/stats.py) and one baseline suite (four assertions)",
+  "one structural mutation per site; not every possible fault is modelled",
+  "the golden test uses the 50 published rows and the exact reconstruction they admit",
+  "0 model calls; one host; no external reviewer"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 431.36
+}

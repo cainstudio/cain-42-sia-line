@@ -1,0 +1,95 @@
+{
+ "schema": "cain42.sia10c.tamper.v1",
+ "study": "SIA-10C",
+ "cases": [
+  {
+   "case": "row",
+   "expected": "row f1 recomputes",
+   "failed": [
+    "row f1 recomputes",
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "hypothesis",
+   "expected": "H1_whole_trace_absorbs_a_shared_time_change",
+   "failed": [
+    "H1_whole_trace_absorbs_a_shared_time_change"
+   ],
+   "ok": true
+  },
+  {
+   "case": "prereg",
+   "expected": "prereg hash",
+   "failed": [
+    "prereg hash"
+   ],
+   "ok": true
+  },
+  {
+   "case": "verdict",
+   "expected": "verdict",
+   "failed": [
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "cell",
+   "expected": "every cell recomputes",
+   "failed": [
+    "every cell recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "decidability",
+   "expected": "decidability recomputes",
+   "failed": [
+    "decidability recomputes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "salt",
+   "expected": "salt commitment",
+   "failed": [
+    "salt commitment",
+    "salts used"
+   ],
+   "ok": true
+  },
+  {
+   "case": "detection",
+   "expected": "H5_null_safety",
+   "failed": [
+    "every cell recomputes",
+    "H5_null_safety",
+    "H6_replication",
+    "verdict"
+   ],
+   "ok": true
+  },
+  {
+   "case": "manifest-hash",
+   "expected": "file hashes",
+   "failed": [
+    "manifest signature",
+    "file hashes"
+   ],
+   "ok": true
+  },
+  {
+   "case": "signature",
+   "expected": "manifest signature",
+   "failed": [
+    "manifest signature"
+   ],
+   "ok": true
+  }
+ ],
+ "passed": 10,
+ "total": 10,
+ "all_rejected": true
+}

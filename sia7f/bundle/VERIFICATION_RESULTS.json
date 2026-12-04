@@ -1,0 +1,6 @@
+{
+ "checks": 31,
+ "passed": 31,
+ "failed": [],
+ "verdict": "MULTIFACTOR_METHOD_SUPPORTED"
+}

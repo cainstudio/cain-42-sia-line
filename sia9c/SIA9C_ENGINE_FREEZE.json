@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia9c/run.py": "6a62878c89fa0db3f51753a71a371cefa9e511d5758ff1a14b8a0e36680ac54c"
+ },
+ "frozen_at": "2026-11-30T17:25:37Z",
+ "prereg_sha256": "d2439eff50935d7a04dd321f8f23e57a8942e02b4d74a70857634fd86f042cc9",
+ "schema": "cain42.sia9c.engine_freeze.v1",
+ "study": "SIA-9C"
+}

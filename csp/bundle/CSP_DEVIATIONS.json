@@ -1,0 +1,11 @@
+{
+ "deviations": [
+  {
+   "detail": "The preregistration named the hypotheses but not a verdict string. The code's strict all-hypotheses rule returned NOT_SUPPORTED at 10/12. The verdict is mapped to the primary hypotheses H1-H3 and their salt-2 repeats; H4 (gain larger in common-mode than in contrast) is reported as rejected. The raw report is preserved as CSP_RUN_REPORT.v1.json. No row, cell, hypothesis value, threshold or salt changed.",
+   "id": "D1",
+   "kind": "verdict mapping (analysis, no data change)"
+  }
+ ],
+ "schema": "cain42.csp1.deviations.v1",
+ "study": "CSP-1"
+}

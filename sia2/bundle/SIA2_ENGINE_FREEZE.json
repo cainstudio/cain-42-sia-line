@@ -1,0 +1,9 @@
+{
+ "files": {
+  "cain/sia2/run.py": "9b5b8b2551169cf9879e3a4dc619c39f883832082b3c8ac4a829b1577af7fbe2"
+ },
+ "frozen_at": "2026-11-30T10:05:16Z",
+ "prereg_sha256": "f615d2d2a2e5241ec648051b6312172e9237fd05bdcbf9f1bac0a35512fab383",
+ "schema": "cain42.sia2.engine_freeze.v1",
+ "study": "SIA-2"
+}

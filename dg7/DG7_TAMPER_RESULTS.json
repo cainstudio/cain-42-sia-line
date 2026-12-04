@@ -1,0 +1,43 @@
+{
+ "schema": "cain42.dg7.tamper.v1",
+ "cases": [
+  {
+   "case": "verdict",
+   "rejected": true
+  },
+  {
+   "case": "hypothesis",
+   "rejected": true
+  },
+  {
+   "case": "cell",
+   "rejected": true
+  },
+  {
+   "case": "row",
+   "rejected": true
+  },
+  {
+   "case": "salt",
+   "rejected": true
+  },
+  {
+   "case": "governance",
+   "rejected": true
+  },
+  {
+   "case": "decidability",
+   "rejected": true
+  },
+  {
+   "case": "manifest",
+   "rejected": true
+  },
+  {
+   "case": "delete",
+   "rejected": true
+  }
+ ],
+ "rejected": 9,
+ "total": 9
+}

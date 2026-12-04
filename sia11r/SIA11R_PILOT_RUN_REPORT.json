@@ -1,0 +1,186 @@
+{
+ "schema": "cain42.sia11r.pilot_report.v1",
+ "study": "SIA-11R",
+ "sealed": false,
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "generated_at": "2026-11-30T18:25:22Z",
+ "title": "The contrast factor control variate on real CLADDER outcomes",
+ "engine_sha256": "4849873f183d996d0f33ee27476ed508a3b20dd1feb17ec72376b46e7db14955",
+ "prereg_sha256": null,
+ "design": {
+  "source": "artifacts/acx/ACX_ROWS.json (ACX, official CLADDER v1, read-only)",
+  "dev_family": "combo_a",
+  "heldout_family": "unseen_b",
+  "arms": [
+   "BASE",
+   "PERCENT",
+   "REORDER",
+   "SYNONYM",
+   "PCT+REORDER",
+   "FULL",
+   "LEARNED",
+   "META"
+  ],
+  "n_draw": 100,
+  "draws": 500,
+  "gap": 4.0,
+  "factor_cap": 4,
+  "salts": [
+   "pilot11r-alpha",
+   "pilot11r-beta"
+  ]
+ },
+ "verdict": "NOT_SUPPORTED",
+ "hypotheses": {
+  "H1_real_outcome_matrix_has_a_common_factor": {
+   "claim": "factor count >= 1 on the full combo_a outcome matrix (both salts)",
+   "values": [
+    1,
+    4
+   ],
+   "supported": true
+  },
+  "H2_factor_reduces_the_se_of_the_estimate": {
+   "claim": "primary: SE(factor)/SE(plain) <= 0.90 for FULL",
+   "values": [
+    0.056349,
+    0.034371
+   ],
+   "supported": true
+  },
+  "H3_factor_selects_the_best_configuration_more_often": {
+   "claim": "primary: sel(FULL, factor) >= sel(FULL, plain) + 0.03 and >= 0.90",
+   "values": [
+    0.958,
+    0.906
+   ],
+   "supported": false
+  },
+  "H4_held_out_accuracy_is_not_worse": {
+   "claim": "primary: held-out accuracy of the factor-selected arm >= plain - 0.01",
+   "values": [
+    0.8787,
+    0.876
+   ],
+   "supported": true
+  },
+  "H5_replication": {
+   "claim": "H2, H3 and H4 repeat on the replication salt",
+   "values": [
+    0.0005,
+    0.422
+   ],
+   "supported": false
+  },
+  "H6_draws_are_valid": {
+   "claim": "every draw uses exactly 100 distinct questions and the 8 arms",
+   "supported": true
+  }
+ },
+ "hypotheses_supported": 4,
+ "hypotheses_total": 6,
+ "summary": {
+  "primary": {
+   "se_plain": 0.056349,
+   "se_factor": 0.034371,
+   "se_ratio": 0.61,
+   "sel_plain_full": 0.958,
+   "sel_factor_full": 0.906,
+   "ho_plain": 0.8787,
+   "ho_factor": 0.876,
+   "mean_factor_count": 1.0
+  },
+  "replication": {
+   "se_plain": 0.05763,
+   "se_factor": 2.7e-05,
+   "se_ratio": 0.0005,
+   "sel_plain_full": 0.942,
+   "sel_factor_full": 0.422,
+   "ho_plain": 0.8677,
+   "ho_factor": 0.8545,
+   "mean_factor_count": 4.0
+  }
+ },
+ "full_data": {
+  "primary": {
+   "plain": [
+    0.0034,
+    0.0029,
+    0.0686,
+    0.0034,
+    0.2858,
+    0.2858,
+    0.2412
+   ],
+   "factor": [
+    0.0034,
+    0.0029,
+    0.0686,
+    0.0034,
+    0.2858,
+    0.2858,
+    0.2412
+   ],
+   "factor_count": 1,
+   "best_plain": "FULL",
+   "best_factor": "FULL",
+   "best_heldout": "FULL"
+  },
+  "replication": {
+   "plain": [
+    0.0028,
+    0.0025,
+    0.0748,
+    0.0028,
+    0.2897,
+    0.2897,
+    0.2479
+   ],
+   "factor": [
+    0.0028,
+    0.0025,
+    0.0748,
+    0.0028,
+    0.2897,
+    0.2897,
+    0.2479
+   ],
+   "factor_count": 4,
+   "best_plain": "FULL",
+   "best_factor": "FULL",
+   "best_heldout": "FULL"
+  }
+ },
+ "pick_distribution": {
+  "primary": {
+   "BASE": 0,
+   "PERCENT": 0,
+   "REORDER": 0,
+   "SYNONYM": 0,
+   "PCT+REORDER": 0,
+   "FULL": 453,
+   "LEARNED": 0,
+   "META": 47
+  },
+  "replication": {
+   "BASE": 0,
+   "PERCENT": 0,
+   "REORDER": 0,
+   "SYNONYM": 0,
+   "PCT+REORDER": 0,
+   "FULL": 211,
+   "LEARNED": 128,
+   "META": 161
+  }
+ },
+ "limits": [
+  "one real benchmark (official CLADDER v1) and eight real configurations",
+  "the held-out family unseen_b is a constructed surface change of the same questions",
+  "the estimator is the SIA-7C one, applied to a binary outcome matrix (no cross-fitting)",
+  "subsample n=100 and 500 draws; other sizes are not swept",
+  "no external reviewer; one host; 0 model calls"
+ ],
+ "external_review": "NOT_OBTAINED",
+ "model_calls": 0,
+ "wall_seconds": 6.4
+}

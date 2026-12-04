@@ -1,0 +1,27 @@
+{
+ "created_at": "2026-11-30T21:01:28Z",
+ "engine_withheld": true,
+ "external_review": "NOT_OBTAINED",
+ "files": {
+  "FRD_ROWS.json": "1f8ca2b311ed15976dd11b925c2ed89f44df48e90cfcc0cc21cb62e8c60d8d45",
+  "FRD_RUN_REPORT.json": "8f3fd967cb8b4a510054354d46d16f1b57ae619f71b02efd3df516efe5dbf243",
+  "REPORT.md": "c3c3d367b70dc255c90d7b5b0fdfd7711ec12211bf73093df00036e618360ccb",
+  "SEALS.json": "a209d594ec3ed967db47f5fa846b3fb824a2f284aecc2a17d709bf007dc5f68c",
+  "sources/csp-confirm-to-decide-contrast-2026-11-30.json": "33f95fb34117001c4fd3080ebe34588ed355909e3f77cb89a7dc3027c37a2ee9",
+  "sources/csp2-protocol-replication-2026-11-30.json": "abb7086b00d108ffec459587be39a9961a209f7166f94456937347a12f2d1d3c",
+  "sources/csp3-sesoi-boundary-2026-11-30.json": "3ac9ebc405bd4c22a7a833f0c24e5baf60266efd105f1bf4520812c63287b8f6",
+  "sources/pps-poisoned-pilot-2026-11-30.json": "e81b9070a293cfeedf9dcbe80a5699cff50b6e0df46b930e6992dbcacaf0d106",
+  "sources/rsi-kit-3-2026-11-30.json": "ea62b1f8fd4cceb5028ef4ea07f3e003e603edfdb66c52d08ad320d878460cb9",
+  "sources/xlt-cross-lineage-transfer-2026-11-30.json": "3fcd60138442e5473fe91a4d5386b08d54688dec3d829ff02857a00ec2c627c5",
+  "verify_frd_offline.py": "9708b3eb4ebc3922cacd18613eb82a3067da451104ce814ec42148dbda9e492f"
+ },
+ "merkle_root": "62eb27f0e1acad9620cf8ba6e1a0bb37b1dbdc6a7c343ee255f1efb7b32911bb",
+ "model_calls": 0,
+ "name": "frd-frontier-docket-2026-11-30",
+ "pubkey_ed25519": "b4950bfee7cbd28de8db1b2f4053a077ad22a33c0b42635a160b08788e06478e",
+ "schema": "cain42.frd1.manifest.v1",
+ "signature": "82e86394771f25255a4394326dc5ffc80780f1f01ba59f4e19c8dc756a1f017c407a5ac23b57df7889c84a876a455d5dd8f97e9d1b7d5a08a592cc71294d5401",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "study": "FRD-1",
+ "verifier": "verify_frd_offline.py"
+}
