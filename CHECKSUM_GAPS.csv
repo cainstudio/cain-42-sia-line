@@ -1,0 +1,5 @@
+list,listed_file,listed_sha256,finding,public_copy_repository,public_copy_path,in_private_archive
+sia5/bundle/MANIFEST.json,SIA5_ROWS.json,63ef81d99f264b08fdad322772fc774c8f6a6caf977cfa8a17766022aadd1b23,public copy in another repository,cain-42-sia-discovery-science,bundles/sia5-adaptive-discovery-2026-11-30/SIA5_ROWS.json,no
+sia7/bundle/MANIFEST.json,SIA7_ROWS.json,1729236668ea522becb214194f3fa4c1d40b8f4aaea2858f95cb93c6101695a2,public copy in another repository,cain-42-sia-discovery-science,bundles/sia7-covariate-meta-2026-11-30/SIA7_ROWS.json,no
+sia7c/bundle/MANIFEST.json,SIA7C_ROWS.json,c5211f878d75e7904697b64eca065051e7e9d366f6d686bc6925ca8af24462e2,public copy in another repository,cain-42-sia-discovery-science,bundles/sia7c-contrast-shock-2026-11-30/SIA7C_ROWS.json,no
+sia7f/bundle/MANIFEST.json,SIA7F_ROWS.json,701c8c4109819614ecf0fa9e730ba0dd5f356c45550fb6e8f6700527d7c2115c,public copy in another repository,cain-42-sia-discovery-science,bundles/sia7f-multifactor-2026-11-30/SIA7F_ROWS.json,no
